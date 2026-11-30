@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-11-30T08:10:53.261800+00:00",
+ "generated_at": "2026-11-30T17:20:23.077892+00:00",
  "challengers": [
   {
-   "name": "Mai Vang",
+   "name": "Angelica Duenas",
    "party": "D",
    "state": "CA",
-   "district": 7,
+   "district": 29,
    "chamber": "house",
    "antiArms": true,
    "antiArmsLevel": "yes",
    "antiArmsBasis": "statements",
    "evidence": [
-    "Mai will fight to end the genocide in Gaza, reject AIPAC money, and invest our tax dollars in health care, housing, and jobs at home\u2014not endless wars abroad. (https://www.maiforus.com/)"
+    "I will never vote to send U.S. weapons or military aid to Israel. (https://angelica4congress.com/)"
    ],
    "ps": "WON",
-   "note": "Mai will fight to end the genocide in Gaza, reject AIPAC money, and invest our tax dollars in health care, housing, and jobs at home\u2014not endless wars abroad. (https://www.maiforus.",
-   "website": "https://www.maiforus.com/",
+   "note": "I will never vote to send U.S. weapons or military aid to Israel. (https://angelica4congress.com/)",
+   "website": "https://angelica4congress.com/",
    "fec_ids": [
-    "H6CA07175"
+    "H8CA29100"
    ],
    "primaryDate": "2026-06-02",
    "primary_result": "WON",
@@ -29,90 +29,21 @@
     "trackaipac_endorsed"
    ],
    "antiTier": "soft",
-   "tier_source": "ai:groq",
-   "tier_reason": "No evidence of consistent anti\u2011Israel aid stance and AIPAC endorsement.",
+   "tier_source": "ai:openrouter",
+   "tier_reason": "No voting record and endorsed by TrackAIPAC.",
    "tier_evidence": [],
    "tier_risk": {
-    "capital": "medium",
-    "notes": "Her lack of federal record and pro\u2011Israel endorsements make her a weak candidate for coalition support.",
-    "political": "high"
-   },
-   "tier_screen": "marked anti on the focus issue by votes or statements",
-   "writeup": "Mai Vang is a Sacramento City Council member who has not yet served in Congress and has no roll\u2011call voting record on federal foreign\u2011policy issues. Her only public statement relevant to the coalition\u2019s criteria is a call to ban U.S. weapons sales used in genocide, which is a broad anti\u2011war stance but does not address aid to Israel specifically. The dossier indicates she is endorsed by AIPAC\u2011aligned groups, and her record shows no breaking anti\u2011intervention votes or leadership defiance. Because she has not demonstrated a consistent anti\u2011Israel aid position and is linked to pro\u2011Israel lobbying, she does not meet the coalition\u2019s threshold for a reliable ally. Her political risk is high given the lack of a proven anti\u2011intervention record, while capital risk is moderate due to her local office and limited campaign funding from state and university sources.",
-   "bottom_line": "Does not count because her record shows no consistent anti\u2011Israel aid stance and she is endorsed by AIPAC\u2011aligned groups.",
-   "principle": "unclear",
-   "judged_model": "openai/gpt-oss-20b",
-   "judged_at": "2026-11-25T23:49:17.983795+00:00",
-   "confidence": 60,
-   "discharge_petitions": [],
-   "bridge": null,
-   "leadership": null,
-   "tier_stale": false,
-   "tier_facts": {
-    "focus_votes": 0,
-    "anti_focus_votes": 0,
-    "anti_congresses": [],
-    "latest_congress_focus": null,
-    "lobby_money_trackaipac": 0,
-    "lobby_outside_support": 0,
-    "lobby_outside_oppose": 0,
-    "discharge_petitions_against_own_leadership": 0,
-    "party_defections_to_anti": 0,
-    "breaking_anti_votes": 0,
-    "areas": {},
-    "applicable_discharge_petitions": 0,
-    "applicable_discharge_petitions_signed": 0
-   },
-   "source": "fec+trackaipac_endorsed"
-  },
-  {
-   "name": "Melat Kiros",
-   "party": "D",
-   "state": "CO",
-   "district": 1,
-   "chamber": "house",
-   "antiArms": true,
-   "antiArmsLevel": "yes",
-   "antiArmsBasis": "statements",
-   "evidence": [
-    "Arms Embargo (https://www.kirosforco.com/)"
-   ],
-   "ps": "ELECTED",
-   "note": "Arms Embargo (https://www.kirosforco.com/)",
-   "website": "https://www.kirosforco.com/",
-   "fec_ids": [
-    "H6CO01273"
-   ],
-   "primaryDate": "2026-06-30",
-   "primary_result": "WON",
-   "primary_result_source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Colorado",
-   "general_result": "WON",
-   "general_result_by": "both",
-   "result_conflict": null,
-   "endorsed_by": [
-    "trackaipac_endorsed"
-   ],
-   "antiTier": "soft",
-   "tier_source": "ai:openrouter",
-   "tier_reason": "While her statements and personal history show strong anti-establishment principles, she lacks the required legislative record of breaking votes to be rated HARD.",
-   "tier_evidence": [
-    {
-     "claim": "Sidley Austin asked Kiros to take the letter down. When she refused, she was fired",
-     "url": "https://en.wikipedia.org/wiki/Melat_Kiros"
-    }
-   ],
-   "tier_risk": {
     "capital": "low",
-    "notes": "High political risk given her history of being fired for her views and the heavy outside spending targeting her.",
-    "political": "high"
+    "notes": "Endorsement by TrackAIPAC suggests she will vote with the establishment on aid to Israel.",
+    "political": "low"
    },
    "tier_screen": "marked anti on the focus issue by votes or statements",
-   "writeup": "Melat Kiros is a newly elected member of Congress with no voting record. Her public positions are strongly anti-interventionist: she supports a full arms embargo on Israel, including defensive weapons, and opposes continued U.S. military aid to the state, citing genocide in Gaza. She has also opposed U.S. military action against Iran and supports reclaiming Congressional war powers from the president. Her commitment to these views is evidenced by her being fired from a law firm for criticizing the chilling effect on lawyers who criticize the Israeli government and by surviving a primary campaign featuring $1.3 million in attacks from Super PACs. She refuses corporate PAC money and advocates for a 10% reduction in Pentagon spending to weaken the military-industrial complex. However, as a candidate who has not yet cast a vote, she has not met the floor for a sitting member, which requires at least one real breaking vote against her own party leadership.",
-   "bottom_line": "Does not count because she has no legislative record of breaking votes to prove her reliability under pressure.",
-   "principle": "principled",
+   "writeup": "Angelica Duenas is a candidate for CA-29 with no prior service in Congress or other legislative office, meaning she has no voting record to evaluate across the five anti-interventionist areas. There is no evidence of her taking specific, consistent positions on military aid to Israel, arms transfers, sanctions, or authorizations of war. While she has no recorded contributions from the Israel lobby, she is explicitly endorsed by TrackAIPAC, which is a strong signal of establishment alignment. Without a record of breaking with her own party or leadership on interventionist issues, she cannot be considered a reliable ally. Her profile shows no evidence of the principled defiance required for a higher tier.",
+   "bottom_line": "Does not count because she has no legislative record and is endorsed by TrackAIPAC.",
+   "principle": "unclear",
    "judged_model": "google/gemma-4-31b-it:free",
-   "judged_at": "2026-11-26T16:36:18.442600+00:00",
-   "confidence": 65,
+   "judged_at": "2026-11-26T15:06:09.331700+00:00",
+   "confidence": 95,
    "discharge_petitions": [],
    "bridge": null,
    "leadership": null,
@@ -191,6 +122,75 @@
     "applicable_discharge_petitions_signed": null
    },
    "source": "fec"
+  },
+  {
+   "name": "Melat Kiros",
+   "party": "D",
+   "state": "CO",
+   "district": 1,
+   "chamber": "house",
+   "antiArms": true,
+   "antiArmsLevel": "yes",
+   "antiArmsBasis": "statements",
+   "evidence": [
+    "Arms Embargo (https://www.kirosforco.com/)"
+   ],
+   "ps": "ELECTED",
+   "note": "Arms Embargo (https://www.kirosforco.com/)",
+   "website": "https://www.kirosforco.com/",
+   "fec_ids": [
+    "H6CO01273"
+   ],
+   "primaryDate": "2026-06-30",
+   "primary_result": "WON",
+   "primary_result_source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Colorado",
+   "general_result": "WON",
+   "general_result_by": "both",
+   "result_conflict": null,
+   "endorsed_by": [
+    "trackaipac_endorsed"
+   ],
+   "antiTier": "soft",
+   "tier_source": "ai:openrouter",
+   "tier_reason": "While her statements and personal history show strong anti-establishment principles, she lacks the required legislative record of breaking votes to be rated HARD.",
+   "tier_evidence": [
+    {
+     "claim": "Sidley Austin asked Kiros to take the letter down. When she refused, she was fired",
+     "url": "https://en.wikipedia.org/wiki/Melat_Kiros"
+    }
+   ],
+   "tier_risk": {
+    "capital": "low",
+    "notes": "High political risk given her history of being fired for her views and the heavy outside spending targeting her.",
+    "political": "high"
+   },
+   "tier_screen": "marked anti on the focus issue by votes or statements",
+   "writeup": "Melat Kiros is a newly elected member of Congress with no voting record. Her public positions are strongly anti-interventionist: she supports a full arms embargo on Israel, including defensive weapons, and opposes continued U.S. military aid to the state, citing genocide in Gaza. She has also opposed U.S. military action against Iran and supports reclaiming Congressional war powers from the president. Her commitment to these views is evidenced by her being fired from a law firm for criticizing the chilling effect on lawyers who criticize the Israeli government and by surviving a primary campaign featuring $1.3 million in attacks from Super PACs. She refuses corporate PAC money and advocates for a 10% reduction in Pentagon spending to weaken the military-industrial complex. However, as a candidate who has not yet cast a vote, she has not met the floor for a sitting member, which requires at least one real breaking vote against her own party leadership.",
+   "bottom_line": "Does not count because she has no legislative record of breaking votes to prove her reliability under pressure.",
+   "principle": "principled",
+   "judged_model": "google/gemma-4-31b-it:free",
+   "judged_at": "2026-11-26T16:36:18.442600+00:00",
+   "confidence": 65,
+   "discharge_petitions": [],
+   "bridge": null,
+   "leadership": null,
+   "tier_stale": false,
+   "tier_facts": {
+    "focus_votes": 0,
+    "anti_focus_votes": 0,
+    "anti_congresses": [],
+    "latest_congress_focus": null,
+    "lobby_money_trackaipac": 0,
+    "lobby_outside_support": 0,
+    "lobby_outside_oppose": 0,
+    "discharge_petitions_against_own_leadership": 0,
+    "party_defections_to_anti": 0,
+    "breaking_anti_votes": 0,
+    "areas": {},
+    "applicable_discharge_petitions": 0,
+    "applicable_discharge_petitions_signed": 0
+   },
+   "source": "fec+trackaipac_endorsed"
   },
   {
    "name": "William Lawrence",
@@ -326,6 +326,70 @@
    "source": "fec+trackaipac_endorsed"
   },
   {
+   "name": "Mai Vang",
+   "party": "D",
+   "state": "CA",
+   "district": 7,
+   "chamber": "house",
+   "antiArms": true,
+   "antiArmsLevel": "yes",
+   "antiArmsBasis": "statements",
+   "evidence": [
+    "Mai will fight to end the genocide in Gaza, reject AIPAC money, and invest our tax dollars in health care, housing, and jobs at home\u2014not endless wars abroad. (https://www.maiforus.com/)"
+   ],
+   "ps": "WON",
+   "note": "Mai will fight to end the genocide in Gaza, reject AIPAC money, and invest our tax dollars in health care, housing, and jobs at home\u2014not endless wars abroad. (https://www.maiforus.",
+   "website": "https://www.maiforus.com/",
+   "fec_ids": [
+    "H6CA07175"
+   ],
+   "primaryDate": "2026-06-02",
+   "primary_result": "WON",
+   "primary_result_source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
+   "general_result": null,
+   "general_result_by": null,
+   "result_conflict": null,
+   "endorsed_by": [
+    "trackaipac_endorsed"
+   ],
+   "antiTier": "soft",
+   "tier_source": "ai:groq",
+   "tier_reason": "No evidence of consistent anti\u2011Israel aid stance and AIPAC endorsement.",
+   "tier_evidence": [],
+   "tier_risk": {
+    "capital": "medium",
+    "notes": "Her lack of federal record and pro\u2011Israel endorsements make her a weak candidate for coalition support.",
+    "political": "high"
+   },
+   "tier_screen": "marked anti on the focus issue by votes or statements",
+   "writeup": "Mai Vang is a Sacramento City Council member who has not yet served in Congress and has no roll\u2011call voting record on federal foreign\u2011policy issues. Her only public statement relevant to the coalition\u2019s criteria is a call to ban U.S. weapons sales used in genocide, which is a broad anti\u2011war stance but does not address aid to Israel specifically. The dossier indicates she is endorsed by AIPAC\u2011aligned groups, and her record shows no breaking anti\u2011intervention votes or leadership defiance. Because she has not demonstrated a consistent anti\u2011Israel aid position and is linked to pro\u2011Israel lobbying, she does not meet the coalition\u2019s threshold for a reliable ally. Her political risk is high given the lack of a proven anti\u2011intervention record, while capital risk is moderate due to her local office and limited campaign funding from state and university sources.",
+   "bottom_line": "Does not count because her record shows no consistent anti\u2011Israel aid stance and she is endorsed by AIPAC\u2011aligned groups.",
+   "principle": "unclear",
+   "judged_model": "openai/gpt-oss-20b",
+   "judged_at": "2026-11-25T23:49:17.983795+00:00",
+   "confidence": 60,
+   "discharge_petitions": [],
+   "bridge": null,
+   "leadership": null,
+   "tier_stale": false,
+   "tier_facts": {
+    "focus_votes": 0,
+    "anti_focus_votes": 0,
+    "anti_congresses": [],
+    "latest_congress_focus": null,
+    "lobby_money_trackaipac": 0,
+    "lobby_outside_support": 0,
+    "lobby_outside_oppose": 0,
+    "discharge_petitions_against_own_leadership": 0,
+    "party_defections_to_anti": 0,
+    "breaking_anti_votes": 0,
+    "areas": {},
+    "applicable_discharge_petitions": 0,
+    "applicable_discharge_petitions_signed": 0
+   },
+   "source": "fec+trackaipac_endorsed"
+  },
+  {
    "name": "John Vincent",
    "party": "D",
    "state": "SC",
@@ -382,70 +446,6 @@
     "applicable_discharge_petitions_signed": null
    },
    "source": "fec"
-  },
-  {
-   "name": "Angelica Duenas",
-   "party": "D",
-   "state": "CA",
-   "district": 29,
-   "chamber": "house",
-   "antiArms": true,
-   "antiArmsLevel": "yes",
-   "antiArmsBasis": "statements",
-   "evidence": [
-    "I will never vote to send U.S. weapons or military aid to Israel. (https://angelica4congress.com/)"
-   ],
-   "ps": "WON",
-   "note": "I will never vote to send U.S. weapons or military aid to Israel. (https://angelica4congress.com/)",
-   "website": "https://angelica4congress.com/",
-   "fec_ids": [
-    "H8CA29100"
-   ],
-   "primaryDate": "2026-06-02",
-   "primary_result": "WON",
-   "primary_result_source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
-   "general_result": null,
-   "general_result_by": null,
-   "result_conflict": null,
-   "endorsed_by": [
-    "trackaipac_endorsed"
-   ],
-   "antiTier": "soft",
-   "tier_source": "ai:openrouter",
-   "tier_reason": "No voting record and endorsed by TrackAIPAC.",
-   "tier_evidence": [],
-   "tier_risk": {
-    "capital": "low",
-    "notes": "Endorsement by TrackAIPAC suggests she will vote with the establishment on aid to Israel.",
-    "political": "low"
-   },
-   "tier_screen": "marked anti on the focus issue by votes or statements",
-   "writeup": "Angelica Duenas is a candidate for CA-29 with no prior service in Congress or other legislative office, meaning she has no voting record to evaluate across the five anti-interventionist areas. There is no evidence of her taking specific, consistent positions on military aid to Israel, arms transfers, sanctions, or authorizations of war. While she has no recorded contributions from the Israel lobby, she is explicitly endorsed by TrackAIPAC, which is a strong signal of establishment alignment. Without a record of breaking with her own party or leadership on interventionist issues, she cannot be considered a reliable ally. Her profile shows no evidence of the principled defiance required for a higher tier.",
-   "bottom_line": "Does not count because she has no legislative record and is endorsed by TrackAIPAC.",
-   "principle": "unclear",
-   "judged_model": "google/gemma-4-31b-it:free",
-   "judged_at": "2026-11-26T15:06:09.331700+00:00",
-   "confidence": 95,
-   "discharge_petitions": [],
-   "bridge": null,
-   "leadership": null,
-   "tier_stale": false,
-   "tier_facts": {
-    "focus_votes": 0,
-    "anti_focus_votes": 0,
-    "anti_congresses": [],
-    "latest_congress_focus": null,
-    "lobby_money_trackaipac": 0,
-    "lobby_outside_support": 0,
-    "lobby_outside_oppose": 0,
-    "discharge_petitions_against_own_leadership": 0,
-    "party_defections_to_anti": 0,
-    "breaking_anti_votes": 0,
-    "areas": {},
-    "applicable_discharge_petitions": 0,
-    "applicable_discharge_petitions_signed": 0
-   },
-   "source": "fec+trackaipac_endorsed"
   },
   {
    "name": "Joseph Tache",
