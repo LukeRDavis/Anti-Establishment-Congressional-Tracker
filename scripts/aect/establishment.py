@@ -410,7 +410,7 @@ Non-binding resolutions (simple or concurrent resolutions of support or condemna
 Leadership: report whether the dossier shows this person ACTIVELY backing a party leader or Speaker candidate for the latest or upcoming Congress: endorsing, nominating, whipping or campaigning for them, or serving in an elected leadership post under them. The routine opening-day floor vote for one's own party's nominee does NOT count. Report only what the sources show, with the URL; the tracker judges the leader on their own record.
 If a previous verdict is given, re-examine the record from scratch: keep it if the record still supports it, change it if not, and say in the write-up what changed.
 Respond with JSON only:
-{{"tier": "hard"|"soft"|"none", "confidence": "high"|"medium"|"low", "confidence_index": 0-100 (how sure you are of THIS verdict given how complete and consistent the record is: 90+ only for a long, unambiguous record), "scope": "focus"|"broad", "prior_office": "congress"|"state_or_local"|"none"|"unknown", "principle_vs_partisanship": "principled"|"mixed"|"partisan"|"unclear", "political_risk": "low"|"medium"|"high", "capital_risk": "low"|"medium"|"high", "bottom_line": "one sentence beginning 'Counts as anti-establishment because' or 'Does not count because'", "writeup": "a full write-up of 5-9 sentences for the public: who they are, what their record and words show in each of the five areas and whether they have been consistent in each, own-party defections and leadership defiance, money and donors, whether it is principle or partisanship, and how likely they are to hold under pressure", "reason": "one or two sentences", "risk_notes": "one sentence", "evidence": [{{"claim": "...", "url": "..."}}], "leadership_support": {{"leader": "full name of the leader or Speaker candidate they actively back, or null", "act": "endorsed|nominated|whipped|campaigned|serves under", "url": "source URL"}} or null}}"""
+{{"tier": "hard"|"soft"|"none", "confidence": "high"|"medium"|"low", "confidence_index": 0-100 (how sure you are of THIS verdict given how complete and consistent the record is: 90+ only for a long, unambiguous record), "scope": "focus"|"broad", "prior_office": "congress"|"state_or_local"|"none"|"unknown", "principle_vs_partisanship": "principled"|"mixed"|"partisan"|"unclear", "political_risk": "low"|"medium"|"high", "capital_risk": "low"|"medium"|"high", "bottom_line": "one sentence beginning 'Counts as anti-establishment because' or 'Does not count because'", "writeup": "a full write-up of 5-9 sentences for the public: who they are, what their record and words show in each of the five areas and whether they have been consistent in each, own-party defections and leadership defiance, money and donors, whether it is principle or partisanship, and how likely they are to hold under pressure", "reason": "one or two sentences", "risk_notes": "one sentence", "evidence": [{{"claim": "...", "url": "..."}}], "leadership_support": {{"leader": "full name of the leader or Speaker candidate they actively back, or null", "act": "endorsed|nominated|whipped|campaigned|serves under", "quote": "the exact sentence from the dossier showing THIS PERSON backing the leader (not the leader backing them)", "url": "source URL"}} or null}}"""
 
 
 # weaker free models drift from the anchor rule in a long prompt; restating it last keeps them on it
@@ -564,14 +564,34 @@ def _headline_screen(p, cache):
     return why, True
 
 
-def _leadership(x, urls):
-    """The AI's report of active support for a leader, kept only with a name and a cited source."""
+_BACKING = re.compile(r"endors|back|support|nominat|whip|campaign|vot", re.I)
+
+
+def _surname(name):
+    return (name or "").replace(",", " ").split()[-1].lower() if (name or "").split() else ""
+
+
+def _leadership(x, urls, text="", person=""):
+    """The AI's report of active support for a leader. Kept only with a cited source in the dossier
+    and an exact quote from it that shows this person backing the leader: a quote in which the
+    leader backs the person (an endorsement running the other way) is rejected."""
     if not isinstance(x, dict) or not str(x.get("leader") or "").strip() or str(x.get("leader")).lower() == "null":
         return None
     url = str(x.get("url") or "")
     if not url.startswith("http") or (urls and url not in set(urls)):
         return None                       # only a source that is actually in the dossier
-    return {"leader": str(x["leader"]).strip()[:80], "act": str(x.get("act") or "backed")[:40], "url": url[:300]}
+    quote = " ".join(str(x.get("quote") or "").split())
+    if len(quote) < 20 or quote.lower() not in " ".join((text or "").split()).lower():
+        return None                       # the claim must be checkable against the dossier text
+    q, lead, me = quote.lower(), _surname(x["leader"]), _surname(person)
+    i_lead, i_me = q.find(lead), q.find(me) if me else -1
+    verb = _BACKING.search(q)
+    if lead not in q or not verb:
+        return None
+    if i_me >= 0 and i_lead < verb.start() < i_me:
+        return None                       # "<leader> endorsed <person>": the wrong way round
+    return {"leader": str(x["leader"]).strip()[:80], "act": str(x.get("act") or "backed")[:40],
+            "url": url[:300], "quote": quote[:300], "checked": 2}
 
 
 def _norm(name):
@@ -603,6 +623,8 @@ def _bridge_pass(people):
             elif f.get("lobby_money_trackaipac", 0) >= LOBBY_LIMIT or f.get("lobby_outside_support", 0) > 0:
                 ended = f"took money from the {_FOCUS} lobby"
         lead = p.get("_leadership")
+        if lead and lead.get("checked") != 2:
+            lead = None                   # found before quotes were checked: not trusted
         if not ended and lead:
             lp = by_name.get(_norm(lead["leader"]))
             if lp is not None and lp is not p and lp.get("antiTier") != "hard":
@@ -742,7 +764,7 @@ def run(people, ie, fec_cands, fec_totals=None):
                            "risk": risk, "scope": res.get("scope"),
                            "confidence": res.get("confidence"), "prior_office": res.get("prior_office"),
                            "confidence_index": _conf_index(res),
-                           "leadership": _leadership(res.get("leadership_support"), urls),
+                           "leadership": _leadership(res.get("leadership_support"), urls, text, p.get("name", "")),
                            "source": f"ai:{provider}", "at": now_iso(), "v": JUDGE_VERSION,
                            "facts_fp": _fingerprint(f, text), "text_len": len(text)}
                 cache[k] = verdict
