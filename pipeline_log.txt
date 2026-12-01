@@ -28,7 +28,7 @@ AECT pipeline v10 — 2026-12-01 · 119th Congress · 2026 cycle
   People universe: 4465 (532 members, 3933 candidates)
 
 [4a] Roll-call votes
-  [votes_house_xml] 2930 House roll calls cached (+0 this run)
+  [votes_house_xml] 2932 House roll calls cached (+2 this run)
   [votes_senate_voteview] 2578 Senate roll calls indexed from Voteview (+0 topical this run)
   [votes_ai_relevance] 1003 topical roll calls · 147 judged relevant · 0 awaiting AI judgment
 
@@ -36,7 +36,7 @@ AECT pipeline v10 — 2026-12-01 · 119th Congress · 2026 cycle
   [primary_calendar] cache fresh
   ⚡ ballotpedia: circuit opened (only empty responses (blocked for this host)) — skipping its remaining calls
   [enrichment] refreshed 250/250 this run · 1556/4465 people have a bio
-  [ballotpedia] outcomes {'no_page': 16} · probes: 200 0B '' https://ballotpedia.org/Tanya_Lloyd | 200 0B '' https://ballotpedia.org/Missi_Hesketh | 200 0B '' https://ballotpedia.org/Brandon_Herrera | 200 0B '' https://ballotpedia.org/Jerrad_Christian | 200 0B '' https://ballotpedia.org/Analilia_Mejia | 200 0B '' https://ballotpedia.org/Willie_Montague
+  [ballotpedia] outcomes {'no_page': 17} · probes: 200 0B '' https://ballotpedia.org/Jackson_Franklin | 200 0B '' https://ballotpedia.org/Marcye_Scott | 200 0B '' https://ballotpedia.org/Trent_Holbrook | 200 0B '' https://ballotpedia.org/Dixon_McMakin | 200 0B '' https://ballotpedia.org/Charles_Wallis | 200 0B '' https://ballotpedia.org/Adam_Murphy
   [wikipedia_results] 85 state election pages (0 refreshed) · 1308 result boxes
   [poll_closes] cached
   [poll_closes] cached
@@ -1083,40 +1083,12 @@ AECT pipeline v10 — 2026-12-01 · 119th Congress · 2026 cycle
     URLError: <urlopen error [Errno -5] No address associated with hostname> :: https://rickjakious.com/
     HTTP 520 https://rondakennedy.com/ :: error code: 520 
   [ai_groq] models available: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198532, Requested 1835. Please try again in 2m38.544s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
-    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199105, Requested 1749. Please try again in 6m8.928s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
-    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199536, Requested 1981. Please try again in 10m55.343999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
-    ! groq/allam-2-7b: answer was not usable JSON (finish length, tokens 2814): '{"anti_interventionist": false, "focus": false, "focus_on_specific_issues": false, "focus_on_specifi'
-  [ai_mistral] models available: mistral-medium-latest, mistral-medium, mistral-medium-3-5, mistral-medium-3.5
-    HTTP 429 https://api.mistral.ai/v1/chat/completions :: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","raw_status_code":429}
-    HTTP 429 https://api.mistral.ai/v1/chat/completions :: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","raw_status_code":429}
-    HTTP 429 https://api.mistral.ai/v1/chat/completions :: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","raw_status_code":429}
-    HTTP 429 https://api.mistral.ai/v1/chat/completions :: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","raw_status_code":429}
-    HTTP 429 https://api.mistral.ai/v1/chat/completions :: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","raw_status_code":429}
-    HTTP 429 https://api.mistral.ai/v1/chat/completions :: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","raw_status_code":429}
-    HTTP 429 https://api.mistral.ai/v1/chat/completions :: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","raw_status_code":429}
-    HTTP 429 https://api.mistral.ai/v1/chat/completions :: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","raw_status_code":429}
-  ⚡ ai_mistral: circuit opened (every available model failed or is over quota) — skipping its remaining calls
-  [ai_openrouter] models available: nvidia/nemotron-3-ultra-550b-a55b:free, google/gemma-4-31b-it:free, google/gemma-4-26b-a4b-it:free, nvidia/nemotron-3.5-super-vl:free, openrouter/free
-    HTTP 404 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"0 endpoints out of 1 requested are available matching your guardrail restrictions and data policy. We removed them for the following reasons (an endpoint may have matched multiple reasons):\nFree model training violation (account settings): 1 endpoint excluded; configurable at https://openrouter.ai/settings/privacy\nZDR violation (account settings): 1 endpoint excluded; config
-    HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy_hin
-    HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy_hin
-    HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy
-    HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy
-    HTTP 404 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"0 endpoints out of 1 requested are available matching your guardrail restrictions and data policy. We removed them for the following reasons (an endpoint may have matched multiple reasons):\nFree model training violation (account settings): 1 endpoint excluded; configurable at https://openrouter.ai/settings/privacy\nZDR violation (account settings): 1 endpoint excluded; config
-    HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy_hin
-    HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy
-  ⚡ ai_openrouter: circuit opened (every available model failed or is over quota) — skipping its remaining calls
-    ! groq/allam-2-7b: answer was not usable JSON (finish length, tokens 2467): '{"anti_interventionist": false, "focus": false, "strength": "none", "rejects_aipac": false, "focus_o'
     RemoteDisconnected: Remote end closed connection without response :: https://vincentmatriscianoforcongress.com/
     URLError: <urlopen error [Errno -5] No address associated with hostname> :: https://voteanna4congress.com/
-    ! groq/allam-2-7b: answer was not usable JSON (finish length, tokens 2733): '{"anti_interventionist": false, "focus": false, "strength": "none", "focus_on_Israel": false, "focus'
     URLError: <urlopen error [Errno 104] Connection reset by peer> :: https://joshcowenmi.com/
     URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)> :: https://www.katherinealeman.com/
-    HTTP 503 https://www.chrisbrandlin.com/ :: The deployment is currently unavailable  DEPLOYMENT_PAUSED  iad1::lx2hv-1796144526569-c81d8811d553 
+    HTTP 503 https://www.chrisbrandlin.com/ :: The deployment is currently unavailable  DEPLOYMENT_PAUSED  iad1::jnn7z-1796154496019-2c7e29be1053 
     URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)> :: https://timmyersforcongress.com/
-    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 4680, Requested 1491. Please try again in 1.71s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
-  ⚡ ai_groq: circuit opened (every available model failed or is over quota) — skipping its remaining calls
     URLError: <urlopen error [Errno -5] No address associated with hostname> :: https://dalourny.nyc/
     URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.jiminhofe.com'. (_ssl.c:1018)> :: https://www.jiminhofe.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://kevinforiowa.com/
@@ -1160,7 +1132,7 @@ AECT pipeline v10 — 2026-12-01 · 119th Congress · 2026 cycle
     HTTP 520 https://www.reaganboxforcongress.com/ :: error code: 520 
     URLError: <urlopen error [Errno -3] Temporary failure in name resolution> :: https://esparzaforcongress.com/
     RemoteDisconnected: Remote end closed connection without response :: https://seanpond.com/
-    HTTP 503 https://www.levforcongress.org/ :: The deployment is currently unavailable  DEPLOYMENT_PAUSED  iad1::bk78c-1796144688177-f9e36d620785 
+    HTTP 503 https://www.levforcongress.org/ :: The deployment is currently unavailable  DEPLOYMENT_PAUSED  iad1::ts24l-1796154727408-680a89fa346f 
     HTTP 401 https://miracleforthefuture.com/ ::   <!doctype html> <html xmlns:og="http://opengraphprotocol.org/schema/" xmlns:fb="http://www.facebook.com/2008/fbml" itemscope itemtype="http://schema.org/Thing
     URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.goodmanforillinois.com'. (_ssl.c:1018)> :: https://www.goodmanforillinois.com/
     URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.piniforcongress.com'. (_ssl.c:1018)> :: https://www.piniforcongress.com/
@@ -1169,13 +1141,40 @@ AECT pipeline v10 — 2026-12-01 · 119th Congress · 2026 cycle
     URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)> :: https://lanaleguia.com/
     HTTP 403 https://marksuforcongress.com/ :: <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.jahmieljacksonforcongress.com/
+    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199123, Requested 1619. Please try again in 5m20.544s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
+    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198544, Requested 1578. Please try again in 52.704s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
+    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198489, Requested 1590. Please try again in 34.128s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
     RemoteDisconnected: Remote end closed connection without response :: https://thorpforcongress.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.tamiewilsonforus.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.tamiewilsonforus.com/
     HTTP 526 https://christianhurdforcongress.com/ :: error code: 526 
-    URLError: <urlopen error [Errno 104] Connection reset by peer> :: https://jaredcraigforcongress.com/
+    ! groq/allam-2-7b: answer was not usable JSON (finish length, tokens 2697): '{"anti_interventionist": false, "focus": true, "strength": "moderate", "leadership_listens": true, "'
+  [ai_mistral] models available: mistral-medium-latest, mistral-medium, mistral-medium-3-5, mistral-medium-3.5
+    HTTP 429 https://api.mistral.ai/v1/chat/completions :: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","raw_status_code":429}
+    HTTP 429 https://api.mistral.ai/v1/chat/completions :: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","raw_status_code":429}
+    HTTP 429 https://api.mistral.ai/v1/chat/completions :: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","raw_status_code":429}
+    HTTP 429 https://api.mistral.ai/v1/chat/completions :: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","raw_status_code":429}
+    HTTP 429 https://api.mistral.ai/v1/chat/completions :: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","raw_status_code":429}
+    HTTP 429 https://api.mistral.ai/v1/chat/completions :: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","raw_status_code":429}
+    HTTP 429 https://api.mistral.ai/v1/chat/completions :: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","raw_status_code":429}
+    HTTP 429 https://api.mistral.ai/v1/chat/completions :: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","raw_status_code":429}
+  ⚡ ai_mistral: circuit opened (every available model failed or is over quota) — skipping its remaining calls
+  [ai_openrouter] models available: nvidia/nemotron-3-ultra-550b-a55b:free, google/gemma-4-31b-it:free, google/gemma-4-26b-a4b-it:free, nvidia/nemotron-3.5-super-vl:free, openrouter/free
+    HTTP 404 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"0 endpoints out of 1 requested are available matching your guardrail restrictions and data policy. We removed them for the following reasons (an endpoint may have matched multiple reasons):\nFree model training violation (account settings): 1 endpoint excluded; configurable at https://openrouter.ai/settings/privacy\nZDR violation (account settings): 1 endpoint excluded; config
+    HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy_hin
+    HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy_hin
+    HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy
+    HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy
+    HTTP 404 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"0 endpoints out of 1 requested are available matching your guardrail restrictions and data policy. We removed them for the following reasons (an endpoint may have matched multiple reasons):\nFree model training violation (account settings): 1 endpoint excluded; configurable at https://openrouter.ai/settings/privacy\nZDR violation (account settings): 1 endpoint excluded; config
+    HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy
+    HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy
+  ⚡ ai_openrouter: circuit opened (every available model failed or is over quota) — skipping its remaining calls
+    ! groq/allam-2-7b: answer was not usable JSON (finish length, tokens 2697): '{"anti_interventionist": false, "focus": true, "strength": "moderate", "leadership_listens": true, "'
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.brashadforcolorado.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.beninehamdan.com/
+    ! groq/allam-2-7b: answer was not usable JSON (finish length, tokens 2602): '{"anti_interventionist": false, "focus": true, "strength": "moderate", "focus_on": "Israel", "anti_i'
+    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 4128, Requested 2677. Please try again in 8.049999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
+  ⚡ ai_groq: circuit opened (every available model failed or is over quota) — skipping its remaining calls
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.votejohnmills.org/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://summers4congress.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.bamforcongress.com/
@@ -1184,7 +1183,7 @@ AECT pipeline v10 — 2026-12-01 · 119th Congress · 2026 cycle
     URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)> :: https://turnipseedforcongress.com/
     URLError: <urlopen error [Errno -3] Temporary failure in name resolution> :: https://votehutch.nyc
     URLError: <urlopen error [Errno 111] Connection refused> :: https://electericalee.com
-  [ai_positions] researched 48 this run (no_source: 1532, campaign_site_text: 41, wikipedia_text: 7) · 2690 total · 21 with cited anti-interventionist positions
+  [ai_positions] researched 33 this run (no_source: 1532, campaign_site_text: 28, wikipedia_text: 5) · 2690 total · 21 with cited anti-interventionist positions
 
 [4d] Outside spending
   [fec_outside_spending] refreshed 0, 459 candidates with outside-spending records
@@ -1198,9 +1197,9 @@ AECT pipeline v10 — 2026-12-01 · 119th Congress · 2026 cycle
 [5] Prediction markets
   [market_polymarket] 800 catalog pages scanned · 45 open congressional markets
   [market_kalshi_races] 471 House/Senate race events
-  [market_kalshi] 40 pages · 21176 political markets
-  [market_predictit] 564 live contracts
-  [markets] 22078 market outcomes loaded · 5 tracked people matched
+  [market_kalshi] 40 pages · 21178 political markets
+  [market_predictit] 596 live contracts
+  [markets] 22112 market outcomes loaded · 5 tracked people matched
   [market_kalshi_settled] 767 settled race outcomes
   [market_settlements] 908 candidates called by settled markets, 8 with markets disagreeing
   [poll_closes] cached
@@ -1212,7 +1211,7 @@ AECT pipeline v10 — 2026-12-01 · 119th Congress · 2026 cycle
   [committees] cached
 
 [7] Electoral reform (alternative voting systems)
-  [reform] 0 items from 13 source texts · 13 still to read
+  [reform] 71 items from 13 source texts · 1 still to read
 
 ════════════════════════════════════════════════════════════════════════
 STREAM                       STATUS     COUNT  NOTES / ERRORS
@@ -1221,7 +1220,7 @@ ai_gemini                    —              0  HTTP 429 https://generativelang
 ai_groq                      —              0  HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model 
 ai_mistral                   —              0  HTTP 429 https://api.mistral.ai/v1/chat/completions :: {"object":"error","message":"Rate limit exceeded","type
 ai_openrouter                —              0  HTTP 404 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"0 endpoints out of 1 requested 
-ai_positions                 OK          2690  researched 48 this run (no_source: 1532, campaign_site_text: 41, wikipedia_text: 7) · 2690 total · 21 with cit
+ai_positions                 OK          2690  researched 33 this run (no_source: 1532, campaign_site_text: 28, wikipedia_text: 5) · 2690 total · 21 with cit
 ballotpedia                  FAIL           0  circuit opened: only empty responses (blocked for this host)
 campaign_sites               —              0  URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.votejohnmills.org/
 committees                   OK            10  cached
@@ -1236,17 +1235,17 @@ fec_finance                  OK          3996  cache fresh
 fec_outside_spending         OK           459  refreshed 0, 459 candidates with outside-spending records
 fec_websites                 OK           884  looked up 0 committees · 884 campaign websites known
 grokipedia                   —              0  
-market_kalshi                OK         21176  40 pages · 21176 political markets
+market_kalshi                OK         21178  40 pages · 21178 political markets
 market_kalshi_races          OK           293  471 House/Senate race events
 market_kalshi_senate         —              0  
 market_kalshi_settled        OK           767  767 settled race outcomes
 market_polymarket            OK            45  800 catalog pages scanned · 45 open congressional markets
-market_predictit             OK           564  564 live contracts
+market_predictit             OK           596  596 live contracts
 market_settlements           OK           916  908 candidates called by settled markets, 8 with markets disagreeing
-markets                      OK             5  22078 market outcomes loaded · 5 tracked people matched
+markets                      OK             5  22112 market outcomes loaded · 5 tracked people matched
 poll_closes                  OK            51  cached
 primary_calendar             OK            50  cache fresh
-reform                       FAIL           0  0 items from 13 source texts · 13 still to read
+reform                       OK            71  71 items from 13 source texts · 1 still to read
 reform_wikipedia             —              0  
 results_cross_check          OK          1125  called by both 687 · Wikipedia only 255 · markets only 174 · conflicting 9
 rlc                          OK           283  
@@ -1254,7 +1253,7 @@ roster_house                 OK           433  433 Representatives + 6 delegates
 roster_senate                OK           100  no longer voting (roster file stale): Ben Luján
 trackaipac                   OK             0  
 votes_ai_relevance           OK           147  1003 topical roll calls · 147 judged relevant · 0 awaiting AI judgment
-votes_house_xml              OK          2930  2026 roll 330: no <vote-metadata> (root <xml>)
+votes_house_xml              OK          2932  2026 roll 332: no <vote-metadata> (root <xml>)
 votes_senate_voteview        OK          2578  2578 Senate roll calls indexed from Voteview (+0 topical this run)
 votes_senate_xml             —              0  
 wikipedia                    —              0  

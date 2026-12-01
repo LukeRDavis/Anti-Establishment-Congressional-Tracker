@@ -1,16 +1,16 @@
 {
- "run_at": "2026-12-01T17:15:05.425585+00:00",
- "runtime_s": 1434,
+ "run_at": "2026-12-01T20:10:38.378992+00:00",
+ "runtime_s": 1575,
  "congress": 119,
  "cycle": 2026,
  "ai_calls": {
   "gemini": 0,
   "xai": 0,
   "openrouter": 0,
-  "groq": 15,
+  "groq": 24,
   "cerebras": 0,
   "mistral": 0,
-  "failed": 47
+  "failed": 11
  },
  "streams": {
   "key:CONGRESS_KEY": {
@@ -110,16 +110,16 @@
   },
   "votes_house_xml": {
    "ok": true,
-   "count": 2930,
-   "requests": 24,
+   "count": 2932,
+   "requests": 26,
    "failures": 3,
    "errors": [
-    "2026 roll 330: no <vote-metadata> (root <xml>)",
-    "2026 roll 331: no <vote-metadata> (root <xml>)",
-    "2026 roll 332: no <vote-metadata> (root <xml>)"
+    "2026 roll 332: no <vote-metadata> (root <xml>)",
+    "2026 roll 333: no <vote-metadata> (root <xml>)",
+    "2026 roll 334: no <vote-metadata> (root <xml>)"
    ],
    "notes": [
-    "2930 House roll calls cached (+0 this run)"
+    "2932 House roll calls cached (+2 this run)"
    ]
   },
   "votes_senate_xml": {
@@ -210,19 +210,19 @@
   "ballotpedia": {
    "ok": false,
    "count": 0,
-   "requests": 16,
+   "requests": 17,
    "failures": 1,
    "errors": [
     "circuit opened: only empty responses (blocked for this host)"
    ],
    "notes": [
-    "outcomes {'no_page': 16} \u00b7 probes: 200 0B '' https://ballotpedia.org/Tanya_Lloyd | 200 0B '' https://ballotpedia.org/Missi_Hesketh | 200 0B '' https://ballotpedia.org/Brandon_Herrera | 200 0B '' https://ballotpedia.org/Jerrad_Christian | 200 0B '' https://ballotpedia.org/Analilia_Mejia | 200 0B '' https://ballotpedia.org/Willie_Montague"
+    "outcomes {'no_page': 17} \u00b7 probes: 200 0B '' https://ballotpedia.org/Jackson_Franklin | 200 0B '' https://ballotpedia.org/Marcye_Scott | 200 0B '' https://ballotpedia.org/Trent_Holbrook | 200 0B '' https://ballotpedia.org/Dixon_McMakin | 200 0B '' https://ballotpedia.org/Charles_Wallis | 200 0B '' https://ballotpedia.org/Adam_Murphy"
    ]
   },
   "wikipedia": {
    "ok": null,
    "count": 0,
-   "requests": 374,
+   "requests": 666,
    "failures": 0,
    "errors": [],
    "notes": []
@@ -230,7 +230,7 @@
   "grokipedia": {
    "ok": null,
    "count": 0,
-   "requests": 62,
+   "requests": 208,
    "failures": 0,
    "errors": [],
    "notes": []
@@ -1295,8 +1295,8 @@
   "campaign_sites": {
    "ok": null,
    "count": 0,
-   "requests": 180,
-   "failures": 90,
+   "requests": 167,
+   "failures": 89,
    "errors": [
     "URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.votejohnmills.org/",
     "HTTP 403 https://www.rajaforil.com/ :: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA",
@@ -1327,13 +1327,13 @@
   "ai_groq": {
    "ok": null,
    "count": 0,
-   "requests": 23,
+   "requests": 32,
    "failures": 5,
    "errors": [
-    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198532, Requested 1835. Please try again in 2m38.544s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
-    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199105, Requested 1749. Please try again in 6m8.928s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
-    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199536, Requested 1981. Please try again in 10m55.343999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
-    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `allam-2-7b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 4680, Requested 1491. Please try again in 1.71s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
+    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199123, Requested 1619. Please try again in 5m20.544s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
+    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198544, Requested 1578. Please try again in 52.704s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
+    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198489, Requested 1590. Please try again in 34.128s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
+    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `allam-2-7b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 4128, Requested 2677. Please try again in 8.049999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
     "circuit opened: every available model failed or is over quota"
    ],
    "notes": [
@@ -1375,7 +1375,7 @@
    "failures": 0,
    "errors": [],
    "notes": [
-    "researched 48 this run (no_source: 1532, campaign_site_text: 41, wikipedia_text: 7) \u00b7 2690 total \u00b7 21 with cited anti-interventionist positions"
+    "researched 33 this run (no_source: 1532, campaign_site_text: 28, wikipedia_text: 5) \u00b7 2690 total \u00b7 21 with cited anti-interventionist positions"
    ]
   },
   "fec_outside_spending": {
@@ -1397,14 +1397,6 @@
    "notes": [
     "cached"
    ]
-  },
-  "dossier_news_google": {
-   "ok": null,
-   "count": 0,
-   "requests": 8,
-   "failures": 0,
-   "errors": [],
-   "notes": []
   },
   "establishment_tiers": {
    "ok": true,
@@ -1446,22 +1438,22 @@
   },
   "market_kalshi": {
    "ok": true,
-   "count": 21176,
+   "count": 21178,
    "requests": 40,
    "failures": 0,
    "errors": [],
    "notes": [
-    "40 pages \u00b7 21176 political markets"
+    "40 pages \u00b7 21178 political markets"
    ]
   },
   "market_predictit": {
    "ok": true,
-   "count": 564,
+   "count": 596,
    "requests": 1,
    "failures": 0,
    "errors": [],
    "notes": [
-    "564 live contracts"
+    "596 live contracts"
    ]
   },
   "markets": {
@@ -1471,7 +1463,7 @@
    "failures": 0,
    "errors": [],
    "notes": [
-    "22078 market outcomes loaded \u00b7 5 tracked people matched"
+    "22112 market outcomes loaded \u00b7 5 tracked people matched"
    ]
   },
   "market_kalshi_settled": {
@@ -1532,14 +1524,22 @@
    "errors": [],
    "notes": []
   },
-  "reform": {
-   "ok": false,
+  "dossier_news_google": {
+   "ok": null,
    "count": 0,
+   "requests": 7,
+   "failures": 0,
+   "errors": [],
+   "notes": []
+  },
+  "reform": {
+   "ok": true,
+   "count": 71,
    "requests": 0,
    "failures": 0,
    "errors": [],
    "notes": [
-    "0 items from 13 source texts \u00b7 13 still to read"
+    "71 items from 13 source texts \u00b7 1 still to read"
    ]
   }
  },
