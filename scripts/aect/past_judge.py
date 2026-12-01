@@ -9,6 +9,7 @@ import json
 import os
 
 from . import ai, past
+from .ai_rules import MEMBER_RULES, block
 from . import establishment as E
 from . import votes as V
 from .config import ai_time_left, congress_years
@@ -54,6 +55,7 @@ def _prompt(c, m, rec):
         "Areas by the end of this Congress: " + (words or "none engaged"),
         "Counted roll calls up to this Congress (oldest first):\n" + ("\n".join(lines) or "none"),
         E.ANCHOR_REMINDER,
+        block(MEMBER_RULES),
     ])
 
 

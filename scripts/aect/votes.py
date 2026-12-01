@@ -538,6 +538,8 @@ def _judge(rec, judgments, budget_state):
         lines.append("Party totals: " + "; ".join(
             f"{p}: {v['yea']} yea / {v['nay']} nay" for p, v in pt.items()))
     lines.append(f"Result: {rec.get('result','')}  Source: {rec.get('url','')}")
+    from .ai_rules import VOTE_RULES, block
+    lines.append(block(VOTE_RULES))
     result, sources, provider = ai.ask_json(JUDGE_SYSTEM, "\n".join(lines), search=True,
                                             allow_ungrounded=has_text)
     budget_state["left"] -= 1

@@ -456,6 +456,8 @@ def _prompt(p, f, text, emp, prev=None):
         dossier = dossier[:room].rsplit("\n", 1)[0] + "\n(dossier trimmed to fit)"
     lines.append("Dossier:\n" + dossier)
     lines.append(ANCHOR_REMINDER)
+    from .ai_rules import MEMBER_RULES, block
+    lines.append(block(MEMBER_RULES))
     return "\n\n".join(lines)
 
 
@@ -572,9 +574,8 @@ def _surname(name):
 
 
 def _leadership(x, urls, text="", person=""):
-    """The AI's report of active support for a leader. Kept only with a cited source in the dossier
-    and an exact quote from it that shows this person backing the leader: a quote in which the
-    leader backs the person (an endorsement running the other way) is rejected."""
+    """The AI's report of active support for a leader, kept only when it cites a source in the dossier
+    and quotes a sentence that is really there. What counts as support is taught by ai_rules."""
     if not isinstance(x, dict) or not str(x.get("leader") or "").strip() or str(x.get("leader")).lower() == "null":
         return None
     url = str(x.get("url") or "")
@@ -583,15 +584,9 @@ def _leadership(x, urls, text="", person=""):
     quote = " ".join(str(x.get("quote") or "").split())
     if len(quote) < 20 or quote.lower() not in " ".join((text or "").split()).lower():
         return None                       # the claim must be checkable against the dossier text
-    q, lead, me = quote.lower(), _surname(x["leader"]), _surname(person)
-    i_lead, i_me = q.find(lead), q.find(me) if me else -1
-    verb = _BACKING.search(q)
-    if lead not in q or not verb:
+    q, lead = quote.lower(), _surname(x["leader"])
+    if lead not in q or not _BACKING.search(q):
         return None
-    if re.search(r"speaker", q) and not re.search(r"endors|nominat|whip|campaign|rall", q):
-        return None                       # supporting or voting for a Speaker on the floor is routine
-    if i_me >= 0 and i_lead < verb.start() < i_me:
-        return None                       # "<leader> endorsed <person>": the wrong way round
     return {"leader": str(x["leader"]).strip()[:80], "act": str(x.get("act") or "backed")[:40],
             "url": url[:300], "quote": quote[:300], "checked": 2}
 
