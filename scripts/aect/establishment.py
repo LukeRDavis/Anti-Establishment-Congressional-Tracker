@@ -588,6 +588,8 @@ def _leadership(x, urls, text="", person=""):
     verb = _BACKING.search(q)
     if lead not in q or not verb:
         return None
+    if re.search(r"speaker", q) and not re.search(r"endors|nominat|whip|campaign|rall", q):
+        return None                       # supporting or voting for a Speaker on the floor is routine
     if i_me >= 0 and i_lead < verb.start() < i_me:
         return None                       # "<leader> endorsed <person>": the wrong way round
     return {"leader": str(x["leader"]).strip()[:80], "act": str(x.get("act") or "backed")[:40],
@@ -812,7 +814,8 @@ def run(people, ie, fec_cands, fec_totals=None):
         p["tier_confidence"] = verdict.get("confidence_index")
         p["tier_stale"] = bool(verdict.get("stale"))
         p["_leadership"] = verdict.get("leadership")
-        p["tier_leadership"] = verdict.get("leadership")
+        lead = verdict.get("leadership")
+        p["tier_leadership"] = lead if lead and lead.get("checked") == 2 else None   # unchecked: not shown
         p["discharge_petitions"] = [{k: d[k] for k in ("no", "measure", "about", "url", "signed")}
                                     for d in p.get("_discharge", [])][:12]
         if p.get("antiTier"):
