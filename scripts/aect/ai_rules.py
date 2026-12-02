@@ -20,6 +20,9 @@ MEMBER_RULES = [
     "Voting for one's own party's Speaker nominee on the floor, or being described as having \"supported\" "
     "them in that vote, is routine and is not leadership support. Only endorsing, nominating, whipping or "
     "campaigning for a leader, or holding an elected leadership post under them, counts.",
+    # the user's critical-transparency rule (a permanent mark, enforced by the tracker)
+    "A vote AGAINST disclosure listed under critical_transparency_votes is a permanent mark: rule \"none\" and "
+    "say so plainly. Describe it only as a vote against disclosure; do not attribute motives.",
     # a leadership finding must be checkable
     "For leadership_support, quote the exact sentence from the dossier that shows it. If no sentence shows "
     "it, give null.",

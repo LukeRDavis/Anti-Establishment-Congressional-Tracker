@@ -33,7 +33,11 @@ TOPIC = re.compile(
     r"security assistance|war powers|use of military force|\baumf\b|troops|deploy|nato|"
     r"foreign military (?:sale|financing)|arms sale|proposed sale|disapproval|"
     r"iron dome|david'?s sling|arrow (?:missile|program)|qualitative military edge|"
-    r"sanction|embargo|export control|declaration of war|authorization for (?:the )?use", re.I)
+    r"sanction|embargo|export control|declaration of war|authorization for (?:the )?use|"
+    # critical transparency (see CRITICAL_RULE below): disclosure of records on abuse, trafficking,
+    # foreign-intelligence ties or official violence
+    r"transparency act|declassif|release (?:of )?(?:all )?(?:unclassified )?(?:records|files|documents)|"
+    r"sex(?:ual)? trafficking|child (?:sexual )?(?:abuse|exploitation)", re.I)
 # the suffix changes whenever candidate selection changes, so finished Congresses are re-indexed
 _TOPIC_ID = __import__("hashlib").sha1(TOPIC.pattern.encode()).hexdigest()[:10] + "-s3"
 _PASS_S = re.compile(r"passage|pass the bill|conference report|concur|cloture|motion to proceed|override", re.I)
@@ -59,6 +63,8 @@ Sovereignty-defense exception (military_aid only, never israel_aid): legitimate 
 5. war_authorization: declarations of war and authorizations for use of military force (AUMFs), including repealing them. A broad or open-ended authorization is interventionist; a narrow, time-limited one with constrained goals aimed at preventing genocide or mass killing is NEUTRAL; voting against broad authorizations or to repeal them is anti-interventionist.
 Non-military aid (humanitarian, development, food, refugee) to countries other than Israel is NEUTRAL.
 
+CRITICAL TRANSPARENCY (judged separately from the five areas, and possibly in addition to them): a measure that compels the government to disclose, release, stop withholding or answer in court for records about conduct whose subject combines AT LEAST TWO of: (a) sexual abuse or trafficking of children; (b) the involvement of a foreign government or intelligence service; (c) acts of violence or killings by, or covered up for, officials or the powerful. Votes against such disclosure are treated by the tracker as a permanent mark.
+
 For the roll call given, use the description, bill title and summary given (and web search if available) to find out exactly what the measure or amendment did, then decide:
 - relevant: true if the vote is substantively about any of the five areas. Domestic defense matters (base names, pay, procurement for U.S. forces, cultural issues) and purely procedural votes are NOT relevant.
 - area: one of "israel_aid", "military_aid", "sanctions", "use_of_force", "war_authorization", or "other".
@@ -72,10 +78,12 @@ For the roll call given, use the description, bill title and summary given (and 
 - defensive_or_lend_lease (military_aid votes only, else false): true if the aid in question is a lend-lease arrangement or MOSTLY defensive arms or equipment.
 - measure_restricts: true if the measure or amendment being voted on itself cuts, blocks, conditions or ends the aid/sale/sanctions/hostilities/authorization; false if it provides, approves, imposes or expands them (a bill barring a country from financing or trade imposes a sanction, so it is false).
 - recipients: the foreign countries the vote is about, as English country names (e.g. ["Israel"], ["Ukraine", "Israel"], ["Iran"]). Empty if none.
+- critical_transparency: true only if the measure meets the CRITICAL TRANSPARENCY test above (a vote can be critical_transparency and not relevant to the five areas).
+- disclosure_position: "Yea" or "Nay": the side of this vote that favors the disclosure, for a critical_transparency vote; null otherwise.
 - summary: one plain sentence saying what the vote did, including dollar amounts and countries when known.
 
 Respond with JSON only:
-{"relevant": true|false, "area": "israel_aid"|"military_aid"|"sanctions"|"use_of_force"|"war_authorization"|"other", "neutral": true|false, "anti_position": "Yea"|"Nay"|null, "significance": "major"|"minor"|null, "severe_interventionist": true|false, "category": "arms_aid"|"war_powers"|"sanctions"|"other", "measure_restricts": true|false, "sanctions_effect": "imposes"|"eases"|null, "sovereignty_defense": true|false, "defensive_or_lend_lease": true|false, "recipients": ["..."], "topic": "short label", "summary": "..."}"""
+{"relevant": true|false, "area": "israel_aid"|"military_aid"|"sanctions"|"use_of_force"|"war_authorization"|"other", "neutral": true|false, "anti_position": "Yea"|"Nay"|null, "significance": "major"|"minor"|null, "severe_interventionist": true|false, "category": "arms_aid"|"war_powers"|"sanctions"|"other", "measure_restricts": true|false, "sanctions_effect": "imposes"|"eases"|null, "sovereignty_defense": true|false, "defensive_or_lend_lease": true|false, "recipients": ["..."], "critical_transparency": true|false, "disclosure_position": "Yea"|"Nay"|null, "topic": "short label", "summary": "..."}"""
 
 AREAS = ("israel_aid", "military_aid", "sanctions", "use_of_force", "war_authorization")
 AREA_LABEL = {"israel_aid": "aid to Israel", "military_aid": "military aid to other countries",
@@ -558,6 +566,8 @@ def _judge(rec, judgments, budget_state):
          "sanctions_effect": result.get("sanctions_effect") if result.get("sanctions_effect") in ("imposes", "eases") else None,
          "sovereignty_defense": bool(result.get("sovereignty_defense")),
          "defensive_or_lend_lease": bool(result.get("defensive_or_lend_lease")),
+         "critical_transparency": bool(result.get("critical_transparency")),
+         "disclosure_position": result.get("disclosure_position") if result.get("disclosure_position") in ("Yea", "Nay") else None,
          "version": JUDGE_VERSION,
          "topic": (result.get("topic") or "")[:80], "summary": (result.get("summary") or "")[:400],
          "sources": (sources or [])[:4], "provider": provider, "grounded": bool(sources),
@@ -569,6 +579,8 @@ def _judge(rec, judgments, budget_state):
         direction_check(rec, j)
         j["sponsor_check"] = 3
     judgments[key] = j
+    if j.get("critical_transparency"):
+        print(f"    ✓ {key} {rec.get('legis','')}: critical transparency — disclosure={j['disclosure_position']} — {j['summary'][:90]}")
     if j["relevant"]:
         print(f"    ✓ {key} {rec.get('legis','')}: {j['significance']} — anti={j['anti_position']} — {j['summary'][:90]}")
     return j
@@ -597,6 +609,7 @@ def sync_votes():
     if past._BILLS is not None:
         save_cache("bill_context", past._BILLS)
 
+    CRITICAL.clear()
     all_rolls = []
     for yc in house_cache.values():
         all_rolls += [r for r in yc["rolls"].values() if r.get("candidate")]
@@ -621,6 +634,8 @@ def sync_votes():
         j = _judge(rec, judgments, state)
         if j and j["relevant"] and j["anti_position"]:
             relevant.append({**rec, **j})
+        if j and j.get("critical_transparency") and j.get("disclosure_position"):
+            CRITICAL.append({**rec, **j})
         if i % 20 == 19:
             save_cache("vote_judgments", judgments)   # keep progress if the run is cut short
     save_cache("vote_judgments", judgments)
@@ -768,6 +783,10 @@ def slips(areas):
     return [x["label"] for k, x in areas.items() if k != ANCHOR and x["anti"] and x["status"] not in OK]
 
 
+# critical-transparency votes from the last sync (kept apart from the five areas)
+CRITICAL = []
+
+
 def score_members(members, relevant_votes):
     """
     Attach each member's record on the relevant votes. House votes match by
@@ -777,6 +796,7 @@ def score_members(members, relevant_votes):
     by_sen = {f"{m['last_name']}|{m['state']}": m for m in members if m["chamber"] == "senate"}
     for m in members:
         m["vote_record"] = []
+        m["critical_record"] = []
     for v in relevant_votes:
         for key, (pos, party, state) in (v.get("positions") or {}).items():
             m = by_bio.get(key) or by_sen.get(key)
@@ -792,6 +812,15 @@ def score_members(members, relevant_votes):
                 "anti": pos == v["anti_position"], "url": v.get("url", ""),
                 "procedural": bool(_PROCEDURAL.search(v.get("question") or "")),
             })
+    for v in CRITICAL:
+        for key, (pos, party, state) in (v.get("positions") or {}).items():
+            m = by_bio.get(key) or by_sen.get(key)
+            if not m or pos not in ("Yea", "Nay"):
+                continue
+            m.setdefault("critical_record", []).append({
+                "congress": v["congress"], "chamber": v["chamber"], "roll": v["roll"], "date": v["date"],
+                "measure": v.get("legis", ""), "summary": v.get("summary", ""), "position": pos,
+                "against_disclosure": pos != v["disclosure_position"], "url": v.get("url", "")})
     return members
 
 

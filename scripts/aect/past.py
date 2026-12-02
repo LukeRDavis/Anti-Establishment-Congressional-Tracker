@@ -256,6 +256,7 @@ def rate(history):
     from .past_judge import HV
     reviews = {k: j for k, j in (load_cache("history_judgments") or {}).items()
                if j.get("v") == JUDGE_VERSION and j.get("hv") == HV}
+    marks = load_cache("permanent_marks") or {}
     record, anchor_seen, bridges = {}, set(), {}
     for c in sorted(history):
         # a chamber that has not yet held a roll call on the anchor can't be judged on it:
@@ -284,9 +285,15 @@ def rate(history):
             # too often ruled people out over supporting areas, which the anchor rule forbids)
             review = reviews.get(f"{c}-{bid}")
             ended_now = None
+            mark = marks.get(bid)
+            marked = bool(mark and c >= int(mark.get("congress") or 0))
+            if marked:
+                qualifies = False                  # a permanent mark: never counts again
             if b and not b.get("ended"):
                 brk = B.anchor_break(rec, b["since"])
-                if brk:
+                if marked:
+                    b["ended"] = ended_now = {"congress": c, "reason": B.mark_words(mark)}
+                elif brk:
                     b["ended"] = ended_now = {"congress": c, "reason": B.break_words(brk)}
             if qualifies and (not b or b.get("ended")) and ended_now is None:
                 b = bridges[bid] = {"since": c, "name": m["name"]}

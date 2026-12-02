@@ -23,6 +23,7 @@ No person, race, vote or bill is typed into the code. `scripts/fetch_data.py` re
 
      Non-military aid to other countries is neutral. Broad must-pass bills (defense authorizations, omnibus spending) count only when they carried particularly severe interventionist provisions.
    * **The standard.** Aid to Israel is the anchor: a sitting member must have voted anti-interventionist on it and stayed consistent from then on; someone who changed course counts once their anti votes have held (two or more, into their latest Congress). The other four areas are supporting evidence: a member can stand anywhere on them, and going back to the interventionist side in one lowers confidence without disqualifying. Military aid and sanctions are judged country by country: anti on arms to one country doesn't oblige anti on arms to another, but once anti on a given recipient a member should stay consistent on it. Once a sitting member first counts, they keep counting in every later Congress (the "bridge") until a vote for aid to Israel (unless they turn back and hold), focus-lobby money, or actively backing a party leader whose own record fails the standard ends it. Non-binding resolutions of support or condemnation, and party-line votes on procedural motions, neither build nor break a record. A vote cast with one's own party still counts as anti-interventionist; whether a member also votes that way against their own party is how principle is told from posturing. The floor for a sitting member is one real breaking vote (anti-interventionist against most of their own party), plus, when an anti-interventionist discharge petition is open, signing it.
+   * **Critical transparency (a permanent mark).** Separately from the five areas, the vote judge flags measures that compel the government to disclose, release or answer in court for records about conduct combining at least two of: sexual abuse or trafficking of children, a foreign government's or intelligence service's involvement, and violence by or covered up for officials or the powerful. A sitting member who votes against such disclosure is marked permanently: they never count as anti-establishment again, in that Congress or any later one, and any carried-forward status ends. The card states only the vote, never a motive.
    * **Statements.** Candidates without a voting record are researched by AI with web search. A position counts only if it comes with a cited source.
    * **Trackers.** TrackAIPAC and RLC data set research priority and serve as corroboration. They are never the only evidence.
    * **Money.** FEC totals and outside spending for and against each candidate.
@@ -50,6 +51,18 @@ Phase 2 of AECT will involve the following:
   * votes and sponsorships on Federal Reserve policy, IORB, bank regulation, bailouts, debt ceilings and deficit spending;
   * donors from the finance sector;
   * how specific and consistent the candidate's statements are.
+
+**Pro-Transparency, or Anti-Deep-State Accountability:** Track members who force open what the government hides from citizens, at home and abroad, wherever it bears on power over citizens' and people's rights.
+
+* **Who counts as anti-establishment on this plank.** Members who support and vote for:
+  * full disclosure of the Epstein files and similar records (building on the critical-transparency rule already in place);
+  * disclosure on unidentified anomalous phenomena (UFOs/UAPs);
+  * exposing rights-violating secret programs, domestic and international (MKUltra-type programs, extrajudicial killings that violate international law);
+  * ending FISA court warrants against Americans and other warrant-free surveillance of citizens;
+  * ending civil asset forfeiture;
+  * pardoning or protecting whistleblowers and publishers of government secrets (for example, statements supporting a pardon or protection for Edward Snowden and Julian Assange).
+* **Who is establishment.** Members who vote to keep such records sealed, to renew warrant-free surveillance, or to keep civil asset forfeiture.
+* **How it is judged.** As with the other planks, AI contextualizers decide from votes, sponsorships, discharge petitions and cited statements using general criteria, never names.
 
 **Labor & Corporate Accountability or Pro-Good Labor:** Identify legislators supporting fair labor practices, anti-monopoly policies, and opposing exploitative foreign labor models (e.g., corporate global labor arbitrage).
 

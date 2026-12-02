@@ -103,6 +103,9 @@ def facts(p, ie):
         "focus_votes": len(focus), "anti_focus_votes": len(anti),
         "breaking_anti_votes": len(breaking),
         "anti_votes_with_own_party_majority": len(anti) - len(breaking),
+        "critical_transparency_votes": [f"{v['date']} {v['measure']}: {v['position']} "
+                                        f"({'AGAINST disclosure' if v['against_disclosure'] else 'for disclosure'})"
+                                        for v in (p.get("critical_record") or [])][-6:],
         "areas": areas, "anchor_area": V.AREA_LABEL[V.ANCHOR],
         "consistent_on_anchor_area": V.consistent(areas),
         "breaking_anti_votes_on_anchor": sum(1 for v in breaking if v.get("area") == V.ANCHOR),
@@ -650,6 +653,31 @@ def _bridge_pass(people):
 DEFER_REREVIEWS = False
 
 
+def _permanent_marks(people):
+    """The critical-transparency rule: a vote against disclosing records on conduct that combines at
+    least two of child sexual abuse or trafficking, a foreign government's or intelligence service's
+    involvement, and violence by or covered up for officials or the powerful, is a permanent mark.
+    The mark is kept in its own cache, so it outlives the vote window and every later Congress."""
+    from . import bridge as B
+    marks = load_cache("permanent_marks") or {}
+    for p in people.values():
+        bid = p.get("bioguide_id")
+        for v in sorted(p.get("critical_record") or [], key=lambda v: v.get("date") or ""):
+            if v.get("against_disclosure") and bid and bid not in marks:
+                marks[bid] = {"name": p.get("name"), "congress": v.get("congress"), "date": v.get("date"),
+                              "measure": v.get("measure"), "summary": v.get("summary"), "url": v.get("url")}
+    save_cache("permanent_marks", marks)
+    for p in people.values():
+        mark = marks.get(p.get("bioguide_id"))
+        if not mark:
+            continue
+        p["permanent_mark"] = mark
+        p["antiTier"], p["antiArms"] = "none", False
+        p["tier_bottom_line"] = "Does not count, permanently: " + B.mark_words(mark)
+        if p.get("bridge"):
+            p["bridge"] = {**p["bridge"], "carried": False, "ended": B.mark_words(mark)}
+
+
 def run(people, ie, fec_cands, fec_totals=None):
     """Investigate everyone with an anti-establishment signal and set antiTier / tier_source /
     tier_reason / tier_evidence / tier_risk. Soft verdicts are shown, never counted."""
@@ -819,6 +847,7 @@ def run(people, ie, fec_cands, fec_totals=None):
     save_cache("establishment", cache)
     save_cache("fec_employers", emp_cache)
     _bridge_pass(people)
+    _permanent_marks(people)
     counts = {"hard": 0, "soft": 0, "none": 0}
     for k in keys:
         if people[k].get("antiTier"):

@@ -53,3 +53,10 @@ def save(state):
     os.makedirs(os.path.dirname(PATH), exist_ok=True)
     with open(PATH, "w") as f:
         json.dump(state, f, separators=(",", ":"))
+
+
+def mark_words(mark):
+    """A permanent mark (critical-transparency rule), in neutral words."""
+    what = mark.get("measure") or "a disclosure measure"
+    return (f"voted against disclosure on {mark.get('date', '')} ({what}): {mark.get('summary', '')} "
+            "Under the tracker's critical-transparency rule this mark is permanent.")
