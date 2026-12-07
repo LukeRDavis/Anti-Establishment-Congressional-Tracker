@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-07T17:23:54.627396+00:00",
- "runtime_s": 1872,
+ "run_at": "2026-12-07T17:57:20.288013+00:00",
+ "runtime_s": 1849,
  "congress": 119,
  "cycle": 2026,
  "ai_calls": {
@@ -153,12 +153,12 @@
   },
   "fec_finance": {
    "ok": true,
-   "count": 3997,
+   "count": 3934,
    "requests": 46,
    "failures": 0,
    "errors": [],
    "notes": [
-    "totals for 3997 filers"
+    "totals for 3934 filers"
    ]
   },
   "trackaipac": {
@@ -180,7 +180,7 @@
    "errors": [],
    "notes": [
     "Liberty Index cache fresh",
-    "endorsements: 0 candidates"
+    "endorsements: 9 candidates"
    ]
   },
   "votes_senate_voteview": {
@@ -216,10 +216,10 @@
    "requests": 11,
    "failures": 5,
    "errors": [
-    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197781, Requested 2410. Please try again in 1m22.512s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
-    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198373, Requested 2323. Please try again in 5m0.672s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
-    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199462, Requested 2238. Please try again in 12m14.4s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
-    "HTTP 400 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_request_error\",\"param\":\"messages\",\"code\":\"context_length_exceeded\"}} ",
+    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `allam-2-7b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 4677, Requested 2629. Please try again in 13.06s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
+    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 196477, Requested 5714. Please try again in 15m46.512s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
+    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 196754, Requested 5893. Please try again in 19m3.504s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
+    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198166, Requested 5883. Please try again in 29m9.168s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
     "circuit opened: every available model failed or is over quota"
    ],
    "notes": [
@@ -228,12 +228,12 @@
   },
   "votes_ai_relevance": {
    "ok": true,
-   "count": 154,
+   "count": 151,
    "requests": 0,
    "failures": 0,
    "errors": [],
    "notes": [
-    "1030 topical roll calls \u00b7 154 judged relevant \u00b7 2 awaiting AI judgment"
+    "1030 topical roll calls \u00b7 151 judged relevant \u00b7 0 awaiting AI judgment"
    ]
   },
   "primary_calendar": {
@@ -253,7 +253,7 @@
    "failures": 0,
    "errors": [],
    "notes": [
-    "outcomes {'matched': 36, 'no_page': 642} \u00b7 probes: 200 144627B 'Raven Harrison - Ballotpedia' https://ballotpedia.org/Raven_Harrison | 200 130832B 'Micah Jones - Ballotpedia' https://ballotpedia.org/Micah_Jones | 404 https://ballotpedia.org/Raymond_Smith | 404 https://ballotpedia.org/Jenny_Le_Roux | 200 128205B 'Katy Tyndell - Ballotpedia' https://ballotpedia.org/Katy_Tyndell | 200 111436B 'Rudy Moise - Ballotpedia' https://ballotpedia.org/Rudolph_Moise"
+    "outcomes {'no_page': 17} \u00b7 probes: 200 0B '' https://ballotpedia.org/Jenny_Le_Roux | 200 0B '' https://ballotpedia.org/Rudolph_Moise | 200 0B '' https://ballotpedia.org/Micah_Jones | 200 0B '' https://ballotpedia.org/Katy_Tyndell | 200 0B '' https://ballotpedia.org/Raymond_Smith | 200 0B '' https://ballotpedia.org/Raven_Harrison"
    ]
   },
   "wikipedia": {
@@ -1501,8 +1501,10 @@
    "ok": null,
    "count": 0,
    "requests": 80,
-   "failures": 0,
-   "errors": [],
+   "failures": 1,
+   "errors": [
+    "HTTP 429 https://news.google.com/rss/search?q=%22Jeanine+Driscoll%22+%28Israel+OR+Gaza+OR+AIPAC%29&hl=en-US&gl=US&ceid= :: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
+   ],
    "notes": []
   },
   "ai_mistral": {
@@ -1536,7 +1538,15 @@
   "dossier_news_bing": {
    "ok": null,
    "count": 0,
-   "requests": 2,
+   "requests": 3,
+   "failures": 0,
+   "errors": [],
+   "notes": []
+  },
+  "dossier_wikipedia": {
+   "ok": null,
+   "count": 0,
+   "requests": 19,
    "failures": 0,
    "errors": [],
    "notes": []
@@ -1589,12 +1599,12 @@
   },
   "market_kalshi": {
    "ok": true,
-   "count": 20942,
+   "count": 20933,
    "requests": 40,
    "failures": 0,
    "errors": [],
    "notes": [
-    "40 pages \u00b7 20942 political markets"
+    "40 pages \u00b7 20933 political markets"
    ]
   },
   "market_predictit": {
@@ -1614,7 +1624,7 @@
    "failures": 0,
    "errors": [],
    "notes": [
-    "21820 market outcomes loaded \u00b7 18 tracked people matched"
+    "21811 market outcomes loaded \u00b7 18 tracked people matched"
    ]
   },
   "market_kalshi_settled": {
@@ -1687,7 +1697,7 @@
    "I": 2
   },
   "anti_candidates": 8,
-  "relevant_votes": 154,
+  "relevant_votes": 151,
   "odds": 18,
   "history_events_added": 0
  }
