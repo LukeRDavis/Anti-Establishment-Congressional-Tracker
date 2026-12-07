@@ -653,6 +653,12 @@ def _bridge_pass(people):
 DEFER_REREVIEWS = False
 
 
+def _vote_key_from_url(url):
+    import re as _re
+    m = _re.search(r"clerk\.house\.gov/Votes/(\d{4})(\d+)", url)
+    return f"house-{m.group(1)}-{m.group(2)}" if m else ""
+
+
 def _permanent_marks(people):
     """The critical-transparency rule: a vote against disclosing records on conduct that combines at
     least two of child sexual abuse or trafficking, a foreign government's or intelligence service's
@@ -660,16 +666,26 @@ def _permanent_marks(people):
     The mark is kept in its own cache, so it outlives the vote window and every later Congress."""
     from . import bridge as B
     marks = load_cache("permanent_marks") or {}
+    judgments = load_cache("vote_judgments") or {}
+    # a mark stands only while the vote behind it is still judged critical (a mark made on a vote the
+    # judge later reads differently is withdrawn); a mark outlives the vote window, never the vote
+    for bid in list(marks):
+        key = marks[bid].get("vote") or _vote_key_from_url(marks[bid].get("url") or "")
+        if not V.is_critical(judgments.get(key)):
+            del marks[bid]
     for p in people.values():
         bid = p.get("bioguide_id")
         for v in sorted(p.get("critical_record") or [], key=lambda v: v.get("date") or ""):
-            if v.get("against_disclosure") and bid and bid not in marks:
+            key = f"{v.get('chamber')}-{(v.get('date') or '')[:4]}-{v.get('roll')}"
+            if v.get("against_disclosure") and bid and bid not in marks and V.is_critical(judgments.get(key)):
                 marks[bid] = {"name": p.get("name"), "congress": v.get("congress"), "date": v.get("date"),
-                              "measure": v.get("measure"), "summary": v.get("summary"), "url": v.get("url")}
+                              "measure": v.get("measure"), "summary": v.get("summary"), "url": v.get("url"),
+                              "vote": key}
     save_cache("permanent_marks", marks)
     for p in people.values():
         mark = marks.get(p.get("bioguide_id"))
         if not mark:
+            p.pop("permanent_mark", None)
             continue
         p["permanent_mark"] = mark
         p["antiTier"], p["antiArms"] = "none", False

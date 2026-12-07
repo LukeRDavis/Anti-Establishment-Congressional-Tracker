@@ -36,6 +36,14 @@ VOTE_RULES = [
     # procedural motions were judged by the bill sponsor's vote
     "On a procedural motion (to recommit, table, reconsider, order the previous question), judge which side "
     "delays or blocks the measure itself; the bill's sponsor always opposes motions against their own bill.",
+    # critical transparency was claimed for arms-sale reporting, currency "transparency" and an ethics
+    # resolution on harassment among adults, none of which meets the test
+    "Critical transparency needs at least two of its three factors in the subject of the records "
+    "themselves. A bill merely called a transparency act, reporting on arms sales or trade, ethics records "
+    "about conduct between adults, or general disclosure rules do not qualify.",
+    # on a motion to refer or table, the disclosure side was not worked out
+    "For disclosure_position on a procedural motion, decide which side keeps the disclosure measure "
+    "moving toward passage; sending it to committee or tabling it is the side against disclosure.",
     # arms-sale disapproval votes were dismissed as procedural
     "A vote on a resolution disapproving an arms sale, including a motion to discharge or proceed to one, "
     "is relevant: Yea is the anti-interventionist side.",
