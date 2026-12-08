@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-08T06:30:45.218878+00:00",
+ "generated_at": "2026-12-08T11:06:39.305707+00:00",
  "challengers": [
   {
-   "name": "Angelica Duenas",
+   "name": "Mai Vang",
    "party": "D",
    "state": "CA",
-   "district": 29,
+   "district": 7,
    "chamber": "house",
    "antiArms": true,
    "antiArmsLevel": "yes",
    "antiArmsBasis": "statements",
    "evidence": [
-    "I will never vote to send U.S. weapons or military aid to Israel. (https://angelica4congress.com/)"
+    "Mai will fight to end the genocide in Gaza, reject AIPAC money, and invest our tax dollars in health care, housing, and jobs at home\u2014not endless wars abroad. (https://www.maiforus.com/)"
    ],
    "ps": "DEFEATED",
-   "note": "I will never vote to send U.S. weapons or military aid to Israel. (https://angelica4congress.com/)",
-   "website": "https://angelica4congress.com/",
+   "note": "Mai will fight to end the genocide in Gaza, reject AIPAC money, and invest our tax dollars in health care, housing, and jobs at home\u2014not endless wars abroad. (https://www.maiforus.",
+   "website": "https://www.maiforus.com/",
    "fec_ids": [
-    "H8CA29100"
+    "H6CA07175"
    ],
    "primaryDate": "2026-06-02",
    "primary_result": "WON",
@@ -61,65 +61,6 @@
     "applicable_discharge_petitions_signed": null
    },
    "source": "fec+trackaipac_endorsed"
-  },
-  {
-   "name": "Samuel Hennessy",
-   "party": "G",
-   "state": "MD",
-   "district": 4,
-   "chamber": "house",
-   "antiArms": true,
-   "antiArmsLevel": "soft",
-   "antiArmsBasis": "statements",
-   "evidence": [
-    "I\u2019m running for Congress. Glenn Blumenthal and I confront Blinken on the US-Israeli genocide. (https://www.samhusseini.com/)"
-   ],
-   "ps": "RESULTS_PENDING",
-   "note": "I\u2019m running for Congress. Glenn Blumenthal and I confront Blinken on the US-Israeli genocide. (https://www.samhusseini.com/)",
-   "website": "https://www.samhusseini.com/",
-   "fec_ids": [
-    "H6MD04399"
-   ],
-   "primaryDate": "2026-06-23",
-   "primary_result": null,
-   "primary_result_source": null,
-   "general_result": null,
-   "general_result_by": null,
-   "result_conflict": null,
-   "endorsed_by": [],
-   "antiTier": null,
-   "tier_source": null,
-   "tier_reason": null,
-   "tier_evidence": [],
-   "tier_risk": null,
-   "tier_screen": null,
-   "writeup": "",
-   "bottom_line": "",
-   "principle": null,
-   "judged_model": null,
-   "judged_at": null,
-   "confidence": null,
-   "discharge_petitions": [],
-   "bridge": null,
-   "leadership": null,
-   "tier_stale": null,
-   "permanent_mark": null,
-   "tier_facts": {
-    "focus_votes": null,
-    "anti_focus_votes": null,
-    "anti_congresses": null,
-    "latest_congress_focus": null,
-    "lobby_money_trackaipac": null,
-    "lobby_outside_support": null,
-    "lobby_outside_oppose": null,
-    "discharge_petitions_against_own_leadership": null,
-    "party_defections_to_anti": null,
-    "breaking_anti_votes": null,
-    "areas": null,
-    "applicable_discharge_petitions": null,
-    "applicable_discharge_petitions_signed": null
-   },
-   "source": "fec"
   },
   {
    "name": "Melat Kiros",
@@ -190,6 +131,65 @@
     "applicable_discharge_petitions_signed": 0
    },
    "source": "fec+trackaipac_endorsed"
+  },
+  {
+   "name": "Samuel Hennessy",
+   "party": "G",
+   "state": "MD",
+   "district": 4,
+   "chamber": "house",
+   "antiArms": true,
+   "antiArmsLevel": "soft",
+   "antiArmsBasis": "statements",
+   "evidence": [
+    "I\u2019m running for Congress. Glenn Blumenthal and I confront Blinken on the US-Israeli genocide. (https://www.samhusseini.com/)"
+   ],
+   "ps": "RESULTS_PENDING",
+   "note": "I\u2019m running for Congress. Glenn Blumenthal and I confront Blinken on the US-Israeli genocide. (https://www.samhusseini.com/)",
+   "website": "https://www.samhusseini.com/",
+   "fec_ids": [
+    "H6MD04399"
+   ],
+   "primaryDate": "2026-06-23",
+   "primary_result": null,
+   "primary_result_source": null,
+   "general_result": null,
+   "general_result_by": null,
+   "result_conflict": null,
+   "endorsed_by": [],
+   "antiTier": null,
+   "tier_source": null,
+   "tier_reason": null,
+   "tier_evidence": [],
+   "tier_risk": null,
+   "tier_screen": null,
+   "writeup": "",
+   "bottom_line": "",
+   "principle": null,
+   "judged_model": null,
+   "judged_at": null,
+   "confidence": null,
+   "discharge_petitions": [],
+   "bridge": null,
+   "leadership": null,
+   "tier_stale": null,
+   "permanent_mark": null,
+   "tier_facts": {
+    "focus_votes": null,
+    "anti_focus_votes": null,
+    "anti_congresses": null,
+    "latest_congress_focus": null,
+    "lobby_money_trackaipac": null,
+    "lobby_outside_support": null,
+    "lobby_outside_oppose": null,
+    "discharge_petitions_against_own_leadership": null,
+    "party_defections_to_anti": null,
+    "breaking_anti_votes": null,
+    "areas": null,
+    "applicable_discharge_petitions": null,
+    "applicable_discharge_petitions_signed": null
+   },
+   "source": "fec"
   },
   {
    "name": "William Lawrence",
@@ -297,21 +297,26 @@
     "trackaipac_endorsed"
    ],
    "antiTier": "soft",
-   "tier_source": "ai:groq",
-   "tier_reason": "No legislative record or breaking vote to confirm anti\u2011interventionist principle.",
-   "tier_evidence": [],
+   "tier_source": "ai:gemini",
+   "tier_reason": "Ortiz has no legislative record or breaking votes to substantiate her campaign positions on anti-interventionism.",
+   "tier_evidence": [
+    {
+     "claim": "Karen Ortiz called for an arms embargo and ending U.S. financial support to Israel on her campaign website.",
+     "url": "https://ko4congress.com/"
+    }
+   ],
    "tier_risk": {
-    "capital": "medium",
-    "notes": "Without a record, she cannot be relied upon to act on anti\u2011interventionist issues.",
-    "political": "high"
+    "capital": "low",
+    "notes": "Unproven candidates with no voting record carry the risk of abandoning campaign statements once in office.",
+    "political": "low"
    },
    "tier_screen": "marked anti on the focus issue by votes or statements",
-   "writeup": "Karen Ortiz is an independent candidate for NY\u201112 with no congressional record. The dossier contains only campaign statements calling for an arms embargo and ending U.S. financial support to Israel, but there is no roll\u2011call vote, no breaking vote, and no evidence of anti\u2011interventionist action in the House. She has no record of voting against her own party\u2019s positions, no discharge petitions, and no leadership support for an establishment figure. Her campaign statement alone does not meet the threshold for a reliable anti\u2011establishment ally. Consequently, she is classified as \"none\".",
-   "bottom_line": "Does not count because there is no legislative record or breaking vote to confirm an anti\u2011interventionist principle beyond a single campaign statement.",
+   "writeup": "Karen Ortiz is an Independent candidate for New York's 12th Congressional District who has no prior congressional or legislative experience. On her official campaign website, she calls for imposing an arms embargo on Israel and ending U.S. financial assistance. However, because she has never served in Congress or state office, she has cast zero roll-call votes across any of the five key anti-interventionist areas. Without a voting record, there is no objective measure of her consistency or willingness to break with political establishment figures under pressure. Facts also note endorsement tracking by Israel lobby monitoring platforms, adding further uncertainty. Her campaign contributions come predominantly from federal agency employees and small donors, offering no clear indication of anti-interventionist backing. Campaign promises alone, unbacked by official legislative actions or costly political stands, are insufficient to establish reliability. Consequently, she cannot be counted on as a reliable anti-establishment ally.",
+   "bottom_line": "Does not count because she lacks a legislative voting record or breaking vote to demonstrate a consistent anti-interventionist commitment beyond campaign statements.",
    "principle": "unclear",
-   "judged_model": "openai/gpt-oss-20b",
-   "judged_at": "2026-12-02T07:50:42.916580+00:00",
-   "confidence": 30,
+   "judged_model": "gemini-3.6-flash",
+   "judged_at": "2026-12-08T08:59:15.192276+00:00",
+   "confidence": 85,
    "discharge_petitions": [],
    "bridge": null,
    "leadership": null,
@@ -331,67 +336,6 @@
     "areas": {},
     "applicable_discharge_petitions": 0,
     "applicable_discharge_petitions_signed": 0
-   },
-   "source": "fec+trackaipac_endorsed"
-  },
-  {
-   "name": "Mai Vang",
-   "party": "D",
-   "state": "CA",
-   "district": 7,
-   "chamber": "house",
-   "antiArms": true,
-   "antiArmsLevel": "yes",
-   "antiArmsBasis": "statements",
-   "evidence": [
-    "Mai will fight to end the genocide in Gaza, reject AIPAC money, and invest our tax dollars in health care, housing, and jobs at home\u2014not endless wars abroad. (https://www.maiforus.com/)"
-   ],
-   "ps": "DEFEATED",
-   "note": "Mai will fight to end the genocide in Gaza, reject AIPAC money, and invest our tax dollars in health care, housing, and jobs at home\u2014not endless wars abroad. (https://www.maiforus.",
-   "website": "https://www.maiforus.com/",
-   "fec_ids": [
-    "H6CA07175"
-   ],
-   "primaryDate": "2026-06-02",
-   "primary_result": "WON",
-   "primary_result_source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
-   "general_result": "LOST",
-   "general_result_by": "wikipedia",
-   "result_conflict": null,
-   "endorsed_by": [
-    "trackaipac_endorsed"
-   ],
-   "antiTier": null,
-   "tier_source": null,
-   "tier_reason": null,
-   "tier_evidence": [],
-   "tier_risk": null,
-   "tier_screen": null,
-   "writeup": "",
-   "bottom_line": "",
-   "principle": null,
-   "judged_model": null,
-   "judged_at": null,
-   "confidence": null,
-   "discharge_petitions": [],
-   "bridge": null,
-   "leadership": null,
-   "tier_stale": null,
-   "permanent_mark": null,
-   "tier_facts": {
-    "focus_votes": null,
-    "anti_focus_votes": null,
-    "anti_congresses": null,
-    "latest_congress_focus": null,
-    "lobby_money_trackaipac": null,
-    "lobby_outside_support": null,
-    "lobby_outside_oppose": null,
-    "discharge_petitions_against_own_leadership": null,
-    "party_defections_to_anti": null,
-    "breaking_anti_votes": null,
-    "areas": null,
-    "applicable_discharge_petitions": null,
-    "applicable_discharge_petitions_signed": null
    },
    "source": "fec+trackaipac_endorsed"
   },
@@ -453,6 +397,67 @@
     "applicable_discharge_petitions_signed": null
    },
    "source": "fec"
+  },
+  {
+   "name": "Angelica Duenas",
+   "party": "D",
+   "state": "CA",
+   "district": 29,
+   "chamber": "house",
+   "antiArms": true,
+   "antiArmsLevel": "yes",
+   "antiArmsBasis": "statements",
+   "evidence": [
+    "I will never vote to send U.S. weapons or military aid to Israel. (https://angelica4congress.com/)"
+   ],
+   "ps": "DEFEATED",
+   "note": "I will never vote to send U.S. weapons or military aid to Israel. (https://angelica4congress.com/)",
+   "website": "https://angelica4congress.com/",
+   "fec_ids": [
+    "H8CA29100"
+   ],
+   "primaryDate": "2026-06-02",
+   "primary_result": "WON",
+   "primary_result_source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
+   "general_result": "LOST",
+   "general_result_by": "wikipedia",
+   "result_conflict": null,
+   "endorsed_by": [
+    "trackaipac_endorsed"
+   ],
+   "antiTier": null,
+   "tier_source": null,
+   "tier_reason": null,
+   "tier_evidence": [],
+   "tier_risk": null,
+   "tier_screen": null,
+   "writeup": "",
+   "bottom_line": "",
+   "principle": null,
+   "judged_model": null,
+   "judged_at": null,
+   "confidence": null,
+   "discharge_petitions": [],
+   "bridge": null,
+   "leadership": null,
+   "tier_stale": null,
+   "permanent_mark": null,
+   "tier_facts": {
+    "focus_votes": null,
+    "anti_focus_votes": null,
+    "anti_congresses": null,
+    "latest_congress_focus": null,
+    "lobby_money_trackaipac": null,
+    "lobby_outside_support": null,
+    "lobby_outside_oppose": null,
+    "discharge_petitions_against_own_leadership": null,
+    "party_defections_to_anti": null,
+    "breaking_anti_votes": null,
+    "areas": null,
+    "applicable_discharge_petitions": null,
+    "applicable_discharge_petitions_signed": null
+   },
+   "source": "fec+trackaipac_endorsed"
   },
   {
    "name": "Joseph Tache",
