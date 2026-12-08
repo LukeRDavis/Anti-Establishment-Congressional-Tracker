@@ -41,6 +41,10 @@ VOTE_RULES = [
     "Critical transparency needs at least two of its three factors in the subject of the records "
     "themselves. A bill merely called a transparency act, reporting on arms sales or trade, ethics records "
     "about conduct between adults, or general disclosure rules do not qualify.",
+    # the user's rule: a disclosure vote loaded with a poison pill is no test of principle
+    "A disclosure measure that carries a poison pill (an unrelated or objectionable provision a principled "
+    "supporter could vote against it for) is not critical transparency: set poison_pill true and "
+    "critical_transparency false, and say in the summary what the pill was.",
     # on a motion to refer or table, the disclosure side was not worked out
     "For disclosure_position on a procedural motion, decide which side keeps the disclosure measure "
     "moving toward passage; sending it to committee or tabling it is the side against disclosure.",

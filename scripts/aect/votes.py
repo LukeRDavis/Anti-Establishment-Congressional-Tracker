@@ -79,12 +79,13 @@ For the roll call given, use the description, bill title and summary given (and 
 - measure_restricts: true if the measure or amendment being voted on itself cuts, blocks, conditions or ends the aid/sale/sanctions/hostilities/authorization; false if it provides, approves, imposes or expands them (a bill barring a country from financing or trade imposes a sanction, so it is false).
 - recipients: the foreign countries the vote is about, as English country names (e.g. ["Israel"], ["Ukraine", "Israel"], ["Iran"]). Empty if none.
 - critical_transparency: true only if the measure meets the CRITICAL TRANSPARENCY test above (a vote can be critical_transparency and not relevant to the five areas).
+- poison_pill: true if the measure, as voted on, also carries an unrelated or objectionable provision that a principled supporter of disclosure could reasonably vote against it for (a poison pill). Use your own judgment of the text; a poison-pilled disclosure vote does not count as critical transparency.
 - critical_factors: which of the test's three factors the records' own subject involves, from "child_abuse", "foreign_intelligence", "official_violence"; empty if none. critical_transparency needs at least two.
 - disclosure_position: "Yea" or "Nay": the side of this vote that favors the disclosure, for a critical_transparency vote; null otherwise.
 - summary: one plain sentence saying what the vote did, including dollar amounts and countries when known.
 
 Respond with JSON only:
-{"relevant": true|false, "area": "israel_aid"|"military_aid"|"sanctions"|"use_of_force"|"war_authorization"|"other", "neutral": true|false, "anti_position": "Yea"|"Nay"|null, "significance": "major"|"minor"|null, "severe_interventionist": true|false, "category": "arms_aid"|"war_powers"|"sanctions"|"other", "measure_restricts": true|false, "sanctions_effect": "imposes"|"eases"|null, "sovereignty_defense": true|false, "defensive_or_lend_lease": true|false, "recipients": ["..."], "critical_transparency": true|false, "critical_factors": ["..."], "disclosure_position": "Yea"|"Nay"|null, "topic": "short label", "summary": "..."}"""
+{"relevant": true|false, "area": "israel_aid"|"military_aid"|"sanctions"|"use_of_force"|"war_authorization"|"other", "neutral": true|false, "anti_position": "Yea"|"Nay"|null, "significance": "major"|"minor"|null, "severe_interventionist": true|false, "category": "arms_aid"|"war_powers"|"sanctions"|"other", "measure_restricts": true|false, "sanctions_effect": "imposes"|"eases"|null, "sovereignty_defense": true|false, "defensive_or_lend_lease": true|false, "recipients": ["..."], "critical_transparency": true|false, "poison_pill": true|false, "critical_factors": ["..."], "disclosure_position": "Yea"|"Nay"|null, "topic": "short label", "summary": "..."}"""
 
 AREAS = ("israel_aid", "military_aid", "sanctions", "use_of_force", "war_authorization")
 AREA_LABEL = {"israel_aid": "aid to Israel", "military_aid": "military aid to other countries",
@@ -518,7 +519,8 @@ def _judge(rec, judgments, budget_state):
     misfiled = bool(old and old.get("relevant") and old.get("area") == "sanctions"
                     and _RECHECK_ARMS.search(own) and not old.get("arms_rechecked"))
     # a critical-transparency verdict from before the factors were asked for is asked again
-    misfiled = misfiled or bool(old and old.get("critical_transparency") and "critical_factors" not in old)
+    misfiled = misfiled or bool(old and old.get("critical_transparency")
+                                and ("critical_factors" not in old or "poison_pill" not in old))
     if old and not misfiled and (_current(old) or (not old.get("relevant")
                                   and not _RECHECK.search(own + " " + old.get("summary", ""))
                                   and not _RECHECK_ARMS.search(own))):
@@ -570,6 +572,7 @@ def _judge(rec, judgments, budget_state):
          "sovereignty_defense": bool(result.get("sovereignty_defense")),
          "defensive_or_lend_lease": bool(result.get("defensive_or_lend_lease")),
          "critical_transparency": bool(result.get("critical_transparency")),
+         "poison_pill": bool(result.get("poison_pill")),
          "critical_factors": sorted({f for f in (result.get("critical_factors") or []) if f in CRITICAL_FACTORS}),
          "disclosure_position": result.get("disclosure_position") if result.get("disclosure_position") in ("Yea", "Nay") else None,
          "version": JUDGE_VERSION,
@@ -794,8 +797,8 @@ CRITICAL_FACTORS = ("child_abuse", "foreign_intelligence", "official_violence")
 
 def is_critical(j):
     """A vote that falls under the critical-transparency rule: the judge said so, named at least two
-    of the three factors, and said which side favors disclosure."""
-    return bool(j and j.get("critical_transparency") and j.get("disclosure_position")
+    of the three factors, said which side favors disclosure, and found no poison pill in it."""
+    return bool(j and j.get("critical_transparency") and j.get("disclosure_position") and not j.get("poison_pill")
                 and len(set(j.get("critical_factors") or []) & set(CRITICAL_FACTORS)) >= 2)
 
 
