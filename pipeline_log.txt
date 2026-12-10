@@ -21,27 +21,40 @@ AECT pipeline v10 — 2026-12-10 · 119th Congress · 2026 cycle
 
 [2] FEC candidates and finance
   [fec_candidates] 4356 active 2026 House+Senate filers
-  [fec_finance] totals for 3857 filers
+  [fec_finance] totals for 4019 filers
 
 [4c] Trackers
   [trackaipac] /congress: 1 members, 1 approved
   [trackaipac] /endorsements: 0 endorsed candidates
   [rlc] Liberty Index cache fresh
-  [rlc] endorsements: 0 candidates
+  [rlc] endorsements: 9 candidates
 
   People universe: 4466 (532 members, 3934 candidates)
 
 [4a] Roll-call votes
-  [votes_house_xml] 2947 House roll calls cached (+5 this run)
-  [votes_senate_voteview] 2592 Senate roll calls indexed from Voteview (+0 topical this run)
-  [votes_ai_relevance] 1030 topical roll calls · 151 judged relevant · 0 awaiting AI judgment
+  [votes_house_xml] 2948 House roll calls cached (+1 this run)
+  [votes_senate_voteview] 2599 Senate roll calls indexed from Voteview (+2 topical this run)
+  [ai_gemini] models available: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash
+    HTTP 429 https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?k :: {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ",     "status": "RESOURCE_EXHAUSTED",     "details": [       {         "@type": "type.googleapis.com/google.rpc.Help
+    HTTP 429 https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent?k :: {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ",     "status": "RESOURCE_EXHAUSTED",     "details": [       {         "@type": "type.googleapis.com/google.rpc.Help
+    HTTP 429 https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:generateContent?k :: {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ",     "status": "RESOURCE_EXHAUSTED",     "details": [       {         "@type": "type.googleapis.com/google.rpc.Help
+    HTTP 429 https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent?k :: {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ",     "status": "RESOURCE_EXHAUSTED",     "details": [       {         "@type": "type.googleapis.com/google.rpc.Help
+    HTTP 429 https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateCon :: {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ",     "status": "RESOURCE_EXHAUSTED",     "details": [       {         "@type": "type.googleapis.com/google.rpc.Help
+    HTTP 404 https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?k :: {   "error": {     "code": 404,     "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).",     "status": "NOT_FOUND"   } } 
+  [ai_groq] models available: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+    ✓ senate-2026-959 HR2913: major — anti=None — Cloture on the motion to proceed for HR2913, a bill authorizing support for Ukraine, was r
+    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197686, Requested 2345. Please try again in 13.392s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
+    ✓ senate-2026-957 SJRES221: major — anti=Yea — Motion to proceed on a joint resolution disapproving civilian nuclear cooperation with Sau
+  [votes_ai_relevance] 1032 topical roll calls · 152 judged relevant · 0 awaiting AI judgment
 
 [3] General information
   [primary_calendar] cache fresh
+  ⚡ ballotpedia: circuit opened (only empty responses (blocked for this host)) — skipping its remaining calls
+    HTTP 525 https://grokipedia.com/page/Nina_Linh :: <!DOCTYPE html> <!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]--> <!--[if IE 7]>    <html class="no-js ie7 oldie" lang="en-US"> <![endi
   [enrichment] refreshed 250/250 this run · 1556/4466 people have a bio
-  [ballotpedia] outcomes {'matched': 54, 'no_page': 587, 'other_state': 1} · probes: 200 140147B 'Mitchell Berman - Ballotpedia' https://ballotpedia.org/Mitchell_Berman | 200 138313B 'Bale Dalton - Ballotpedia' https://ballotpedia.org/Bale_Dalton | 200 120154B 'Conrad Cable - Ballotpedia' https://ballotpedia.org/Conrad_Cable | 200 53341B 'Johnny Garcia - Ballotpedia' https://ballotpedia.org/Johnny_Garcia | 200 231586B 'Ralph Alvarado - Ballotpedia' https://ballotpedia.org/Ralph_Alvarado | 200 176257B 'Frederick Wellman - Ballotpedia' ttps://ballotpedia.org/Frederick_Wellman
+  [ballotpedia] outcomes {'no_page': 17} · probes: 200 0B '' https://ballotpedia.org/Raymond_Smith | 200 0B '' https://ballotpedia.org/Katy_Tyndell | 200 0B '' https://ballotpedia.org/Raven_Harrison | 200 0B '' https://ballotpedia.org/Jenny_Le_Roux | 200 0B '' https://ballotpedia.org/Micah_Jones | 200 0B '' https://ballotpedia.org/Rudolph_Moise
   [wikipedia_results] 85 state election pages (87 refreshed) · 1308 result boxes
-  [poll_closes] cached
+  [poll_closes] first poll-closing time for 51 states on 2026-11-03
   [poll_closes] cached
   [poll_closes] cached
   [poll_closes] cached
@@ -1164,35 +1177,33 @@ AECT pipeline v10 — 2026-12-10 · 119th Congress · 2026 cycle
   [poll_closes] cached
   [poll_closes] cached
   [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
 
 [4b] Candidate positions (AI research)
-  [fec_websites] looked up 2 committees · 911 campaign websites known
+  [fec_websites] looked up 0 committees · 911 campaign websites known
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.votejohnmills.org/
-  [ai_gemini] models available: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash
-    HTTP 429 https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?k :: {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ",     "status": "RESOURCE_EXHAUSTED",     "details": [       {         "@type": "type.googleapis.com/google.rpc.Help
-    HTTP 429 https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent?k :: {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ",     "status": "RESOURCE_EXHAUSTED",     "details": [       {         "@type": "type.googleapis.com/google.rpc.Help
-    HTTP 429 https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:generateContent?k :: {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ",     "status": "RESOURCE_EXHAUSTED",     "details": [       {         "@type": "type.googleapis.com/google.rpc.Help
-    HTTP 429 https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent?k :: {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ",     "status": "RESOURCE_EXHAUSTED",     "details": [       {         "@type": "type.googleapis.com/google.rpc.Help
-    HTTP 429 https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateCon :: {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ",     "status": "RESOURCE_EXHAUSTED",     "details": [       {         "@type": "type.googleapis.com/google.rpc.Help
-    HTTP 404 https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?k :: {   "error": {     "code": 404,     "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).",     "status": "NOT_FOUND"   } } 
   ⚡ ai_gemini: circuit opened (every available model is over quota or retired) — skipping its remaining calls
     HTTP 403 https://www.rajaforil.com/ :: <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA
-  [ai_groq] models available: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
     URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)> :: https://www.danforusa.com/
+    RemoteDisconnected: Remote end closed connection without response :: https://amyroma.com/
     URLError: <urlopen error [Errno -3] Temporary failure in name resolution> :: https://www.alanpardee.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.mandelforcongress.us/
     HTTP 403 https://driscoll4congress.com/ :: error code: 1000 
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.erbeckforohio.com/
+    HTTP 502 https://www.aaronforny23.com/ :: <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx</center> </body> </html> 
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.raymondesmithjr.com/
-    URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)> :: https://meganorourkeforcongress.com/
+    URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'meganorourkeforcongress.com'. (_ssl.c:1018)> :: https://meganorourkeforcongress.com/
     URLError: <urlopen error [Errno -3] Temporary failure in name resolution> :: https://leejohnsonforsc.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.danformaine.com/
     URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)> :: https://www.alexhawkinsforcongress.com/
     URLError: <urlopen error [Errno -5] No address associated with hostname> :: https://rickjakious.com/
+    HTTP 520 https://rondakennedy.com/ :: error code: 520 
+    RemoteDisconnected: Remote end closed connection without response :: https://vincentmatriscianoforcongress.com/
     URLError: <urlopen error [Errno -5] No address associated with hostname> :: https://voteanna4congress.com/
-    URLError: <urlopen error [Errno 104] Connection reset by peer> :: https://joshcowenmi.com/
+    URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)> :: https://joshcowenmi.com/
     URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)> :: https://www.katherinealeman.com/
-    HTTP 503 https://www.chrisbrandlin.com/ :: The deployment is currently unavailable  DEPLOYMENT_PAUSED  iad1::jm25h-1796871271315-6894fd8b0348 
+    HTTP 503 https://www.chrisbrandlin.com/ :: The deployment is currently unavailable  DEPLOYMENT_PAUSED  cle1::27g55-1796931302793-8266c3e3678d 
     URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)> :: https://timmyersforcongress.com/
     URLError: <urlopen error [Errno -5] No address associated with hostname> :: https://dalourny.nyc/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://roperforcongress.com/
@@ -1217,29 +1228,35 @@ AECT pipeline v10 — 2026-12-10 · 119th Congress · 2026 cycle
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.loritadaniels.com/
     URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)> :: https://michelleforconnecticut.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.phillipformaine.com/
+    HTTP 403 https://billflemingforcongress.com/ :: <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://amandapohlforcongress.com/
-    URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.sandygajapathyforcongress.com/
+    HTTP 403 https://billbledsoeforcongress.com/ :: 403 Forbidden
     HTTP 403 https://jasonknight.org/ :: <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA
     URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)> :: https://www.votechucksmith.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.marciannarino.com/
+    RemoteDisconnected: Remote end closed connection without response :: https://bobgoodforcongress.com/
     URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'eddiespeirforcongress.com'. (_ssl.c:1018)> :: https://eddiespeirforcongress.com/
+    RemoteDisconnected: Remote end closed connection without response :: https://deliasmithforcongress.com/
     URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)> :: https://willfurryforcongress.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.hunt4congress.com/
     URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)> :: https://stevelondonforcongress.com/
     URLError: <urlopen error timed out> :: https://melforcolorado.com/
+    RemoteDisconnected: Remote end closed connection without response :: https://gandyfornm.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.fredhinojosaforcongress.com/
-    HTTP 403 https://www.reaganboxforcongress.com/ :: 403 | Access blocked 
+    HTTP 520 https://www.reaganboxforcongress.com/ :: error code: 520 
     URLError: <urlopen error [Errno -3] Temporary failure in name resolution> :: https://esparzaforcongress.com/
+    RemoteDisconnected: Remote end closed connection without response :: https://seanpond.com/
     URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)> :: https://www.billyforsd.com/
-    HTTP 503 https://www.levforcongress.org/ :: The deployment is currently unavailable  DEPLOYMENT_PAUSED  iad1::flfld-1796871425335-91eb40c746bb 
+    HTTP 503 https://www.levforcongress.org/ :: The deployment is currently unavailable  DEPLOYMENT_PAUSED  cle1::rtzbl-1796931452237-92297f2a30e4 
     HTTP 401 https://miracleforthefuture.com/ ::   <!doctype html> <html xmlns:og="http://opengraphprotocol.org/schema/" xmlns:fb="http://www.facebook.com/2008/fbml" itemscope itemtype="http://schema.org/Thing
     URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.goodmanforillinois.com'. (_ssl.c:1018)> :: https://www.goodmanforillinois.com/
     URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.piniforcongress.com'. (_ssl.c:1018)> :: https://www.piniforcongress.com/
     HTTP 401 https://www.jadesimmonsforsenate.com/ :: <!DOCTYPE HTML> <html> <head>    <title>Private Site</title>    <meta charset="UTF-8">   <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://blackwolfforsenate.com/
-    URLError: <urlopen error [Errno 101] Network is unreachable> :: https://lanaleguia.com/
+    URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)> :: https://lanaleguia.com/
     HTTP 403 https://marksuforcongress.com/ :: <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.jahmieljacksonforcongress.com/
+    RemoteDisconnected: Remote end closed connection without response :: https://thorpforcongress.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.tamiewilsonforus.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.tamiewilsonforus.com/
     HTTP 526 https://christianhurdforcongress.com/ :: error code: 526 
@@ -1258,11 +1275,13 @@ AECT pipeline v10 — 2026-12-10 · 119th Congress · 2026 cycle
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://infoforpurviforcongress.com/
     URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.maurogarzaforcongress.com'. (_ssl.c:1018)> :: https://www.maurogarzaforcongress.com/
     HTTP 502 https://simsfortexas.org/ :: <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>openresty</center> </body> </html> 
+    HTTP 520 https://colbyforflorida.com/ :: error code: 520 
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.depalisforcongress.com/
     URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)> :: https://mcgrathforcongress.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://wiliamtaggart.org/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://wiliamtaggart.org/
-  [ai_positions] researched 4 this run (no_source: 1499, wikipedia_text: 2, campaign_site_text: 2) · 2691 total · 21 with cited anti-interventionist positions
+    URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.sandygajapathyforcongress.com/
+  [ai_positions] researched 0 this run (no_source: 1497) · 2691 total · 21 with cited anti-interventionist positions
 
 [4d] Outside spending
   [fec_outside_spending] refreshed 134, 459 candidates with outside-spending records
@@ -1271,10 +1290,9 @@ AECT pipeline v10 — 2026-12-10 · 119th Congress · 2026 cycle
   [discharge_petitions] cached
 
 [4e] Reliable vs soft anti-establishment (AI over scraped dossiers)
-    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 196941, Requested 6220. Please try again in 22m45.552s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
-    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197255, Requested 6462. Please try again in 26m45.744s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
-    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 194429, Requested 6235. Please try again in 4m46.848s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
     HTTP 400 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}} 
+    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198396, Requested 6085. Please try again in 32m15.792s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
+    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 194799, Requested 6202. Please try again in 7m12.432s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
   ⚡ ai_groq: circuit opened (every available model failed or is over quota) — skipping its remaining calls
   [ai_mistral] models available: mistral-medium-latest, mistral-medium, mistral-medium-3-5, mistral-medium-3.5
     HTTP 429 https://api.mistral.ai/v1/chat/completions :: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","raw_status_code":429}
@@ -1293,21 +1311,21 @@ AECT pipeline v10 — 2026-12-10 · 119th Congress · 2026 cycle
     HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy
     HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy
     HTTP 404 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"0 endpoints out of 1 requested are available matching your guardrail restrictions and data policy. We removed them for the following reasons (an endpoint may have matched multiple reasons):\nFree model training violation (account settings): 1 endpoint excluded; configurable at https://openrouter.ai/settings/privacy\nZDR violation (account settings): 1 endpoint excluded; config
-    HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy_hin
     HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy
+    HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy_hin
   ⚡ ai_openrouter: circuit opened (every available model failed or is over quota) — skipping its remaining calls
   [establishment_tiers] 26 hard · 149 soft · judged 40 with AI this run · verdicts from AI 175, rule 0 · AI has reviewed (current standard) 686 of 697 members and running candidates (551 with signals)
 
 [5] Prediction markets
   [market_polymarket] 800 catalog pages scanned · 43 open congressional markets
   [market_kalshi_races] 470 House/Senate race events
-  [market_kalshi] 40 pages · 20578 political markets
-  [market_predictit] 527 live contracts
-  [markets] 21443 market outcomes loaded · 18 tracked people matched
+  [market_kalshi] 40 pages · 20325 political markets
+  [market_predictit] 529 live contracts
+  [markets] 21192 market outcomes loaded · 18 tracked people matched
   [market_kalshi_settled] 769 settled race outcomes
   [market_settlements] 910 candidates called by settled markets, 8 with markets disagreeing
   [poll_closes] cached
-  [results_cross_check] called by both 772 · Wikipedia only 274 · markets only 91 · conflicting 9
+  [results_cross_check] called by both 772 · Wikipedia only 276 · markets only 91 · conflicting 9
   [poll_closes] cached
   [election_night] 108 races frozen at poll close · 118 called
 
@@ -1324,13 +1342,12 @@ ai_gemini                    —              0  HTTP 429 https://generativelang
 ai_groq                      —              0  HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model 
 ai_mistral                   —              0  HTTP 429 https://api.mistral.ai/v1/chat/completions :: {"object":"error","message":"Rate limit exceeded","type
 ai_openrouter                —              0  HTTP 404 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"0 endpoints out of 1 requested 
-ai_positions                 OK          2691  researched 4 this run (no_source: 1499, wikipedia_text: 2, campaign_site_text: 2) · 2691 total · 21 with cited
-ballotpedia                  OK            54  outcomes {'matched': 54, 'no_page': 587, 'other_state': 1} · probes: 200 140147B 'Mitchell Berman - Ballotpedi
+ai_positions                 OK          2691  researched 0 this run (no_source: 1497) · 2691 total · 21 with cited anti-interventionist positions
+ballotpedia                  FAIL           0  circuit opened: only empty responses (blocked for this host)
 campaign_sites               —              0  URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.votejohnmills.org/
 committees                   OK            10  10 committees for planks power, anti_arms
 congress_gov                 OK           539  2 current members in Congress.gov not in roster files
 discharge_petitions          OK            60  cached
-dossier_ballotpedia          —              0  
 dossier_grokipedia           —              0  
 dossier_news_bing            —              0  
 dossier_news_google          —              0  
@@ -1340,29 +1357,30 @@ enrichment                   OK          1556  refreshed 250/250 this run · 155
 establishment_tiers          OK            26  26 hard · 149 soft · judged 40 with AI this run · verdicts from AI 175, rule 0 · AI has reviewed (current stan
 fec_candidates               OK          4356  4356 active 2026 House+Senate filers
 fec_employers                —              0  
-fec_finance                  OK          3857  totals for 3857 filers
+fec_finance                  OK          4019  totals for 4019 filers
 fec_outside_spending         OK           459  refreshed 134, 459 candidates with outside-spending records
-fec_websites                 OK           911  looked up 2 committees · 911 campaign websites known
-grokipedia                   —              0  
-market_kalshi                OK         20578  40 pages · 20578 political markets
+fec_websites                 OK           911  looked up 0 committees · 911 campaign websites known
+grokipedia                   —              0  HTTP 525 https://grokipedia.com/page/Nina_Linh :: <!DOCTYPE html> <!--[if lt IE 7]> <html class="no-js ie6 old
+history_bills                —              0  
+market_kalshi                OK         20325  40 pages · 20325 political markets
 market_kalshi_races          OK           295  470 House/Senate race events
 market_kalshi_senate         —              0  
 market_kalshi_settled        OK           769  769 settled race outcomes
 market_polymarket            OK            43  800 catalog pages scanned · 43 open congressional markets
-market_predictit             OK           527  527 live contracts
+market_predictit             OK           529  529 live contracts
 market_settlements           OK           918  910 candidates called by settled markets, 8 with markets disagreeing
-markets                      OK            18  21443 market outcomes loaded · 18 tracked people matched
+markets                      OK            18  21192 market outcomes loaded · 18 tracked people matched
 poll_closes                  OK            51  cached
 primary_calendar             OK            50  cache fresh
 reform                       OK            77  cached
-results_cross_check          OK          1146  called by both 772 · Wikipedia only 274 · markets only 91 · conflicting 9
-rlc                          OK           283  endorsements: 0 candidates
+results_cross_check          OK          1148  called by both 772 · Wikipedia only 276 · markets only 91 · conflicting 9
+rlc                          OK           283  endorsements: 9 candidates
 roster_house                 OK           432  432 Representatives + 6 delegates, 3 vacancies (published December 3, 2026)
 roster_senate                OK           100  no longer voting (roster file stale): Ben Luján
 trackaipac                   OK             1  /endorsements: 0 endorsed candidates
-votes_ai_relevance           OK           151  1030 topical roll calls · 151 judged relevant · 0 awaiting AI judgment
-votes_house_xml              OK          2947  2026 roll 347: no <vote-metadata> (root <xml>)
-votes_senate_voteview        OK          2592  2592 Senate roll calls indexed from Voteview (+0 topical this run)
+votes_ai_relevance           OK           152  1032 topical roll calls · 152 judged relevant · 0 awaiting AI judgment
+votes_house_xml              OK          2948  2026 roll 348: no <vote-metadata> (root <xml>)
+votes_senate_voteview        OK          2599  2599 Senate roll calls indexed from Voteview (+2 topical this run)
 votes_senate_xml             —              0  
 wikipedia                    —              0  
 wikipedia_results            OK            85  85 state election pages (87 refreshed) · 1308 result boxes
@@ -1376,7 +1394,7 @@ wikipedia_results            OK            85  85 state election pages (87 refre
   "I": 2
  },
  "anti_candidates": 8,
- "relevant_votes": 151,
+ "relevant_votes": 152,
  "odds": 18,
  "history_events_added": 0
 }
