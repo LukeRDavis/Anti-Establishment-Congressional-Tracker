@@ -1,13 +1,13 @@
 {
- "run_at": "2026-12-10T19:57:58.961363+00:00",
- "runtime_s": 1779,
+ "run_at": "2026-12-11T10:34:12.665059+00:00",
+ "runtime_s": 1694,
  "congress": 119,
  "cycle": 2026,
  "ai_calls": {
   "gemini": 0,
   "xai": 0,
   "openrouter": 0,
-  "groq": 2,
+  "groq": 9,
   "cerebras": 0,
   "mistral": 0,
   "failed": 41
@@ -110,16 +110,16 @@
   },
   "votes_house_xml": {
    "ok": true,
-   "count": 2948,
-   "requests": 25,
+   "count": 2955,
+   "requests": 31,
    "failures": 3,
    "errors": [
-    "2026 roll 348: no <vote-metadata> (root <xml>)",
-    "2026 roll 349: no <vote-metadata> (root <xml>)",
-    "2026 roll 350: no <vote-metadata> (root <xml>)"
+    "2026 roll 355: no <vote-metadata> (root <xml>)",
+    "2026 roll 356: no <vote-metadata> (root <xml>)",
+    "2026 roll 357: no <vote-metadata> (root <xml>)"
    ],
    "notes": [
-    "2948 House roll calls cached (+1 this run)"
+    "2955 House roll calls cached (+7 this run)"
    ]
   },
   "votes_senate_xml": {
@@ -153,12 +153,12 @@
   },
   "fec_finance": {
    "ok": true,
-   "count": 4019,
+   "count": 3980,
    "requests": 46,
    "failures": 0,
    "errors": [],
    "notes": [
-    "totals for 4019 filers"
+    "totals for 3980 filers"
    ]
   },
   "trackaipac": {
@@ -185,21 +185,13 @@
   },
   "votes_senate_voteview": {
    "ok": true,
-   "count": 2599,
+   "count": 2601,
    "requests": 3,
    "failures": 0,
    "errors": [],
    "notes": [
-    "2599 Senate roll calls indexed from Voteview (+2 topical this run)"
+    "2601 Senate roll calls indexed from Voteview (+1 topical this run)"
    ]
-  },
-  "history_bills": {
-   "ok": null,
-   "count": 0,
-   "requests": 2,
-   "failures": 0,
-   "errors": [],
-   "notes": []
   },
   "ai_gemini": {
    "ok": null,
@@ -221,13 +213,13 @@
   "ai_groq": {
    "ok": null,
    "count": 0,
-   "requests": 7,
+   "requests": 15,
    "failures": 5,
    "errors": [
-    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197686, Requested 2345. Please try again in 13.392s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
+    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199488, Requested 2551. Please try again in 14m40.848s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
+    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197434, Requested 6672. Please try again in 29m33.792s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
     "HTTP 400 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_request_error\",\"param\":\"messages\",\"code\":\"context_length_exceeded\"}} ",
-    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198396, Requested 6085. Please try again in 32m15.792s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
-    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 194799, Requested 6202. Please try again in 7m12.432s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
+    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199161, Requested 5777. Please try again in 35m33.216s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
     "circuit opened: every available model failed or is over quota"
    ],
    "notes": [
@@ -236,12 +228,12 @@
   },
   "votes_ai_relevance": {
    "ok": true,
-   "count": 152,
+   "count": 153,
    "requests": 0,
    "failures": 0,
    "errors": [],
    "notes": [
-    "1032 topical roll calls \u00b7 152 judged relevant \u00b7 0 awaiting AI judgment"
+    "1036 topical roll calls \u00b7 153 judged relevant \u00b7 0 awaiting AI judgment"
    ]
   },
   "primary_calendar": {
@@ -255,21 +247,19 @@
    ]
   },
   "ballotpedia": {
-   "ok": false,
-   "count": 0,
-   "requests": 17,
-   "failures": 1,
-   "errors": [
-    "circuit opened: only empty responses (blocked for this host)"
-   ],
+   "ok": true,
+   "count": 50,
+   "requests": 650,
+   "failures": 0,
+   "errors": [],
    "notes": [
-    "outcomes {'no_page': 17} \u00b7 probes: 200 0B '' https://ballotpedia.org/Raymond_Smith | 200 0B '' https://ballotpedia.org/Katy_Tyndell | 200 0B '' https://ballotpedia.org/Raven_Harrison | 200 0B '' https://ballotpedia.org/Jenny_Le_Roux | 200 0B '' https://ballotpedia.org/Micah_Jones | 200 0B '' https://ballotpedia.org/Rudolph_Moise"
+    "outcomes {'matched': 50, 'no_page': 598, 'other_state': 2} \u00b7 probes: 200 690511B 'Thomas Massie - Ballotpedia' https://ballotpedia.org/Thomas_Massie | 200 190441B 'Analilia Mejia - Ballotpedia' https://ballotpedia.org/Analilia_Mejia | 200 426972B 'Kat Cammack - Ballotpedia' https://ballotpedia.org/Kat_Cammack | 404 //ballotpedia.org/Jes%C3%BAs_Garc%C3%ADa | 200 52770B 'Ashley Bell - Ballotpedia' https://ballotpedia.org/Ashley_Bell | 200 160925B 'Darializa Avila Chevalier - Ballotpedia' allotpedia.org/Darializa_Avila_Chevalier"
    ]
   },
   "wikipedia": {
    "ok": null,
    "count": 0,
-   "requests": 586,
+   "requests": 382,
    "failures": 0,
    "errors": [],
    "notes": []
@@ -277,11 +267,9 @@
   "grokipedia": {
    "ok": null,
    "count": 0,
-   "requests": 168,
-   "failures": 1,
-   "errors": [
-    "HTTP 525 https://grokipedia.com/page/Nina_Linh :: <!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
-   ],
+   "requests": 66,
+   "failures": 0,
+   "errors": [],
    "notes": []
   },
   "enrichment": {
@@ -307,11 +295,36 @@
   "poll_closes": {
    "ok": true,
    "count": 51,
-   "requests": 2,
+   "requests": 1,
    "failures": 0,
    "errors": [],
    "notes": [
-    "first poll-closing time for 51 states on 2026-11-03",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
     "cached",
     "cached",
     "cached",
@@ -1437,31 +1450,63 @@
     "cached",
     "cached",
     "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
+    "cached",
     "cached"
    ]
   },
   "fec_websites": {
    "ok": true,
-   "count": 911,
-   "requests": 0,
+   "count": 928,
+   "requests": 24,
    "failures": 0,
    "errors": [],
    "notes": [
-    "looked up 0 committees \u00b7 911 campaign websites known"
+    "looked up 24 committees \u00b7 928 campaign websites known"
    ]
   },
   "campaign_sites": {
    "ok": null,
    "count": 0,
-   "requests": 143,
-   "failures": 98,
+   "requests": 155,
+   "failures": 91,
    "errors": [
     "URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.votejohnmills.org/",
     "HTTP 403 https://www.rajaforil.com/ :: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA",
     "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)> :: https://www.danforusa.com/",
-    "RemoteDisconnected: Remote end closed connection without response :: https://amyroma.com/",
     "URLError: <urlopen error [Errno -3] Temporary failure in name resolution> :: https://www.alanpardee.com/",
-    "URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.mandelforcongress.us/"
+    "URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.mandelforcongress.us/",
+    "URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.erbeckforohio.com/"
    ],
    "notes": []
   },
@@ -1472,17 +1517,17 @@
    "failures": 0,
    "errors": [],
    "notes": [
-    "researched 0 this run (no_source: 1497) \u00b7 2691 total \u00b7 21 with cited anti-interventionist positions"
+    "researched 5 this run (no_source: 1474, campaign_site_text: 5) \u00b7 2691 total \u00b7 21 with cited anti-interventionist positions"
    ]
   },
   "fec_outside_spending": {
    "ok": true,
    "count": 459,
-   "requests": 134,
+   "requests": 154,
    "failures": 0,
    "errors": [],
    "notes": [
-    "refreshed 134, 459 candidates with outside-spending records"
+    "refreshed 154, 459 candidates with outside-spending records"
    ]
   },
   "discharge_petitions": {
@@ -1495,18 +1540,26 @@
     "cached"
    ]
   },
-  "dossier_grokipedia": {
+  "dossier_news_google": {
    "ok": null,
    "count": 0,
-   "requests": 40,
+   "requests": 83,
    "failures": 0,
    "errors": [],
    "notes": []
   },
-  "dossier_news_google": {
+  "dossier_wikipedia": {
    "ok": null,
    "count": 0,
-   "requests": 80,
+   "requests": 35,
+   "failures": 0,
+   "errors": [],
+   "notes": []
+  },
+  "dossier_grokipedia": {
+   "ok": null,
+   "count": 0,
+   "requests": 40,
    "failures": 0,
    "errors": [],
    "notes": []
@@ -1539,26 +1592,10 @@
     "models available: nvidia/nemotron-3-ultra-550b-a55b:free, google/gemma-4-31b-it:free, google/gemma-4-26b-a4b-it:free, nvidia/nemotron-3.5-super-vl:free, openrouter/free"
    ]
   },
-  "dossier_wikipedia": {
+  "dossier_ballotpedia": {
    "ok": null,
    "count": 0,
-   "requests": 25,
-   "failures": 0,
-   "errors": [],
-   "notes": []
-  },
-  "dossier_news_bing": {
-   "ok": null,
-   "count": 0,
-   "requests": 1,
-   "failures": 0,
-   "errors": [],
-   "notes": []
-  },
-  "fec_employers": {
-   "ok": null,
-   "count": 0,
-   "requests": 1,
+   "requests": 19,
    "failures": 0,
    "errors": [],
    "notes": []
@@ -1570,7 +1607,7 @@
    "failures": 0,
    "errors": [],
    "notes": [
-    "26 hard \u00b7 149 soft \u00b7 judged 40 with AI this run \u00b7 verdicts from AI 175, rule 0 \u00b7 AI has reviewed (current standard) 686 of 697 members and running candidates (551 with signals)"
+    "26 hard \u00b7 167 soft \u00b7 judged 40 with AI this run \u00b7 verdicts from AI 193, rule 0 \u00b7 AI has reviewed (current standard) 660 of 661 members and running candidates (544 with signals)"
    ]
   },
   "market_polymarket": {
@@ -1603,22 +1640,22 @@
   },
   "market_kalshi": {
    "ok": true,
-   "count": 20325,
+   "count": 20118,
    "requests": 40,
    "failures": 0,
    "errors": [],
    "notes": [
-    "40 pages \u00b7 20325 political markets"
+    "40 pages \u00b7 20118 political markets"
    ]
   },
   "market_predictit": {
    "ok": true,
-   "count": 529,
+   "count": 515,
    "requests": 1,
    "failures": 0,
    "errors": [],
    "notes": [
-    "529 live contracts"
+    "515 live contracts"
    ]
   },
   "markets": {
@@ -1628,7 +1665,7 @@
    "failures": 0,
    "errors": [],
    "notes": [
-    "21192 market outcomes loaded \u00b7 18 tracked people matched"
+    "20971 market outcomes loaded \u00b7 18 tracked people matched"
    ]
   },
   "market_kalshi_settled": {
@@ -1653,22 +1690,22 @@
   },
   "results_cross_check": {
    "ok": true,
-   "count": 1148,
+   "count": 1155,
    "requests": 0,
    "failures": 0,
    "errors": [],
    "notes": [
-    "called by both 772 \u00b7 Wikipedia only 276 \u00b7 markets only 91 \u00b7 conflicting 9"
+    "called by both 807 \u00b7 Wikipedia only 283 \u00b7 markets only 43 \u00b7 conflicting 22"
    ]
   },
   "election_night": {
    "ok": true,
-   "count": 136,
+   "count": 155,
    "requests": 0,
    "failures": 0,
    "errors": [],
    "notes": [
-    "108 races frozen at poll close \u00b7 118 called"
+    "124 races frozen at poll close \u00b7 133 called"
    ]
   },
   "committees": {
@@ -1694,14 +1731,14 @@
  },
  "summary": {
   "members": 532,
-  "anti_members": 172,
+  "anti_members": 191,
   "anti_by_party": {
    "R": 3,
-   "D": 167,
+   "D": 186,
    "I": 2
   },
   "anti_candidates": 8,
-  "relevant_votes": 152,
+  "relevant_votes": 153,
   "odds": 18,
   "history_events_added": 0
  }
