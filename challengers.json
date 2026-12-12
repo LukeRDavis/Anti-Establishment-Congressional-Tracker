@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T10:34:13.676904+00:00",
+ "generated_at": "2026-12-12T06:16:05.369782+00:00",
  "challengers": [
   {
    "name": "Angelica Duenas",
@@ -120,84 +120,6 @@
     "applicable_discharge_petitions_signed": null
    },
    "source": "fec"
-  },
-  {
-   "name": "Melat Kiros",
-   "party": "D",
-   "state": "CO",
-   "district": 1,
-   "chamber": "house",
-   "antiArms": true,
-   "antiArmsLevel": "yes",
-   "antiArmsBasis": "statements",
-   "evidence": [
-    "Arms Embargo (https://www.kirosforco.com/)"
-   ],
-   "ps": "ELECTED",
-   "note": "Arms Embargo (https://www.kirosforco.com/)",
-   "website": "https://www.kirosforco.com/",
-   "fec_ids": [
-    "H6CO01273"
-   ],
-   "primaryDate": "2026-06-30",
-   "primary_result": "WON",
-   "primary_result_source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Colorado",
-   "general_result": "WON",
-   "general_result_by": "both",
-   "result_conflict": null,
-   "endorsed_by": [
-    "trackaipac_endorsed"
-   ],
-   "antiTier": "soft",
-   "tier_source": "ai:groq",
-   "tier_reason": "No legislative record exists to verify anti-interventionist voting behavior on the anchor issue of aid to Israel.",
-   "tier_evidence": [
-    {
-     "claim": "Kiros supports an embargo on all arms sales to Israel and opposes continued U.S. military aid to Israel.",
-     "url": "https://en.wikipedia.org/wiki/Melat_Kiros"
-    },
-    {
-     "claim": "Kiros has cast no counted roll calls in Congress.",
-     "url": "https://en.wikipedia.org/wiki/Melat_Kiros"
-    },
-    {
-     "claim": "Three Super PACs spent $1.3 million on advertisements attacking Kiros in the campaign's last two months.",
-     "url": "https://en.wikipedia.org/wiki/Melat_Kiros"
-    }
-   ],
-   "tier_risk": {
-    "capital": "low",
-    "notes": "As a first-term member with no votes, her future behavior is entirely unproven despite strong campaign rhetoric.",
-    "political": "low"
-   },
-   "tier_screen": "marked anti on the focus issue by votes or statements",
-   "writeup": "Melat Kiros is a newly elected Democrat representing Colorado's 1st district who has no prior legislative record. Her campaign platform explicitly supports an arms embargo on Israel and opposes U.S. military aid, positioning her as a strong anti-interventionist on the anchor issue. However, she has cast zero roll-call votes in Congress, meaning there is no evidence of her voting against aid to Israel or other interventionist measures. While she was targeted by $1.3 million in outside spending from pro-Israel groups, which suggests her positions are substantive, the lack of a voting record prevents verification of her consistency. Her donors include law firms and universities, but no specific Israel lobby money is recorded. Without a track record of breaking with her party on the floor, her reliability as an anti-establishment ally cannot be established.",
-   "bottom_line": "Does not count because she has no legislative record of anti-Israel aid votes and no breaking anti-interventionist votes to prove reliability.",
-   "principle": "unclear",
-   "judged_model": "qwen/qwen3.8-27b",
-   "judged_at": "2026-12-09T00:45:41.917250+00:00",
-   "confidence": 95,
-   "discharge_petitions": [],
-   "bridge": null,
-   "leadership": null,
-   "tier_stale": false,
-   "permanent_mark": null,
-   "tier_facts": {
-    "focus_votes": 0,
-    "anti_focus_votes": 0,
-    "anti_congresses": [],
-    "latest_congress_focus": null,
-    "lobby_money_trackaipac": 0,
-    "lobby_outside_support": 0,
-    "lobby_outside_oppose": 0,
-    "discharge_petitions_against_own_leadership": 0,
-    "party_defections_to_anti": 0,
-    "breaking_anti_votes": 0,
-    "areas": {},
-    "applicable_discharge_petitions": 0,
-    "applicable_discharge_petitions_signed": 0
-   },
-   "source": "fec+trackaipac_endorsed"
   },
   {
    "name": "William Lawrence",
