@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T00:29:22.856142+00:00",
+ "generated_at": "2026-12-13T13:33:09.216803+00:00",
  "challengers": [
   {
    "name": "Angelica Duenas",
@@ -61,65 +61,6 @@
     "applicable_discharge_petitions_signed": null
    },
    "source": "fec+trackaipac_endorsed"
-  },
-  {
-   "name": "Samuel Hennessy",
-   "party": "G",
-   "state": "MD",
-   "district": 4,
-   "chamber": "house",
-   "antiArms": true,
-   "antiArmsLevel": "soft",
-   "antiArmsBasis": "statements",
-   "evidence": [
-    "I\u2019m running for Congress. Glenn Blumenthal and I confront Blinken on the US-Israeli genocide. (https://www.samhusseini.com/)"
-   ],
-   "ps": "RESULTS_PENDING",
-   "note": "I\u2019m running for Congress. Glenn Blumenthal and I confront Blinken on the US-Israeli genocide. (https://www.samhusseini.com/)",
-   "website": "https://www.samhusseini.com/",
-   "fec_ids": [
-    "H6MD04399"
-   ],
-   "primaryDate": "2026-06-23",
-   "primary_result": null,
-   "primary_result_source": null,
-   "general_result": null,
-   "general_result_by": null,
-   "result_conflict": null,
-   "endorsed_by": [],
-   "antiTier": null,
-   "tier_source": null,
-   "tier_reason": null,
-   "tier_evidence": [],
-   "tier_risk": null,
-   "tier_screen": null,
-   "writeup": "",
-   "bottom_line": "",
-   "principle": null,
-   "judged_model": null,
-   "judged_at": null,
-   "confidence": null,
-   "discharge_petitions": [],
-   "bridge": null,
-   "leadership": null,
-   "tier_stale": null,
-   "permanent_mark": null,
-   "tier_facts": {
-    "focus_votes": null,
-    "anti_focus_votes": null,
-    "anti_congresses": null,
-    "latest_congress_focus": null,
-    "lobby_money_trackaipac": null,
-    "lobby_outside_support": null,
-    "lobby_outside_oppose": null,
-    "discharge_petitions_against_own_leadership": null,
-    "party_defections_to_anti": null,
-    "breaking_anti_votes": null,
-    "areas": null,
-    "applicable_discharge_petitions": null,
-    "applicable_discharge_petitions_signed": null
-   },
-   "source": "fec"
   },
   {
    "name": "William Lawrence",
