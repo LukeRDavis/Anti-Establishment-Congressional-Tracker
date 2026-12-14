@@ -1,16 +1,16 @@
 {
- "run_at": "2026-12-13T13:33:07.767685+00:00",
- "runtime_s": 1969,
+ "run_at": "2026-12-14T06:49:51.834035+00:00",
+ "runtime_s": 1919,
  "congress": 119,
  "cycle": 2026,
  "ai_calls": {
   "gemini": 0,
   "xai": 0,
   "openrouter": 0,
-  "groq": 29,
+  "groq": 21,
   "cerebras": 0,
   "mistral": 0,
-  "failed": 42
+  "failed": 17
  },
  "streams": {
   "key:CONGRESS_KEY": {
@@ -153,12 +153,12 @@
   },
   "fec_finance": {
    "ok": true,
-   "count": 4027,
+   "count": 3892,
    "requests": 46,
    "failures": 0,
    "errors": [],
    "notes": [
-    "totals for 4027 filers"
+    "totals for 3892 filers"
    ]
   },
   "trackaipac": {
@@ -175,64 +175,22 @@
   "rlc": {
    "ok": true,
    "count": 283,
-   "requests": 8,
+   "requests": 4,
    "failures": 0,
    "errors": [],
    "notes": [
-    "house: 221 scores parsed from Liberty-Index-2026-US-House.pdf",
-    "senate: 54 scores parsed from Liberty-Index-2026-US-Senate.pdf",
+    "Liberty Index cache fresh",
     "endorsements: 9 candidates"
    ]
   },
   "votes_senate_voteview": {
    "ok": true,
    "count": 2605,
-   "requests": 3,
-   "failures": 0,
-   "errors": [],
-   "notes": [
-    "2605 Senate roll calls indexed from Voteview (+1 topical this run)"
-   ]
-  },
-  "history_bills": {
-   "ok": null,
-   "count": 0,
    "requests": 2,
    "failures": 0,
    "errors": [],
-   "notes": []
-  },
-  "ai_gemini": {
-   "ok": null,
-   "count": 0,
-   "requests": 7,
-   "failures": 7,
-   "errors": [
-    "HTTP 429 https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?k :: {   \"error\": {     \"code\": 429,     \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",     \"status\": \"RESOURCE_EXHAUSTED\",     \"details\": [       {         \"@type\": \"type.googleapis.com/google.rpc.Help",
-    "HTTP 429 https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent?k :: {   \"error\": {     \"code\": 429,     \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",     \"status\": \"RESOURCE_EXHAUSTED\",     \"details\": [       {         \"@type\": \"type.googleapis.com/google.rpc.Help",
-    "HTTP 429 https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:generateContent?k :: {   \"error\": {     \"code\": 429,     \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",     \"status\": \"RESOURCE_EXHAUSTED\",     \"details\": [       {         \"@type\": \"type.googleapis.com/google.rpc.Help",
-    "HTTP 429 https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent?k :: {   \"error\": {     \"code\": 429,     \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",     \"status\": \"RESOURCE_EXHAUSTED\",     \"details\": [       {         \"@type\": \"type.googleapis.com/google.rpc.Help",
-    "HTTP 429 https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateCon :: {   \"error\": {     \"code\": 429,     \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",     \"status\": \"RESOURCE_EXHAUSTED\",     \"details\": [       {         \"@type\": \"type.googleapis.com/google.rpc.Help",
-    "HTTP 404 https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?k :: {   \"error\": {     \"code\": 404,     \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",     \"status\": \"NOT_FOUND\"   } } "
-   ],
    "notes": [
-    "models available: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash"
-   ]
-  },
-  "ai_groq": {
-   "ok": null,
-   "count": 0,
-   "requests": 34,
-   "failures": 5,
-   "errors": [
-    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199091, Requested 1398. Please try again in 3m31.248s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
-    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199508, Requested 864. Please try again in 2m40.704s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
-    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198812, Requested 1787. Please try again in 4m18.767999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
-    "HTTP 400 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_request_error\",\"param\":\"messages\",\"code\":\"context_length_exceeded\"}} ",
-    "circuit opened: every available model failed or is over quota"
-   ],
-   "notes": [
-    "models available: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b"
+    "2605 Senate roll calls indexed from Voteview (+0 topical this run)"
    ]
   },
   "votes_ai_relevance": {
@@ -258,19 +216,19 @@
   "ballotpedia": {
    "ok": false,
    "count": 0,
-   "requests": 17,
+   "requests": 15,
    "failures": 1,
    "errors": [
     "circuit opened: only empty responses (blocked for this host)"
    ],
    "notes": [
-    "outcomes {'no_page': 17} \u00b7 probes: 200 0B '' https://ballotpedia.org/Ralph_Alvarado | 200 0B '' https://ballotpedia.org/Johnny_Garcia | 200 0B '' https://ballotpedia.org/Mitchell_Berman | 200 0B '' ttps://ballotpedia.org/Frederick_Wellman | 200 0B '' https://ballotpedia.org/Conrad_Cable | 200 0B '' https://ballotpedia.org/Bale_Dalton"
+    "outcomes {'no_page': 15} \u00b7 probes: 200 0B '' https://ballotpedia.org/Rudolph_Moise | 200 0B '' https://ballotpedia.org/Raymond_Smith | 200 0B '' https://ballotpedia.org/Jenny_Le_Roux | 200 0B '' https://ballotpedia.org/Katy_Tyndell | 200 0B '' https://ballotpedia.org/Raven_Harrison | 200 0B '' https://ballotpedia.org/Micah_Jones"
    ]
   },
   "wikipedia": {
    "ok": null,
    "count": 0,
-   "requests": 512,
+   "requests": 578,
    "failures": 0,
    "errors": [],
    "notes": []
@@ -278,7 +236,7 @@
   "grokipedia": {
    "ok": null,
    "count": 0,
-   "requests": 131,
+   "requests": 164,
    "failures": 0,
    "errors": [],
    "notes": []
@@ -306,11 +264,11 @@
   "poll_closes": {
    "ok": true,
    "count": 51,
-   "requests": 2,
+   "requests": 1,
    "failures": 0,
    "errors": [],
    "notes": [
-    "first poll-closing time for 51 states on 2026-11-03",
+    "cached",
     "cached",
     "cached",
     "cached",
@@ -1487,8 +1445,6 @@
     "cached",
     "cached",
     "cached",
-    "cached",
-    "cached",
     "cached"
    ]
   },
@@ -1505,71 +1461,50 @@
   "campaign_sites": {
    "ok": null,
    "count": 0,
-   "requests": 180,
-   "failures": 103,
+   "requests": 188,
+   "failures": 105,
    "errors": [
     "URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.votejohnmills.org/",
     "HTTP 403 https://www.rajaforil.com/ :: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA",
     "URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.bobchew2026.com/",
+    "HTTP 403 https://almeforsenate.com/ :: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA",
     "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)> :: https://www.danforusa.com/",
-    "RemoteDisconnected: Remote end closed connection without response :: https://amyroma.com/",
-    "URLError: <urlopen error [Errno -3] Temporary failure in name resolution> :: https://www.alanpardee.com/"
+    "RemoteDisconnected: Remote end closed connection without response :: https://amyroma.com/"
    ],
    "notes": []
   },
-  "ai_positions": {
-   "ok": true,
-   "count": 2691,
-   "requests": 0,
-   "failures": 0,
-   "errors": [],
-   "notes": [
-    "researched 28 this run (no_source: 1479, campaign_site_text: 27, wikipedia_text: 1) \u00b7 2691 total \u00b7 21 with cited anti-interventionist positions"
-   ]
-  },
-  "fec_outside_spending": {
-   "ok": true,
-   "count": 459,
-   "requests": 152,
-   "failures": 0,
-   "errors": [],
-   "notes": [
-    "refreshed 152, 459 candidates with outside-spending records"
-   ]
-  },
-  "discharge_petitions": {
-   "ok": true,
-   "count": 60,
-   "requests": 0,
-   "failures": 0,
-   "errors": [],
-   "notes": [
-    "cached"
-   ]
-  },
-  "dossier_news_google": {
+  "ai_gemini": {
    "ok": null,
    "count": 0,
-   "requests": 88,
-   "failures": 0,
-   "errors": [],
-   "notes": []
+   "requests": 7,
+   "failures": 7,
+   "errors": [
+    "HTTP 429 https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?k :: {   \"error\": {     \"code\": 429,     \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \",     \"status\": \"RESOURCE_EXHAUSTED\",     \"details\": [       {         \"@type\": \"type.googleapis.com/go",
+    "HTTP 429 https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent?k :: {   \"error\": {     \"code\": 429,     \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",     \"status\": \"RESOURCE_EXHAUSTED\",     \"details\": [       {         \"@type\": \"type.googleapis.com/google.rpc.Help",
+    "HTTP 429 https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:generateContent?k :: {   \"error\": {     \"code\": 429,     \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \",     \"status\": \"RESOURCE_EXHAUSTED\",     \"details\": [       {         \"@type\": \"type.googleapis.com/go",
+    "HTTP 429 https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent?k :: {   \"error\": {     \"code\": 429,     \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \",     \"status\": \"RESOURCE_EXHAUSTED\",     \"details\": [       {         \"@type\": \"type.googleapis.com/go",
+    "HTTP 429 https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateCon :: {   \"error\": {     \"code\": 429,     \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \",     \"status\": \"RESOURCE_EXHAUSTED\",     \"details\": [       {         \"@type\": \"type.googleapis.com/go",
+    "HTTP 404 https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?k :: {   \"error\": {     \"code\": 404,     \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",     \"status\": \"NOT_FOUND\"   } } "
+   ],
+   "notes": [
+    "models available: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash"
+   ]
   },
-  "dossier_wikipedia": {
+  "ai_groq": {
    "ok": null,
    "count": 0,
-   "requests": 35,
-   "failures": 0,
-   "errors": [],
-   "notes": []
-  },
-  "dossier_grokipedia": {
-   "ok": null,
-   "count": 0,
-   "requests": 40,
-   "failures": 0,
-   "errors": [],
-   "notes": []
+   "requests": 29,
+   "failures": 5,
+   "errors": [
+    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199446, Requested 961. Please try again in 2m55.823999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
+    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198793, Requested 1818. Please try again in 4m23.952s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
+    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199302, Requested 764. Please try again in 28.512s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
+    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `allam-2-7b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 4571, Requested 1847. Please try again in 4.179999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
+    "circuit opened: every available model failed or is over quota"
+   ],
+   "notes": [
+    "models available: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b"
+   ]
   },
   "ai_mistral": {
    "ok": null,
@@ -1599,10 +1534,40 @@
     "models available: nvidia/nemotron-3-ultra-550b-a55b:free, google/gemma-4-31b-it:free, google/gemma-4-26b-a4b-it:free, nvidia/nemotron-3.5-super-vl:free, openrouter/free"
    ]
   },
-  "fec_employers": {
+  "ai_positions": {
+   "ok": true,
+   "count": 2691,
+   "requests": 0,
+   "failures": 0,
+   "errors": [],
+   "notes": [
+    "researched 36 this run (no_source: 1481, wikipedia_text: 3, campaign_site_text: 33) \u00b7 2691 total \u00b7 21 with cited anti-interventionist positions"
+   ]
+  },
+  "fec_outside_spending": {
+   "ok": true,
+   "count": 459,
+   "requests": 152,
+   "failures": 0,
+   "errors": [],
+   "notes": [
+    "refreshed 152, 459 candidates with outside-spending records"
+   ]
+  },
+  "discharge_petitions": {
+   "ok": true,
+   "count": 60,
+   "requests": 0,
+   "failures": 0,
+   "errors": [],
+   "notes": [
+    "cached"
+   ]
+  },
+  "dossier_news_google": {
    "ok": null,
    "count": 0,
-   "requests": 2,
+   "requests": 8,
    "failures": 0,
    "errors": [],
    "notes": []
@@ -1614,7 +1579,7 @@
    "failures": 0,
    "errors": [],
    "notes": [
-    "26 hard \u00b7 166 soft \u00b7 judged 40 with AI this run \u00b7 verdicts from AI 192, rule 0 \u00b7 AI has reviewed (current standard) 663 of 665 members and running candidates (544 with signals)"
+    "26 hard \u00b7 166 soft \u00b7 judged 0 with AI this run \u00b7 verdicts from AI 192, rule 0 \u00b7 AI has reviewed (current standard) 663 of 665 members and running candidates (544 with signals)"
    ]
   },
   "market_polymarket": {
@@ -1629,7 +1594,7 @@
   },
   "market_kalshi_races": {
    "ok": true,
-   "count": 295,
+   "count": 296,
    "requests": 3,
    "failures": 0,
    "errors": [],
@@ -1647,22 +1612,22 @@
   },
   "market_kalshi": {
    "ok": true,
-   "count": 19579,
+   "count": 19575,
    "requests": 40,
    "failures": 0,
    "errors": [],
    "notes": [
-    "40 pages \u00b7 19579 political markets"
+    "40 pages \u00b7 19575 political markets"
    ]
   },
   "market_predictit": {
    "ok": true,
-   "count": 514,
+   "count": 526,
    "requests": 1,
    "failures": 0,
    "errors": [],
    "notes": [
-    "514 live contracts"
+    "526 live contracts"
    ]
   },
   "markets": {
@@ -1672,7 +1637,7 @@
    "failures": 0,
    "errors": [],
    "notes": [
-    "20427 market outcomes loaded \u00b7 18 tracked people matched"
+    "20436 market outcomes loaded \u00b7 18 tracked people matched"
    ]
   },
   "market_kalshi_settled": {
@@ -1697,12 +1662,12 @@
   },
   "results_cross_check": {
    "ok": true,
-   "count": 1152,
+   "count": 1150,
    "requests": 0,
    "failures": 0,
    "errors": [],
    "notes": [
-    "called by both 806 \u00b7 Wikipedia only 280 \u00b7 markets only 44 \u00b7 conflicting 22"
+    "called by both 806 \u00b7 Wikipedia only 278 \u00b7 markets only 44 \u00b7 conflicting 22"
    ]
   },
   "election_night": {
