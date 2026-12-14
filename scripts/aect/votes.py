@@ -521,6 +521,10 @@ def _judge(rec, judgments, budget_state):
     # a critical-transparency verdict from before the factors were asked for is asked again
     misfiled = misfiled or bool(old and old.get("critical_transparency")
                                 and ("critical_factors" not in old or "poison_pill" not in old))
+    # disclosure measures are judged again whenever the rules for reading them change
+    from .ai_rules import DISCLOSURE_RULES_VERSION
+    misfiled = misfiled or bool(old and _DISCLOSURE.search(own)
+                                and old.get("disclosure_rules", 0) < DISCLOSURE_RULES_VERSION)
     if old and not misfiled and (_current(old) or (not old.get("relevant")
                                   and not _RECHECK.search(own + " " + old.get("summary", ""))
                                   and not _RECHECK_ARMS.search(own))):
@@ -573,6 +577,7 @@ def _judge(rec, judgments, budget_state):
          "defensive_or_lend_lease": bool(result.get("defensive_or_lend_lease")),
          "critical_transparency": bool(result.get("critical_transparency")),
          "poison_pill": bool(result.get("poison_pill")),
+         "disclosure_rules": DISCLOSURE_RULES_VERSION,
          "critical_factors": sorted({f for f in (result.get("critical_factors") or []) if f in CRITICAL_FACTORS}),
          "disclosure_position": result.get("disclosure_position") if result.get("disclosure_position") in ("Yea", "Nay") else None,
          "version": JUDGE_VERSION,
@@ -789,6 +794,9 @@ def slips(areas):
     """Supporting areas where the member started anti and later went back: lower confidence only."""
     return [x["label"] for k, x in areas.items() if k != ANCHOR and x["anti"] and x["status"] not in OK]
 
+
+_DISCLOSURE = re.compile(r"transparency act|declassif|release (?:of )?(?:all )?(?:unclassified )?(?:records|files|documents)|"
+                         r"disclos|sex(?:ual)? trafficking|child (?:sexual )?(?:abuse|exploitation)", re.I)
 
 # critical-transparency votes from the last sync (kept apart from the five areas)
 CRITICAL = []

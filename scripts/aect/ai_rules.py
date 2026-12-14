@@ -41,6 +41,11 @@ VOTE_RULES = [
     "Critical transparency needs at least two of its three factors in the subject of the records "
     "themselves. A bill merely called a transparency act, reporting on arms sales or trade, ethics records "
     "about conduct between adults, or general disclosure rules do not qualify.",
+    # a model without web search read two bills named for a well-documented case as "records related to
+    # a case" and found none of the factors, though the case's public record shows them plainly
+    "Judge the critical-transparency factors from what is publicly established about the case, person or "
+    "program the records concern (court records, convictions, official findings, credible reporting), not only "
+    "from the bill's own wording: a bill named for a case need not restate what the case was about.",
     # the user's rule: a disclosure vote loaded with a poison pill is no test of principle
     "A disclosure measure that carries a poison pill (an unrelated or objectionable provision a principled "
     "supporter could vote against it for) is not critical transparency: set poison_pill true and "
@@ -52,6 +57,10 @@ VOTE_RULES = [
     "A vote on a resolution disapproving an arms sale, including a motion to discharge or proceed to one, "
     "is relevant: Yea is the anti-interventionist side.",
 ]
+
+
+# bump when a rule changes how disclosure measures are read: those votes are judged again
+DISCLOSURE_RULES_VERSION = 2
 
 
 def block(rules):
