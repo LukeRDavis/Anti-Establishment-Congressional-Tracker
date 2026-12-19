@@ -1,16 +1,16 @@
 {
- "run_at": "2026-12-19T20:06:59.790577+00:00",
- "runtime_s": 1467,
+ "run_at": "2026-12-19T23:22:00.412521+00:00",
+ "runtime_s": 1550,
  "congress": 119,
  "cycle": 2026,
  "ai_calls": {
   "gemini": 0,
   "xai": 0,
   "openrouter": 0,
-  "groq": 2,
+  "groq": 1,
   "cerebras": 0,
   "mistral": 0,
-  "failed": 42
+  "failed": 41
  },
  "streams": {
   "key:CONGRESS_KEY": {
@@ -216,13 +216,13 @@
     "circuit opened: only empty responses (blocked for this host)"
    ],
    "notes": [
-    "outcomes {'no_page': 17} \u00b7 probes: 200 0B '' https://ballotpedia.org/Ruben_Gallego | 200 0B '' tps://ballotpedia.org/Kirsten_Gillibrand | 200 0B '' https://ballotpedia.org/Joni_Ernst | 200 0B '' https://ballotpedia.org/Richard_Durbin | 200 0B '' https://ballotpedia.org/John_Fetterman | 200 0B '' https://ballotpedia.org/Deb_Fischer"
+    "outcomes {'no_page': 17} \u00b7 probes: 200 0B '' https://ballotpedia.org/John_Wick | 200 0B '' https://ballotpedia.org/Bill_Brough | 200 0B '' https://ballotpedia.org/Crystal_Baptiste | 200 0B '' otpedia.org/Deliris_Montanez_Berrios_dmb | 200 0B '' ttps://ballotpedia.org/Alexander_Nicholi | 200 0B '' https://ballotpedia.org/Charles_Conboy"
    ]
   },
   "wikipedia": {
    "ok": null,
    "count": 0,
-   "requests": 392,
+   "requests": 708,
    "failures": 0,
    "errors": [],
    "notes": []
@@ -230,7 +230,7 @@
   "grokipedia": {
    "ok": null,
    "count": 0,
-   "requests": 71,
+   "requests": 229,
    "failures": 0,
    "errors": [],
    "notes": []
@@ -248,11 +248,11 @@
   "wikipedia_results": {
    "ok": true,
    "count": 85,
-   "requests": 0,
+   "requests": 115,
    "failures": 0,
    "errors": [],
    "notes": [
-    "85 state election pages (0 refreshed) \u00b7 1308 result boxes"
+    "85 state election pages (87 refreshed) \u00b7 1308 result boxes"
    ]
   },
   "poll_closes": {
@@ -1455,15 +1455,15 @@
   "campaign_sites": {
    "ok": null,
    "count": 0,
-   "requests": 156,
-   "failures": 106,
+   "requests": 154,
+   "failures": 105,
    "errors": [
     "URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.votejohnmills.org/",
     "HTTP 403 https://www.rajaforil.com/ :: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA",
-    "URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.natemorris.com/",
     "URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.bobchew2026.com/",
     "URLError: <urlopen error timed out> :: https://www.paulwassgren.com/",
-    "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)> :: https://www.danforusa.com/"
+    "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)> :: https://www.danforusa.com/",
+    "RemoteDisconnected: Remote end closed connection without response :: https://amyroma.com/"
    ],
    "notes": []
   },
@@ -1484,22 +1484,6 @@
     "models available: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash"
    ]
   },
-  "ai_groq": {
-   "ok": null,
-   "count": 0,
-   "requests": 7,
-   "failures": 5,
-   "errors": [
-    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 196429, Requested 6353. Please try again in 20m1.824s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
-    "HTTP 400 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_request_error\",\"param\":\"messages\"}} ",
-    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197621, Requested 6568. Please try again in 30m9.648s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
-    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 194864, Requested 6705. Please try again in 11m17.808s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
-    "circuit opened: every available model failed or is over quota"
-   ],
-   "notes": [
-    "models available: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b"
-   ]
-  },
   "ai_positions": {
    "ok": true,
    "count": 2691,
@@ -1507,7 +1491,7 @@
    "failures": 0,
    "errors": [],
    "notes": [
-    "researched 2 this run (no_source: 1483, wikipedia_text: 1, campaign_site_text: 1) \u00b7 2691 total \u00b7 20 with cited anti-interventionist positions"
+    "researched 0 this run (no_source: 1483) \u00b7 2691 total \u00b7 20 with cited anti-interventionist positions"
    ]
   },
   "fec_outside_spending": {
@@ -1530,18 +1514,10 @@
     "cached"
    ]
   },
-  "dossier_news_google": {
-   "ok": null,
-   "count": 0,
-   "requests": 88,
-   "failures": 0,
-   "errors": [],
-   "notes": []
-  },
   "dossier_wikipedia": {
    "ok": null,
    "count": 0,
-   "requests": 39,
+   "requests": 37,
    "failures": 0,
    "errors": [],
    "notes": []
@@ -1553,6 +1529,30 @@
    "failures": 0,
    "errors": [],
    "notes": []
+  },
+  "dossier_news_google": {
+   "ok": null,
+   "count": 0,
+   "requests": 87,
+   "failures": 0,
+   "errors": [],
+   "notes": []
+  },
+  "ai_groq": {
+   "ok": null,
+   "count": 0,
+   "requests": 6,
+   "failures": 5,
+   "errors": [
+    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 195770, Requested 5834. Please try again in 11m32.928s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
+    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 194106, Requested 5954. Please try again in 25.92s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
+    "HTTP 400 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_request_error\",\"param\":\"messages\"}} ",
+    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198095, Requested 5936. Please try again in 29m1.392s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
+    "circuit opened: every available model failed or is over quota"
+   ],
+   "notes": [
+    "models available: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b"
+   ]
   },
   "ai_mistral": {
    "ok": null,
@@ -1623,12 +1623,12 @@
   },
   "market_kalshi": {
    "ok": true,
-   "count": 19922,
+   "count": 19926,
    "requests": 40,
    "failures": 0,
    "errors": [],
    "notes": [
-    "40 pages \u00b7 19922 political markets"
+    "40 pages \u00b7 19926 political markets"
    ]
   },
   "market_predictit": {
@@ -1648,7 +1648,7 @@
    "failures": 0,
    "errors": [],
    "notes": [
-    "20793 market outcomes loaded \u00b7 18 tracked people matched"
+    "20797 market outcomes loaded \u00b7 18 tracked people matched"
    ]
   },
   "market_kalshi_settled": {
