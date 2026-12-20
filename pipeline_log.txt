@@ -20,15 +20,10 @@ AECT pipeline v10 — 2026-12-20 · 119th Congress · 2026 cycle
   [congress_gov] 1 current members in Congress.gov not in roster files
 
 [2] FEC candidates and finance
-  [fec_candidates] 4355 active 2026 House+Senate filers
-  [fec_finance] totals for 3926 filers
+  [fec_candidates] cache fresh
+  [fec_finance] cache fresh
 
 [4c] Trackers
-  [trackaipac] /congress: 1 members, 1 approved
-  [trackaipac] /endorsements: 0 endorsed candidates
-  [rlc] house: 221 scores parsed from Liberty-Index-2026-US-House.pdf
-  [rlc] senate: 54 scores parsed from Liberty-Index-2026-US-Senate.pdf
-  [rlc] endorsements: 9 candidates
 
   People universe: 4465 (532 members, 3933 candidates)
 
@@ -39,10 +34,263 @@ AECT pipeline v10 — 2026-12-20 · 119th Congress · 2026 cycle
 
 [3] General information
   [primary_calendar] cache fresh
-  ⚡ ballotpedia: circuit opened (only empty responses (blocked for this host)) — skipping its remaining calls
   [enrichment] refreshed 250/250 this run · 1557/4465 people have a bio
-  [ballotpedia] outcomes {'no_page': 17} · probes: 200 0B '' https://ballotpedia.org/Jenny_Le_Roux | 200 0B '' https://ballotpedia.org/Katy_Tyndell | 200 0B '' https://ballotpedia.org/Raven_Harrison | 200 0B '' https://ballotpedia.org/Raymond_Smith | 200 0B '' https://ballotpedia.org/Micah_Jones | 200 0B '' https://ballotpedia.org/Rudolph_Moise
-  [wikipedia_results] 85 state election pages (0 refreshed) · 1308 result boxes
+  [ballotpedia] outcomes {'matched': 41, 'no_page': 626, 'other_state': 1} · probes: 200 247185B 'Missi Hesketh - Ballotpedia' https://ballotpedia.org/Missi_Hesketh | 200 190266B 'Analilia Mejia - Ballotpedia' https://ballotpedia.org/Analilia_Mejia | 200 426345B 'Kat Cammack - Ballotpedia' https://ballotpedia.org/Kat_Cammack | 200 689912B 'Thomas Massie - Ballotpedia' https://ballotpedia.org/Thomas_Massie | 404 //ballotpedia.org/Jes%C3%BAs_Garc%C3%ADa | 200 213952B 'Willie Montague - Ballotpedia' https://ballotpedia.org/Willie_Montague
+  [wikipedia_results] 85 state election pages (87 refreshed) · 1308 result boxes
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
+  [poll_closes] cached
   [poll_closes] cached
   [poll_closes] cached
   [poll_closes] cached
@@ -965,264 +1213,9 @@ AECT pipeline v10 — 2026-12-20 · 119th Congress · 2026 cycle
   [poll_closes] cached
   [poll_closes] cached
   [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
-  [poll_closes] cached
 
 [4b] Candidate positions (AI research)
   [fec_websites] looked up 0 committees · 928 campaign websites known
-    URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.votejohnmills.org/
   [ai_gemini] models available: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash
     HTTP 429 https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?k :: {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. ",     "status": "RESOURCE_EXHAUSTED",     "details": [       {         "@type": "type.googleapis.com/go
     HTTP 429 https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent?k :: {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. ",     "status": "RESOURCE_EXHAUSTED",     "details": [       {         "@type": "type.googleapis.com/go
@@ -1231,11 +1224,11 @@ AECT pipeline v10 — 2026-12-20 · 119th Congress · 2026 cycle
     HTTP 429 https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateCon :: {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. ",     "status": "RESOURCE_EXHAUSTED",     "details": [       {         "@type": "type.googleapis.com/go
     HTTP 404 https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?k :: {   "error": {     "code": 404,     "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).",     "status": "NOT_FOUND"   } } 
   ⚡ ai_gemini: circuit opened (every available model is over quota or retired) — skipping its remaining calls
+    URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.votejohnmills.org/
     HTTP 403 https://www.rajaforil.com/ :: <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.bobchew2026.com/
     URLError: <urlopen error timed out> :: https://www.paulwassgren.com/
     URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)> :: https://www.danforusa.com/
-    RemoteDisconnected: Remote end closed connection without response :: https://amyroma.com/
     URLError: <urlopen error [Errno -3] Temporary failure in name resolution> :: https://www.alanpardee.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.gillfornj.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.mandelforcongress.us/
@@ -1246,12 +1239,10 @@ AECT pipeline v10 — 2026-12-20 · 119th Congress · 2026 cycle
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.danformaine.com/
     URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)> :: https://www.alexhawkinsforcongress.com/
     URLError: <urlopen error [Errno -5] No address associated with hostname> :: https://rickjakious.com/
-    HTTP 520 https://rondakennedy.com/ :: error code: 520 
-    RemoteDisconnected: Remote end closed connection without response :: https://vincentmatriscianoforcongress.com/
     URLError: <urlopen error [Errno -5] No address associated with hostname> :: https://voteanna4congress.com/
     URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)> :: https://joshcowenmi.com/
-    URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1018)> :: https://www.katherinealeman.com/
-    HTTP 503 https://www.chrisbrandlin.com/ :: The deployment is currently unavailable  DEPLOYMENT_PAUSED  sfo1::qfpqm-1797796876142-a28bc00e1f7f 
+    URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)> :: https://www.katherinealeman.com/
+    HTTP 503 https://www.chrisbrandlin.com/ :: The deployment is currently unavailable  DEPLOYMENT_PAUSED  pdx1::lmc7b-1797809049925-c7f153b53091 
     URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)> :: https://timmyersforcongress.com/
     URLError: <urlopen error [Errno -5] No address associated with hostname> :: https://dalourny.nyc/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://roperforcongress.com/
@@ -1278,35 +1269,30 @@ AECT pipeline v10 — 2026-12-20 · 119th Congress · 2026 cycle
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.phillipformaine.com/
     HTTP 403 https://billflemingforcongress.com/ :: <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://amandapohlforcongress.com/
-    HTTP 403 https://billbledsoeforcongress.com/ :: 403 Forbidden
+  [ai_groq] models available: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.sandygajapathyforcongress.com/
-    HTTP 403 https://jasonknight.org/ :: <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA
+    HTTP 403 https://jasonknight.org/ :: <!DOCTYPE html> <!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]--> <!--[if IE 7]>    <html class="no-js ie7 oldie" lang="en-US"> <![endi
     URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)> :: https://www.votechucksmith.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.marciannarino.com/
-    RemoteDisconnected: Remote end closed connection without response :: https://bobgoodforcongress.com/
     URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'eddiespeirforcongress.com'. (_ssl.c:1018)> :: https://eddiespeirforcongress.com/
-    RemoteDisconnected: Remote end closed connection without response :: https://deliasmithforcongress.com/
-    URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)> :: https://willfurryforcongress.com/
+    URLError: <urlopen error timed out> :: https://willfurryforcongress.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.hunt4congress.com/
     URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)> :: https://stevelondonforcongress.com/
     URLError: <urlopen error timed out> :: https://melforcolorado.com/
-    RemoteDisconnected: Remote end closed connection without response :: https://gandyfornm.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.fredhinojosaforcongress.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.reaganboxforcongress.com/
     URLError: <urlopen error [Errno -3] Temporary failure in name resolution> :: https://esparzaforcongress.com/
-    RemoteDisconnected: Remote end closed connection without response :: https://seanpond.com/
     URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)> :: https://www.billyforsd.com/
-    HTTP 503 https://www.levforcongress.org/ :: The deployment is currently unavailable  DEPLOYMENT_PAUSED  sfo1::fpk4h-1797797024707-e217873e200b 
+    HTTP 503 https://www.levforcongress.org/ :: The deployment is currently unavailable  DEPLOYMENT_PAUSED  pdx1::bzl7l-1797809222239-21690f98094e 
     HTTP 401 https://miracleforthefuture.com/ ::   <!doctype html> <html xmlns:og="http://opengraphprotocol.org/schema/" xmlns:fb="http://www.facebook.com/2008/fbml" itemscope itemtype="http://schema.org/Thing
     URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.goodmanforillinois.com'. (_ssl.c:1018)> :: https://www.goodmanforillinois.com/
     URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.piniforcongress.com'. (_ssl.c:1018)> :: https://www.piniforcongress.com/
     HTTP 401 https://www.jadesimmonsforsenate.com/ :: <!DOCTYPE HTML> <html> <head>    <title>Private Site</title>    <meta charset="UTF-8">   <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://blackwolfforsenate.com/
     TimeoutError: The read operation timed out :: https://votedavehughes.com/
-    URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)> :: https://lanaleguia.com/
+    URLError: <urlopen error [Errno 101] Network is unreachable> :: https://lanaleguia.com/
     HTTP 403 https://marksuforcongress.com/ :: <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.jahmieljacksonforcongress.com/
-    RemoteDisconnected: Remote end closed connection without response :: https://thorpforcongress.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.tamiewilsonforus.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.tamiewilsonforus.com/
     HTTP 526 https://christianhurdforcongress.com/ :: error code: 526 
@@ -1320,37 +1306,31 @@ AECT pipeline v10 — 2026-12-20 · 119th Congress · 2026 cycle
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.jonahschulzforcongress.com
     URLError: <urlopen error [Errno -3] Temporary failure in name resolution> :: https://votehutch.nyc
     URLError: <urlopen error [Errno 111] Connection refused> :: https://electericalee.com
-    URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'megforga.com'. (_ssl.c:1018)> :: https://megforga.com/
+    URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)> :: https://megforga.com/
     URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)> :: https://www.paulacollinsforcongress.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://infoforpurviforcongress.com/
     URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.maurogarzaforcongress.com'. (_ssl.c:1018)> :: https://www.maurogarzaforcongress.com/
     HTTP 502 https://simsfortexas.org/ :: <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>openresty</center> </body> </html> 
-    HTTP 520 https://colbyforflorida.com/ :: error code: 520 
     URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)> :: https://mcgrathforcongress.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://wiliamtaggart.org/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://wiliamtaggart.org/
-    RemoteDisconnected: Remote end closed connection without response :: https://www.abetterwayfortheusa.com/
     HTTP 503 https://tonyprieto.vote/ :: <!DOCTYPE html> <html> <head>   <meta charset="UTF-8">   <meta name="robots" content="noindex, nofollow">   <meta name="viewport" content="width=device-width, i
     URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)> :: https://www.zainforcongress.com/
     URLError: <urlopen error [Errno -5] No address associated with hostname> :: https://bonner4congress.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.johnsoncongress.com/
-    HTTP 403 https://calvincoleman.us/ :: 403 Forbidden
-  [ai_positions] researched 0 this run (no_source: 1483) · 2691 total · 20 with cited anti-interventionist positions
+  [ai_positions] researched 1 this run (no_source: 1483, campaign_site_text: 1) · 2691 total · 20 with cited anti-interventionist positions
 
 [4d] Outside spending
-  [fec_outside_spending] refreshed 152, 459 candidates with outside-spending records
+  [fec_outside_spending] refreshed 0, 459 candidates with outside-spending records
 
 [4e'] House discharge petitions (signers, from the Clerk)
   [discharge_petitions] cached
 
 [4e] Reliable vs soft anti-establishment (AI over scraped dossiers)
-  [ai_groq] models available: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-    ! groq/qwen/qwen3.8-27b: answer was not usable JSON (finish length, tokens 7831): '{\n"tier": "none",\n"confidence": "high",\n"confidence_index": 95,\n"scope": "focus",\n"prior_office": "n'
-    HTTP 400 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages"}} 
-    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Used 401, Requested 1000. Please try again in 24.06s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
-    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 2054, Requested 6167. Please try again in 1.6575s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
-    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 4350, Requested 6488. Please try again in 21.285s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
-  ⚡ ai_groq: circuit opened (every available model failed or is over quota) — skipping its remaining calls
+    ! groq/qwen/qwen3.8-27b: answer was not usable JSON (finish length, tokens 6963): '{\n"tier": "none",\n"confidence": "high",\n"confidence_index": 95,\n"scope": "focus",\n"prior_office": "n'
+    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 196623, Requested 5993. Please try again in 18m50.112s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
+    HTTP 400 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}} 
+    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199143, Requested 5989. Please try again in 36m57.024s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
   [ai_mistral] models available: mistral-medium-latest, mistral-medium, mistral-medium-3-5, mistral-medium-3.5
     HTTP 429 https://api.mistral.ai/v1/chat/completions :: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","raw_status_code":429}
     HTTP 429 https://api.mistral.ai/v1/chat/completions :: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","raw_status_code":429}
@@ -1363,48 +1343,13 @@ AECT pipeline v10 — 2026-12-20 · 119th Congress · 2026 cycle
   ⚡ ai_mistral: circuit opened (every available model failed or is over quota) — skipping its remaining calls
   [ai_openrouter] models available: nvidia/nemotron-3-ultra-550b-a55b:free, google/gemma-4-31b-it:free, google/gemma-4-26b-a4b-it:free, nvidia/nemotron-3.5-super-vl:free, openrouter/free
     HTTP 404 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"0 endpoints out of 1 requested are available matching your guardrail restrictions and data policy. We removed them for the following reasons (an endpoint may have matched multiple reasons):\nFree model training violation (account settings): 1 endpoint excluded; configurable at https://openrouter.ai/settings/privacy\nZDR violation (account settings): 1 endpoint excluded; config
-    HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy_hin
-    HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy_hin
-    HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy
-    HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy
+    HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Rate limit exceeded: free-models-per-day-high-balance. ","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"1000","X-RateLimit-Remaining":"0","X-RateLimit-Reset":"1797811200000"},"limit_source":"openrouter_free_tier_daily","remedy_hint":"Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.","provider_name":null}},"user
+    HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Rate limit exceeded: free-models-per-day-high-balance. ","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"1000","X-RateLimit-Remaining":"0","X-RateLimit-Reset":"1797811200000"},"limit_source":"openrouter_free_tier_daily","remedy_hint":"Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.","provider_name":null}},"user
     HTTP 404 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"0 endpoints out of 1 requested are available matching your guardrail restrictions and data policy. We removed them for the following reasons (an endpoint may have matched multiple reasons):\nFree model training violation (account settings): 1 endpoint excluded; configurable at https://openrouter.ai/settings/privacy\nZDR violation (account settings): 1 endpoint excluded; config
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7810): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 8422): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 8652): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 8528): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 8435): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 8342): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 8513): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7969): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7742): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7646): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7585): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 8194): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7907): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7599): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7862): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 8006): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 8097): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7670): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 8075): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7881): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 8052): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7801): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7579): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7772): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 8098): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 8070): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 8046): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7942): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7447): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7546): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7584): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7930): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7996): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 8272): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7776): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7538): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 5947): ''
+    HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Rate limit exceeded: free-models-per-day-high-balance. ","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"1000","X-RateLimit-Remaining":"0","X-RateLimit-Reset":"1797811200000"},"limit_source":"openrouter_free_tier_daily","remedy_hint":"Wait for the daily reset (see X-RateLimit-Reset), or purchase credits to raise your free-model daily limit.","provider_name":null,"previo
+  ⚡ ai_openrouter: circuit opened (every available model failed or is over quota) — skipping its remaining calls
+    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198902, Requested 6702. Please try again in 40m20.928s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
+  ⚡ ai_groq: circuit opened (every available model failed or is over quota) — skipping its remaining calls
   [establishment_tiers] 26 hard · 166 soft · judged 40 with AI this run · verdicts from AI 192, rule 0 · AI has reviewed (current standard) 664 of 664 members and running candidates (541 with signals)
 
 [5] Prediction markets
@@ -1421,35 +1366,34 @@ AECT pipeline v10 — 2026-12-20 · 119th Congress · 2026 cycle
   [election_night] 124 races frozen at poll close · 133 called
 
 [6] Committee rosters
-  [committees] 10 committees for planks power, anti_arms
+  [committees] cached
 
 [7] Electoral reform (alternative voting systems)
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 18918): ''
   [reform] 72 items from 13 source texts · 1 still to read
 
 ════════════════════════════════════════════════════════════════════════
 STREAM                       STATUS     COUNT  NOTES / ERRORS
 ────────────────────────────────────────────────────────────────────────
 ai_gemini                    —              0  HTTP 429 https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?k :: {   "er
-ai_groq                      —              0  HTTP 400 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Please reduce the length of t
+ai_groq                      —              0  HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model 
 ai_mistral                   —              0  HTTP 429 https://api.mistral.ai/v1/chat/completions :: {"object":"error","message":"Rate limit exceeded","type
 ai_openrouter                —              0  HTTP 404 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"0 endpoints out of 1 requested 
-ai_positions                 OK          2691  researched 0 this run (no_source: 1483) · 2691 total · 20 with cited anti-interventionist positions
-ballotpedia                  FAIL           0  circuit opened: only empty responses (blocked for this host)
+ai_positions                 OK          2691  researched 1 this run (no_source: 1483, campaign_site_text: 1) · 2691 total · 20 with cited anti-interventioni
+ballotpedia                  OK            41  outcomes {'matched': 41, 'no_page': 626, 'other_state': 1} · probes: 200 247185B 'Missi Hesketh - Ballotpedia'
 campaign_sites               —              0  URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.votejohnmills.org/
-committees                   OK            10  10 committees for planks power, anti_arms
+committees                   OK            10  cached
 congress_gov                 OK           538  1 current members in Congress.gov not in roster files
 discharge_petitions          OK            60  cached
+dossier_ballotpedia          —              0  
 dossier_grokipedia           —              0  
 dossier_news_google          —              0  
 dossier_wikipedia            —              0  
 election_night               OK           153  124 races frozen at poll close · 133 called
 enrichment                   OK          1557  refreshed 250/250 this run · 1557/4465 people have a bio
 establishment_tiers          OK            26  26 hard · 166 soft · judged 40 with AI this run · verdicts from AI 192, rule 0 · AI has reviewed (current stan
-fec_candidates               OK          4355  4355 active 2026 House+Senate filers
-fec_employers                —              0  
-fec_finance                  OK          3926  totals for 3926 filers
-fec_outside_spending         OK           459  refreshed 152, 459 candidates with outside-spending records
+fec_candidates               OK          4355  cache fresh
+fec_finance                  OK          3926  cache fresh
+fec_outside_spending         OK           459  refreshed 0, 459 candidates with outside-spending records
 fec_websites                 OK           928  looked up 0 committees · 928 campaign websites known
 grokipedia                   —              0  
 market_kalshi                OK         19927  40 pages · 19927 political markets
@@ -1465,16 +1409,16 @@ primary_calendar             OK            50  cache fresh
 reform                       OK            72  72 items from 13 source texts · 1 still to read
 reform_wikipedia             —              0  
 results_cross_check          OK          1150  called by both 806 · Wikipedia only 278 · markets only 44 · conflicting 22
-rlc                          OK           283  endorsements: 9 candidates
+rlc                          OK           283  
 roster_house                 OK           432  432 Representatives + 6 delegates, 3 vacancies (published December 3, 2026)
 roster_senate                OK           100  no longer voting (roster file stale): Ben Luján
-trackaipac                   OK             1  /endorsements: 0 endorsed candidates
+trackaipac                   OK             0  
 votes_ai_relevance           OK           151  1047 topical roll calls · 151 judged relevant · 0 awaiting AI judgment
 votes_house_xml              OK          2981  2026 roll 381: no <vote-metadata> (root <xml>)
 votes_senate_voteview        OK          2629  2629 Senate roll calls indexed from Voteview (+0 topical this run)
 votes_senate_xml             —              0  
 wikipedia                    —              0  
-wikipedia_results            OK            85  85 state election pages (0 refreshed) · 1308 result boxes
+wikipedia_results            OK            85  85 state election pages (87 refreshed) · 1308 result boxes
 ════════════════════════════════════════════════════════════════════════
 {
  "members": 532,
