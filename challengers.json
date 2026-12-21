@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:44:41.783308+00:00",
+ "generated_at": "2026-12-21T05:32:17.492354+00:00",
  "challengers": [
   {
    "name": "Mai Vang",
@@ -90,26 +90,26 @@
     "trackaipac_endorsed"
    ],
    "antiTier": "soft",
-   "tier_source": "ai:openrouter",
-   "tier_reason": "The candidate has no voting record to confirm his stated anti-interventionist positions, making it impossible to distinguish principle from political positioning.",
+   "tier_source": "ai:groq",
+   "tier_reason": "No voting record on aid to Israel or other key areas.",
    "tier_evidence": [
     {
      "claim": "William Lawrence explicitly states he will stop arms sales to Israel and end the war on Iran as part of his platform to say no to endless war.",
-     "url": "https://wewill2026.com/"
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM3d2b1FVdkxkbno1N1RvQ0VXcGVqZUZieWt0ZEhKdUtzWXNQMTR6dm50V1B6T3N5bTVZaU8ySGRfNnN0WU40MU81TU1jVlZhMi1VeEhjdGdrNUR4VGtGckNfa29fd0g3WnYtSTFuNjMwR1FXSTgwbzZVMnVlenJIRUJBaUozNEF5VXhMaWVuMmZJZw?oc=5"
     }
    ],
    "tier_risk": {
-    "capital": "low",
-    "notes": "As a candidate with no prior federal office, his reliability depends entirely on whether he maintains his stated positions once in office.",
+    "capital": "medium",
+    "notes": "Moderate political risk due to lack of proven record.",
     "political": "medium"
    },
    "tier_screen": "marked anti on the focus issue by votes or statements",
-   "writeup": "William Lawrence is a Democratic candidate for Michigan's 7th Congressional District. He has explicitly stated in his platform that he will stop arms sales to Israel and end the war on Iran as part of a broader commitment to end endless war. While his rhetoric aligns with anti-interventionist goals, he has no congressional voting record to substantiate these claims. There is evidence that he previously courted J Street before pulling away, which suggests a potential for shifting positions. He has not yet demonstrated the ability to break with party leadership or vote against his own party on key interventionist measures. Without a record of actual votes or discharge petition signatures, it is impossible to determine if his positions are principled or merely campaign posturing. His donor profile currently lacks significant ties to the Israel lobby or war profiteers.",
+   "writeup": "William Lawrence is a newly elected candidate for Michigan\u2019s 7th District with no congressional voting history. His public statements claim he will stop arms sales to Israel and end the war in Iran, but the dossier contains no roll\u2011call votes on aid to Israel or any other military aid, sanctions, use of force, or war authorizations. Without a record of a breaking anti\u2011vote or consistent pattern, the dossier cannot confirm that he is a reliable anti\u2011establishment ally. His campaign has no evidence of leadership defiance or a history of opposing his party\u2019s establishment line. The absence of a voting record places him in the \u201csoft\u201d category, indicating that he is not yet a dependable ally for the coalition\u2019s anti\u2011interventionist agenda.",
    "bottom_line": "Does not count because he has no voting record to verify his anti-interventionist stance on aid to Israel, and his record shows no breaking anti-votes or evidence of consistent principle.",
    "principle": "unclear",
-   "judged_model": "google/gemma-4-26b-a4b-it:free",
-   "judged_at": "2026-12-14T19:15:04.440038+00:00",
-   "confidence": 50,
+   "judged_model": "openai/gpt-oss-20b",
+   "judged_at": "2026-12-20T23:07:53.018157+00:00",
+   "confidence": 55,
    "discharge_petitions": [],
    "bridge": null,
    "leadership": null,
