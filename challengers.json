@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-27T05:46:38.935413+00:00",
+ "generated_at": "2026-12-27T15:52:40.605268+00:00",
  "challengers": [
   {
-   "name": "Mai Vang",
+   "name": "Angelica Duenas",
    "party": "D",
    "state": "CA",
-   "district": 7,
+   "district": 29,
    "chamber": "house",
    "antiArms": true,
    "antiArmsLevel": "yes",
    "antiArmsBasis": "statements",
    "evidence": [
-    "Mai will fight to end the genocide in Gaza, reject AIPAC money, and invest our tax dollars in health care, housing, and jobs at home\u2014not endless wars abroad. (https://www.maiforus.com/)"
+    "I will never vote to send U.S. weapons or military aid to Israel. (https://angelica4congress.com/)"
    ],
    "ps": "DEFEATED",
-   "note": "Mai will fight to end the genocide in Gaza, reject AIPAC money, and invest our tax dollars in health care, housing, and jobs at home\u2014not endless wars abroad. (https://www.maiforus.",
-   "website": "https://www.maiforus.com/",
+   "note": "I will never vote to send U.S. weapons or military aid to Israel. (https://angelica4congress.com/)",
+   "website": "https://angelica4congress.com/",
    "fec_ids": [
-    "H6CA07175"
+    "H8CA29100"
    ],
    "primaryDate": "2026-06-02",
    "primary_result": "WON",
@@ -63,6 +63,65 @@
    "source": "fec+trackaipac_endorsed"
   },
   {
+   "name": "Samuel Hennessy",
+   "party": "G",
+   "state": "MD",
+   "district": 4,
+   "chamber": "house",
+   "antiArms": true,
+   "antiArmsLevel": "yes",
+   "antiArmsBasis": "statements",
+   "evidence": [
+    "Working for a world without war while investing in our community. (https://www.samhusseini.com/)"
+   ],
+   "ps": "RESULTS_PENDING",
+   "note": "Working for a world without war while investing in our community. (https://www.samhusseini.com/)",
+   "website": "https://www.samhusseini.com/",
+   "fec_ids": [
+    "H6MD04399"
+   ],
+   "primaryDate": "2026-06-23",
+   "primary_result": null,
+   "primary_result_source": null,
+   "general_result": null,
+   "general_result_by": null,
+   "result_conflict": null,
+   "endorsed_by": [],
+   "antiTier": null,
+   "tier_source": null,
+   "tier_reason": null,
+   "tier_evidence": [],
+   "tier_risk": null,
+   "tier_screen": null,
+   "writeup": "",
+   "bottom_line": "",
+   "principle": null,
+   "judged_model": null,
+   "judged_at": null,
+   "confidence": null,
+   "discharge_petitions": [],
+   "bridge": null,
+   "leadership": null,
+   "tier_stale": null,
+   "permanent_mark": null,
+   "tier_facts": {
+    "focus_votes": null,
+    "anti_focus_votes": null,
+    "anti_congresses": null,
+    "latest_congress_focus": null,
+    "lobby_money_trackaipac": null,
+    "lobby_outside_support": null,
+    "lobby_outside_oppose": null,
+    "discharge_petitions_against_own_leadership": null,
+    "party_defections_to_anti": null,
+    "breaking_anti_votes": null,
+    "areas": null,
+    "applicable_discharge_petitions": null,
+    "applicable_discharge_petitions_signed": null
+   },
+   "source": "fec"
+  },
+  {
    "name": "William Lawrence",
    "party": "D",
    "state": "MI",
@@ -91,24 +150,24 @@
    ],
    "antiTier": "soft",
    "tier_source": "ai:groq",
-   "tier_reason": "No voting record on aid to Israel or other key areas.",
+   "tier_reason": "No voting record on aid to Israel, no breaking anti\u2011interventionist votes.",
    "tier_evidence": [
     {
-     "claim": "William Lawrence explicitly states he will stop arms sales to Israel and end the war on Iran as part of his platform to say no to endless war.",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM3d2b1FVdkxkbno1N1RvQ0VXcGVqZUZieWt0ZEhKdUtzWXNQMTR6dm50V1B6T3N5bTVZaU8ySGRfNnN0WU40MU81TU1jVlZhMi1VeEhjdGdrNUR4VGtGckNfa29fd0g3WnYtSTFuNjMwR1FXSTgwbzZVMnVlenJIRUJBaUozNEF5VXhMaWVuMmZJZw?oc=5"
+     "claim": "William Lawrence calls for ending arms sales to Israel",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcDRyOTVOaDNKY1ViR3ZDZ3BQMnQzWDZJVkpaTlkzUlVaNm14aDJRV3l5Skx5cmpLakZjQjF1eElXUDhUa2RpMFZVT3lrTUt5R0hRNEVzT0lpdk9VMXhUcUtleGdtSXhlVk4wTk1DTm15dUFmUU9HZjRQLThSdnhQWWlld1VZLXlCcGlDcFZJY2hjVW1kMXJvSWF2a1RqeDVkVFRRV0lvcWZkQVoxWDVr0gG0AUFVX3lxTFBTQXN1UzNtSHV6ajdGZGR0czJaeVBXaUhYYUVUY1BhZmZwaFdfS1MxTldmcEowZnBqYTI5UUJMcm9EX014b084UkRZWW83UlZtR0V5cTNpeWdOLTB6UjFzYmYtc0NPcHF3dFlqajlLVDVWRHRyZTBoV0hFN2Zna1M3VGRJb3lWZlU4ZVp5S3RoQ19UdGlSSjVybUJKdGhleUNBaVdibWdlTWxSZDZmSGJRS3FMTg?oc=5"
     }
    ],
    "tier_risk": {
-    "capital": "medium",
+    "capital": "low",
     "notes": "Moderate political risk due to lack of proven record.",
     "political": "medium"
    },
    "tier_screen": "marked anti on the focus issue by votes or statements",
-   "writeup": "William Lawrence is a newly elected candidate for Michigan\u2019s 7th District with no congressional voting history. His public statements claim he will stop arms sales to Israel and end the war in Iran, but the dossier contains no roll\u2011call votes on aid to Israel or any other military aid, sanctions, use of force, or war authorizations. Without a record of a breaking anti\u2011vote or consistent pattern, the dossier cannot confirm that he is a reliable anti\u2011establishment ally. His campaign has no evidence of leadership defiance or a history of opposing his party\u2019s establishment line. The absence of a voting record places him in the \u201csoft\u201d category, indicating that he is not yet a dependable ally for the coalition\u2019s anti\u2011interventionist agenda.",
-   "bottom_line": "Does not count because he has no voting record to verify his anti-interventionist stance on aid to Israel, and his record shows no breaking anti-votes or evidence of consistent principle.",
+   "writeup": "William Lawrence is a Michigan\u20117 Democratic candidate who publicly states that he wants to stop arms sales to Israel, indicating an anti\u2011interventionist stance on the anchor issue. However, the dossier shows no roll\u2011call votes, no breaking anti\u2011interventionist votes, and no record of defection from his party on this or related foreign\u2011policy matters. Without a verifiable record of consistent anti\u2011Israel aid votes, the coalition cannot confirm that he is a reliable ally. His statements alone, while suggestive, do not meet the threshold of proven principle. Consequently, he is classified as a soft signal and not counted as a dependable anti\u2011establishment ally. The lack of a voting record also limits confidence in any future consistency.\n",
+   "bottom_line": "Does not count because he has no verifiable voting record on aid to Israel and no breaking anti\u2011interventionist votes to establish consistency.",
    "principle": "unclear",
    "judged_model": "openai/gpt-oss-20b",
-   "judged_at": "2026-12-20T23:07:53.018157+00:00",
+   "judged_at": "2026-12-27T09:36:23.374174+00:00",
    "confidence": 55,
    "discharge_petitions": [],
    "bridge": null,
@@ -153,6 +212,67 @@
    "primaryDate": "2026-06-23",
    "primary_result": "WON",
    "primary_result_source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_York",
+   "general_result": "LOST",
+   "general_result_by": "wikipedia",
+   "result_conflict": null,
+   "endorsed_by": [
+    "trackaipac_endorsed"
+   ],
+   "antiTier": null,
+   "tier_source": null,
+   "tier_reason": null,
+   "tier_evidence": [],
+   "tier_risk": null,
+   "tier_screen": null,
+   "writeup": "",
+   "bottom_line": "",
+   "principle": null,
+   "judged_model": null,
+   "judged_at": null,
+   "confidence": null,
+   "discharge_petitions": [],
+   "bridge": null,
+   "leadership": null,
+   "tier_stale": null,
+   "permanent_mark": null,
+   "tier_facts": {
+    "focus_votes": null,
+    "anti_focus_votes": null,
+    "anti_congresses": null,
+    "latest_congress_focus": null,
+    "lobby_money_trackaipac": null,
+    "lobby_outside_support": null,
+    "lobby_outside_oppose": null,
+    "discharge_petitions_against_own_leadership": null,
+    "party_defections_to_anti": null,
+    "breaking_anti_votes": null,
+    "areas": null,
+    "applicable_discharge_petitions": null,
+    "applicable_discharge_petitions_signed": null
+   },
+   "source": "fec+trackaipac_endorsed"
+  },
+  {
+   "name": "Mai Vang",
+   "party": "D",
+   "state": "CA",
+   "district": 7,
+   "chamber": "house",
+   "antiArms": true,
+   "antiArmsLevel": "yes",
+   "antiArmsBasis": "statements",
+   "evidence": [
+    "Mai will fight to end the genocide in Gaza, reject AIPAC money, and invest our tax dollars in health care, housing, and jobs at home\u2014not endless wars abroad. (https://www.maiforus.com/)"
+   ],
+   "ps": "DEFEATED",
+   "note": "Mai will fight to end the genocide in Gaza, reject AIPAC money, and invest our tax dollars in health care, housing, and jobs at home\u2014not endless wars abroad. (https://www.maiforus.",
+   "website": "https://www.maiforus.com/",
+   "fec_ids": [
+    "H6CA07175"
+   ],
+   "primaryDate": "2026-06-02",
+   "primary_result": "WON",
+   "primary_result_source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
    "general_result": "LOST",
    "general_result_by": "wikipedia",
    "result_conflict": null,
@@ -251,67 +371,6 @@
     "applicable_discharge_petitions_signed": null
    },
    "source": "fec"
-  },
-  {
-   "name": "Angelica Duenas",
-   "party": "D",
-   "state": "CA",
-   "district": 29,
-   "chamber": "house",
-   "antiArms": true,
-   "antiArmsLevel": "yes",
-   "antiArmsBasis": "statements",
-   "evidence": [
-    "I will never vote to send U.S. weapons or military aid to Israel. (https://angelica4congress.com/)"
-   ],
-   "ps": "DEFEATED",
-   "note": "I will never vote to send U.S. weapons or military aid to Israel. (https://angelica4congress.com/)",
-   "website": "https://angelica4congress.com/",
-   "fec_ids": [
-    "H8CA29100"
-   ],
-   "primaryDate": "2026-06-02",
-   "primary_result": "WON",
-   "primary_result_source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_California",
-   "general_result": "LOST",
-   "general_result_by": "wikipedia",
-   "result_conflict": null,
-   "endorsed_by": [
-    "trackaipac_endorsed"
-   ],
-   "antiTier": null,
-   "tier_source": null,
-   "tier_reason": null,
-   "tier_evidence": [],
-   "tier_risk": null,
-   "tier_screen": null,
-   "writeup": "",
-   "bottom_line": "",
-   "principle": null,
-   "judged_model": null,
-   "judged_at": null,
-   "confidence": null,
-   "discharge_petitions": [],
-   "bridge": null,
-   "leadership": null,
-   "tier_stale": null,
-   "permanent_mark": null,
-   "tier_facts": {
-    "focus_votes": null,
-    "anti_focus_votes": null,
-    "anti_congresses": null,
-    "latest_congress_focus": null,
-    "lobby_money_trackaipac": null,
-    "lobby_outside_support": null,
-    "lobby_outside_oppose": null,
-    "discharge_petitions_against_own_leadership": null,
-    "party_defections_to_anti": null,
-    "breaking_anti_votes": null,
-    "areas": null,
-    "applicable_discharge_petitions": null,
-    "applicable_discharge_petitions_signed": null
-   },
-   "source": "fec+trackaipac_endorsed"
   },
   {
    "name": "Joseph Tache",
