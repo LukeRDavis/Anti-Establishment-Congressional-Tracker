@@ -555,6 +555,9 @@ def _judge(rec, judgments, budget_state):
         lines.append("Party totals: " + "; ".join(
             f"{p}: {v['yea']} yea / {v['nay']} nay" for p, v in pt.items()))
     lines.append(f"Result: {rec.get('result','')}  Source: {rec.get('url','')}")
+    if rec.get("related_critical"):
+        lines.append("Other roll calls on this same measure were judged critical transparency: "
+                     + "; ".join(rec["related_critical"][:4]))
     from .ai_rules import VOTE_RULES, block
     lines.append(block(VOTE_RULES))
     result, sources, provider = ai.ask_json(JUDGE_SYSTEM, "\n".join(lines), search=True,
@@ -641,9 +644,21 @@ def sync_votes():
         return bool(j and j.get("relevant") and not _current(j))
     all_rolls.sort(key=lambda r: not _stale(r))      # stable: stale relevant ones first, still newest first
     state = {"left": int(__import__("os").environ.get("AECT_VOTE_AI_BUDGET", "200")), "pending": 0}
+    # a measure's subject does not change between its roll calls: each judge sees how the other votes on
+    # the same measure were classified under critical transparency
+    def _norm_measure(r):
+        return re.sub(r"[^A-Z0-9]", "", (r.get("legis") or "").upper())
+    critical_by_measure = {}
+    for r in all_rolls:
+        jj = judgments.get(f"{r['chamber']}-{r['year']}-{r['roll']}")
+        if _norm_measure(r) and is_critical(jj):
+            critical_by_measure.setdefault(_norm_measure(r), []).append(
+                f"{r['chamber']} {r.get('date', '')} {r.get('question', '')}: factors {', '.join(jj['critical_factors'])}")
     relevant = []
     for i, rec in enumerate(all_rolls):
+        rec["related_critical"] = critical_by_measure.get(_norm_measure(rec), [])
         j = _judge(rec, judgments, state)
+        rec.pop("related_critical", None)          # context for the judge only; not kept in the cache
         if j and j["relevant"] and j["anti_position"]:
             relevant.append({**rec, **j})
         if is_critical(j):

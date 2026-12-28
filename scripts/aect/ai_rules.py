@@ -46,6 +46,14 @@ VOTE_RULES = [
     "Judge the critical-transparency factors from what is publicly established about the case, person or "
     "program the records concern (court records, convictions, official findings, credible reporting), not only "
     "from the bill's own wording: a bill named for a case need not restate what the case was about.",
+    # the same disclosure bill was judged critical on its veto override but not on its passage
+    "A measure's subject does not change between its roll calls. When other votes on the same measure are "
+    "shown as critical transparency, classify this one the same way unless its text adds or removes something "
+    "that changes the test (such as a poison pill), and say what.",
+    # records about a person convicted of sex offenses against minors were read as having no factor
+    "Records about a person convicted of, or credibly accused in court of, sex offenses against minors involve "
+    "child_abuse; officially found or credibly reported ties of that person to a foreign or domestic "
+    "intelligence service involve foreign_intelligence.",
     # the user's rule: a disclosure vote loaded with a poison pill is no test of principle
     "A disclosure measure that carries a poison pill (an unrelated or objectionable provision a principled "
     "supporter could vote against it for) is not critical transparency: set poison_pill true and "
@@ -60,7 +68,7 @@ VOTE_RULES = [
 
 
 # bump when a rule changes how disclosure measures are read: those votes are judged again
-DISCLOSURE_RULES_VERSION = 2
+DISCLOSURE_RULES_VERSION = 3
 
 
 def block(rules):

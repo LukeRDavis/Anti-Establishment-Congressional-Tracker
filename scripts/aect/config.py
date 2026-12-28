@@ -47,11 +47,15 @@ def congress_for_year(year: int) -> int:
     """The 1st Congress began in 1789; each Congress spans two years."""
     return (year - 1789) // 2 + 1
 
-CURRENT_CONGRESS = congress_for_year(TODAY.year)
+# A new Congress convenes at noon on January 3 of an odd year (20th Amendment); until then the old one
+# is still sitting, so January 1-2 still belong to the outgoing Congress and its second session.
+_CONVENED = not (TODAY.year % 2 == 1 and (TODAY.month, TODAY.day) < (1, 3))
+_YEAR = TODAY.year if _CONVENED else TODAY.year - 1
+CURRENT_CONGRESS = congress_for_year(_YEAR)
 # The election cycle being contested is the even year that ends this Congress.
-CYCLE = TODAY.year if TODAY.year % 2 == 0 else TODAY.year + 1
+CYCLE = _YEAR if _YEAR % 2 == 0 else _YEAR + 1
 NEXT_CONGRESS = CURRENT_CONGRESS + 1
-SESSION = 1 if TODAY.year % 2 == 1 else 2
+SESSION = 1 if _YEAR % 2 == 1 else 2
 
 def congress_years(congress: int):
     first = 1789 + (congress - 1) * 2
