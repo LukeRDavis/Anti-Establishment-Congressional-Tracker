@@ -20,11 +20,33 @@ def _yaml(text):
         return None
 
 
-def fetch():
+def _current_only(out, sitting):
+    """Keep only members who sit in Congress now. When a new Congress convenes, the published rosters
+    keep the old Congress's assignments until committees organize (usually weeks later): a committee
+    most of whose listed members no longer sit is marked as not yet organized rather than shown as is."""
+    if not sitting:
+        return out
+    res = []
+    for c in out:
+        kept = [m for m in c["members"] if m.get("bg") in sitting]
+        stale = len(c["members"]) - len(kept)
+        c = {**c, "members": kept, "size": len(kept), "majority": sum(m["side"] == "majority" for m in kept),
+             "departed_listed": stale}
+        if c["members"] and stale / max(1, stale + len(kept)) > 0.2:
+            c["note"] = ("Assignments for the new Congress are not yet published; members who no longer "
+                         "sit are left out until the committee organizes.")
+        chair = [m for m in kept if (m.get("title") or "").lower() in ("chair", "chairman", "chairwoman")]
+        if not chair:
+            c["note"] = c.get("note") or "No chair listed yet for the new Congress."
+        res.append(c)
+    return res
+
+
+def fetch(sitting=None):
     cache = load_cache("committees")
-    if age_hours(cache.get("at")) < 12 and cache.get("committees"):
+    if age_hours(cache.get("at")) < 6 and cache.get("committees"):
         stream("committees", ok=True, count=len(cache["committees"]), note="cached")
-        return cache["committees"]
+        return _current_only(cache["committees"], sitting)
     roster = _yaml(get_text(RAW.format("committee-membership-current.yaml"), stream_name="committees") or "")
     meta = _yaml(get_text(RAW.format("committees-current.yaml"), stream_name="committees") or "") or []
     names = {c.get("thomas_id"): c.get("name") for c in meta if isinstance(c, dict)}
@@ -45,6 +67,9 @@ def fetch():
         save_cache("committees", {"at": now_iso(), "committees": out})
     else:
         out = cache.get("committees", [])
+    out = _current_only(out, sitting)
+    waiting = sum(1 for c in out if c.get("note"))
     stream("committees", ok=bool(out), count=len(out),
-           note=f"{len(out)} committees for planks {', '.join(ACTIVE_PLANKS)}")
+           note=f"{len(out)} committees for planks {', '.join(ACTIVE_PLANKS)}"
+                + (f" · {waiting} not yet organized for this Congress" if waiting else ""))
     return out

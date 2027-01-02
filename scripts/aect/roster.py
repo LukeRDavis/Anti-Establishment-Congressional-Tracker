@@ -14,7 +14,7 @@ Freshness checks:
 import re
 import xml.etree.ElementTree as ET
 
-from .config import (CLERK_MEMBERS_XML, SENATE_MEMBERS_XML, CONGRESS_API, CONGRESS_KEY,
+from .config import (STATE_NAMES, CLERK_MEMBERS_XML, SENATE_MEMBERS_XML, CONGRESS_API, CONGRESS_KEY,
                      CURRENT_CONGRESS, SESSION, SENATE_VOTE_MENU, SENATE_VOTE_XML,
                      CLERK_ROLL_XML, TODAY)
 from .net import parse_xml, get_bytes, get_json, stream, qs
@@ -244,6 +244,18 @@ def fetch_current_members():
     # Cross-check with Congress.gov when a working key exists
     cg = _congress_gov_members()
     if cg:
+        # a senator seated before the senate.gov file updates (found on a roll call) has no ID yet:
+        # take it from Congress.gov by last name and state, so votes and records join up
+        def _st(m):
+            t = (m.get("terms") or {}).get("item") or []
+            return (m.get("state") or (t[-1].get("stateCode") if t else "") or "").upper()
+        for s in senate:
+            if s.get("bioguide_id"):
+                continue
+            hit = [m for m in cg if (m.get("name") or "").lower().startswith(s["last_name"].lower() + ",")
+                   and _st(m) in (s["state"].upper(), STATE_NAMES.get(s["state"], "").upper())]
+            if len(hit) == 1:
+                s["bioguide_id"] = hit[0].get("bioguideId", "")
         cg_ids = {m.get("bioguideId") for m in cg}
         ours = {m["bioguide_id"] for m in house + senate if m.get("bioguide_id")}
         missing = cg_ids - ours

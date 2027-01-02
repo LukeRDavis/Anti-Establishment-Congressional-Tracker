@@ -22,7 +22,7 @@ for k in ("CONGRESS_KEY", "FEC_KEY", "GEMINI_KEY", "XAI_API_KEY", "OPENROUTER_AP
 
 from aect import net, config  # noqa: E402
 
-YEAR = config.TODAY.year
+YEAR = config._YEAR   # the year the sitting Congress is dated by (Jan 1–2 of an odd year still belong to the old one)
 STATES = [s for s in config.VOTING_STATES]
 
 # ── Synthetic House: 435 seats, party alternating; Massie at KY-04 ───────────

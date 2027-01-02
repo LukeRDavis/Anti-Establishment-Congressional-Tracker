@@ -195,7 +195,7 @@ def main():
         "incumbent_retention": votes.incumbent_retention()})
     night.apply(data, mk, people, old_data=old)         # averaged odds, poll-close freeze, results
     print("\n[6] Committee rosters")
-    data["committees"] = committees.fetch()
+    data["committees"] = committees.fetch({m.get("bioguide_id") for m in data.get("members", []) if m.get("bioguide_id")})
     print("\n[7] Electoral reform (alternative voting systems)")
     data["reform"] = reform.fetch()
     hist, n_events = history_events(old.get("members", []), data["members"])

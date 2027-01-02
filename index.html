@@ -383,6 +383,7 @@ function CommitteeBars({chamber, members}) {
           ${anti.length ? anti.map(x => x.m.name + (x === rank ? " (ranking ×2)" : x === chair ? " (chair)" : "")).join(", ") : "no anti-establishment members"} · ${c.size} seats, stall ${stall}, control ${control}
           ${chair ? html` · chair ${chair.name}` : null}
         </div>
+        ${c.note ? html`<div style=${{fontSize:8,fontFamily:FM,color:"#fbbf24",marginTop:2}}>${c.note}</div>` : null}
       </div>`;
     })}
   </div>`;
