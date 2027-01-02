@@ -1,16 +1,16 @@
 {
- "run_at": "2026-12-31T16:57:14.534729+00:00",
- "runtime_s": 2560,
+ "run_at": "2027-01-02T14:06:37.338591+00:00",
+ "runtime_s": 2980,
  "congress": 119,
  "cycle": 2026,
  "ai_calls": {
   "gemini": 0,
   "xai": 0,
-  "openrouter": 1,
+  "openrouter": 2,
   "groq": 59,
   "cerebras": 0,
   "mistral": 0,
-  "failed": 41
+  "failed": 40
  },
  "streams": {
   "key:CONGRESS_KEY": {
@@ -111,10 +111,10 @@
   "votes_house_xml": {
    "ok": true,
    "count": 2984,
-   "requests": 22,
-   "failures": 5,
+   "requests": 4,
+   "failures": 4,
    "errors": [
-    "HTTP 500 https://clerk.house.gov/evs/2026/roll512.xml :: The vote file could not be read. Please try again later.",
+    "HTTP 500 https://clerk.house.gov/evs/2027/roll001.xml :: The vote file could not be read. Please try again later.",
     "HTTP 500 https://clerk.house.gov/evs/2026/roll384.xml :: The vote file could not be read. Please try again later.",
     "HTTP 500 https://clerk.house.gov/evs/2026/roll385.xml :: The vote file could not be read. Please try again later.",
     "HTTP 500 https://clerk.house.gov/evs/2026/roll386.xml :: The vote file could not be read. Please try again later."
@@ -134,7 +134,7 @@
   "congress_gov": {
    "ok": true,
    "count": 537,
-   "requests": 3,
+   "requests": 163,
    "failures": 0,
    "errors": [],
    "notes": [
@@ -154,12 +154,12 @@
   },
   "fec_finance": {
    "ok": true,
-   "count": 3948,
+   "count": 3933,
    "requests": 46,
    "failures": 0,
    "errors": [],
    "notes": [
-    "totals for 3948 filers"
+    "totals for 3933 filers"
    ]
   },
   "trackaipac": {
@@ -223,13 +223,13 @@
     "circuit opened: only empty responses (blocked for this host)"
    ],
    "notes": [
-    "outcomes {'no_page': 17} \u00b7 probes: 200 0B '' https://ballotpedia.org/Pierre_Whatley | 200 0B '' https://ballotpedia.org/Matt_Windschitl | 200 0B '' https://ballotpedia.org/Jackson_Franklin | 200 0B '' https://ballotpedia.org/Sean_Sublette | 200 0B '' https://ballotpedia.org/Colby_Watson | 200 0B '' https://ballotpedia.org/Alex_Stovall"
+    "outcomes {'no_page': 17} \u00b7 probes: 200 0B '' https://ballotpedia.org/Kat_Cammack | 200 0B '' https://ballotpedia.org/Analilia_Mejia | 200 0B '' https://ballotpedia.org/Thomas_Massie | 200 0B '' https://ballotpedia.org/Ashley_Bell | 200 0B '' //ballotpedia.org/Jes%C3%BAs_Garc%C3%ADa | 200 0B '' allotpedia.org/Darializa_Avila_Chevalier"
    ]
   },
   "wikipedia": {
    "ok": null,
    "count": 0,
-   "requests": 666,
+   "requests": 380,
    "failures": 0,
    "errors": [],
    "notes": []
@@ -237,7 +237,7 @@
   "grokipedia": {
    "ok": null,
    "count": 0,
-   "requests": 208,
+   "requests": 65,
    "failures": 0,
    "errors": [],
    "notes": []
@@ -249,7 +249,7 @@
    "failures": 0,
    "errors": [],
    "notes": [
-    "refreshed 250/250 this run \u00b7 1558/4467 people have a bio"
+    "refreshed 250/250 this run \u00b7 1558/4468 people have a bio"
    ]
   },
   "wikipedia_results": {
@@ -1448,24 +1448,25 @@
     "cached",
     "cached",
     "cached",
+    "cached",
     "cached"
    ]
   },
   "fec_websites": {
    "ok": true,
-   "count": 929,
-   "requests": 1,
+   "count": 930,
+   "requests": 3,
    "failures": 0,
    "errors": [],
    "notes": [
-    "looked up 1 committees \u00b7 929 campaign websites known"
+    "looked up 3 committees \u00b7 930 campaign websites known"
    ]
   },
   "campaign_sites": {
    "ok": null,
    "count": 0,
-   "requests": 89,
-   "failures": 31,
+   "requests": 158,
+   "failures": 85,
    "errors": [
     "URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.votejohnmills.org/",
     "HTTP 403 https://www.rajaforil.com/ :: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA",
@@ -1499,9 +1500,9 @@
    "requests": 66,
    "failures": 5,
    "errors": [
-    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199664, Requested 536. Please try again in 1m26.4s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
-    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199074, Requested 1298. Please try again in 2m40.704s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
-    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198901, Requested 1702. Please try again in 4m20.495999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
+    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199651, Requested 438. Please try again in 38.448s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
+    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198804, Requested 2039. Please try again in 6m4.176s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
+    "HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198407, Requested 2001. Please try again in 2m56.256s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} ",
     "HTTP 400 https://api.groq.com/openai/v1/chat/completions :: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_request_error\",\"param\":\"messages\",\"code\":\"context_length_exceeded\"}} ",
     "circuit opened: every available model failed or is over quota"
    ],
@@ -1525,7 +1526,7 @@
   "ai_openrouter": {
    "ok": null,
    "count": 0,
-   "requests": 19,
+   "requests": 18,
    "failures": 10,
    "errors": [
     "HTTP 404 https://openrouter.ai/api/v1/chat/completions :: {\"error\":{\"message\":\"0 endpoints out of 1 requested are available matching your guardrail restrictions and data policy. We removed them for the following reasons (an endpoint may have matched multiple reasons):\\nFree model training violation (account settings): 1 endpoint excluded; configurable at https://openrouter.ai/settings/privacy\\nZDR violation (account settings): 1 endpoint excluded; config",
@@ -1540,12 +1541,12 @@
   },
   "ai_positions": {
    "ok": true,
-   "count": 2691,
+   "count": 2693,
    "requests": 0,
    "failures": 0,
    "errors": [],
    "notes": [
-    "researched 60 this run (no_source: 69, campaign_site_text: 43, wikipedia_text: 17) \u00b7 2691 total \u00b7 22 with cited anti-interventionist positions"
+    "researched 60 this run (no_source: 183, campaign_site_text: 33, wikipedia_text: 27) \u00b7 2693 total \u00b7 22 with cited anti-interventionist positions"
    ]
   },
   "fec_outside_spending": {
@@ -1561,17 +1562,25 @@
   "discharge_petitions": {
    "ok": true,
    "count": 60,
-   "requests": 0,
+   "requests": 1,
    "failures": 0,
    "errors": [],
    "notes": [
-    "cached"
+    "60 petitions \u00b7 8892 signatures"
    ]
+  },
+  "dossier_news_google": {
+   "ok": null,
+   "count": 0,
+   "requests": 106,
+   "failures": 0,
+   "errors": [],
+   "notes": []
   },
   "dossier_wikipedia": {
    "ok": null,
    "count": 0,
-   "requests": 30,
+   "requests": 32,
    "failures": 0,
    "errors": [],
    "notes": []
@@ -1584,18 +1593,10 @@
    "errors": [],
    "notes": []
   },
-  "dossier_news_google": {
-   "ok": null,
-   "count": 0,
-   "requests": 80,
-   "failures": 0,
-   "errors": [],
-   "notes": []
-  },
   "fec_employers": {
    "ok": null,
    "count": 0,
-   "requests": 1,
+   "requests": 4,
    "failures": 0,
    "errors": [],
    "notes": []
@@ -1612,17 +1613,17 @@
   },
   "market_polymarket": {
    "ok": true,
-   "count": 39,
+   "count": 36,
    "requests": 800,
    "failures": 0,
    "errors": [],
    "notes": [
-    "800 catalog pages scanned \u00b7 39 open congressional markets"
+    "800 catalog pages scanned \u00b7 36 open congressional markets"
    ]
   },
   "market_kalshi_races": {
    "ok": true,
-   "count": 321,
+   "count": 325,
    "requests": 3,
    "failures": 0,
    "errors": [],
@@ -1640,62 +1641,62 @@
   },
   "market_kalshi": {
    "ok": true,
-   "count": 20428,
+   "count": 20401,
    "requests": 40,
    "failures": 0,
    "errors": [],
    "notes": [
-    "40 pages \u00b7 20428 political markets"
+    "40 pages \u00b7 20401 political markets"
    ]
   },
   "market_predictit": {
    "ok": true,
-   "count": 556,
+   "count": 490,
    "requests": 1,
    "failures": 0,
    "errors": [],
    "notes": [
-    "556 live contracts"
+    "490 live contracts"
    ]
   },
   "markets": {
    "ok": true,
-   "count": 18,
+   "count": 17,
    "requests": 0,
    "failures": 0,
    "errors": [],
    "notes": [
-    "21344 market outcomes loaded \u00b7 18 tracked people matched"
+    "21252 market outcomes loaded \u00b7 17 tracked people matched"
    ]
   },
   "market_kalshi_settled": {
    "ok": true,
-   "count": 16,
+   "count": 14,
    "requests": 115,
    "failures": 0,
    "errors": [],
    "notes": [
-    "16 settled race outcomes"
+    "14 settled race outcomes"
    ]
   },
   "market_settlements": {
    "ok": true,
-   "count": 866,
+   "count": 863,
    "requests": 0,
    "failures": 0,
    "errors": [],
    "notes": [
-    "818 candidates called by settled markets, 48 with markets disagreeing"
+    "815 candidates called by settled markets, 48 with markets disagreeing"
    ]
   },
   "results_cross_check": {
    "ok": true,
-   "count": 1119,
+   "count": 1120,
    "requests": 0,
    "failures": 0,
    "errors": [],
    "notes": [
-    "called by both 743 \u00b7 Wikipedia only 342 \u00b7 markets only 16 \u00b7 conflicting 18"
+    "called by both 740 \u00b7 Wikipedia only 346 \u00b7 markets only 16 \u00b7 conflicting 18"
    ]
   },
   "election_night": {
@@ -1739,7 +1740,7 @@
   },
   "anti_candidates": 7,
   "relevant_votes": 153,
-  "odds": 18,
+  "odds": 17,
   "history_events_added": 0
  }
 }

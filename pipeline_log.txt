@@ -1,4 +1,4 @@
-AECT pipeline v10 — 2026-12-31 · 119th Congress · 2026 cycle
+AECT pipeline v10 — 2027-01-02 · 119th Congress · 2026 cycle
 
 [Keys]
   CONGRESS_KEY         present
@@ -15,15 +15,14 @@ AECT pipeline v10 — 2026-12-31 · 119th Congress · 2026 cycle
 [1] Current members of Congress
   [roster_house] 431 Representatives + 6 delegates, 4 vacancies (published December 22, 2026)
   [roster_senate] 100 senators (file last updated 2026-12-15T10:08-05:00)
-    HTTP 500 https://clerk.house.gov/evs/2026/roll512.xml :: The vote file could not be read. Please try again later.
-    HTTP 500 https://clerk.house.gov/evs/2026/roll384.xml :: The vote file could not be read. Please try again later.
+    HTTP 500 https://clerk.house.gov/evs/2027/roll001.xml :: The vote file could not be read. Please try again later.
   [roster_senate] no longer voting (roster file stale): Ben Luján
   [congress_gov] 537 current members
   [congress_gov] 1 current members in Congress.gov not in roster files
 
 [2] FEC candidates and finance
   [fec_candidates] 4356 active 2026 House+Senate filers
-  [fec_finance] totals for 3948 filers
+  [fec_finance] totals for 3933 filers
 
 [4c] Trackers
   [trackaipac] /congress: 1 members, 1 approved
@@ -31,7 +30,7 @@ AECT pipeline v10 — 2026-12-31 · 119th Congress · 2026 cycle
   [rlc] Liberty Index cache fresh
   [rlc] endorsements: 9 candidates
 
-  People universe: 4467 (531 members, 3936 candidates)
+  People universe: 4468 (531 members, 3937 candidates)
 
 [4a] Roll-call votes
     HTTP 500 https://clerk.house.gov/evs/2026/roll384.xml :: The vote file could not be read. Please try again later.
@@ -44,8 +43,8 @@ AECT pipeline v10 — 2026-12-31 · 119th Congress · 2026 cycle
 [3] General information
   [primary_calendar] cache fresh
   ⚡ ballotpedia: circuit opened (only empty responses (blocked for this host)) — skipping its remaining calls
-  [enrichment] refreshed 250/250 this run · 1558/4467 people have a bio
-  [ballotpedia] outcomes {'no_page': 17} · probes: 200 0B '' https://ballotpedia.org/Pierre_Whatley | 200 0B '' https://ballotpedia.org/Matt_Windschitl | 200 0B '' https://ballotpedia.org/Jackson_Franklin | 200 0B '' https://ballotpedia.org/Sean_Sublette | 200 0B '' https://ballotpedia.org/Colby_Watson | 200 0B '' https://ballotpedia.org/Alex_Stovall
+  [enrichment] refreshed 250/250 this run · 1558/4468 people have a bio
+  [ballotpedia] outcomes {'no_page': 17} · probes: 200 0B '' https://ballotpedia.org/Kat_Cammack | 200 0B '' https://ballotpedia.org/Analilia_Mejia | 200 0B '' https://ballotpedia.org/Thomas_Massie | 200 0B '' https://ballotpedia.org/Ashley_Bell | 200 0B '' //ballotpedia.org/Jes%C3%BAs_Garc%C3%ADa | 200 0B '' allotpedia.org/Darializa_Avila_Chevalier
   [wikipedia_results] 85 state election pages (87 refreshed) · 1308 result boxes
   [poll_closes] first poll-closing time for 51 states on 2026-11-03
   [poll_closes] cached
@@ -1225,9 +1224,10 @@ AECT pipeline v10 — 2026-12-31 · 119th Congress · 2026 cycle
   [poll_closes] cached
   [poll_closes] cached
   [poll_closes] cached
+  [poll_closes] cached
 
 [4b] Candidate positions (AI research)
-  [fec_websites] looked up 1 committees · 929 campaign websites known
+  [fec_websites] looked up 3 committees · 930 campaign websites known
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.votejohnmills.org/
   [ai_gemini] models available: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash
     HTTP 429 https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?k :: {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. ",     "status": "RESOURCE_EXHAUSTED",     "details": [       {         "@type": "type.googleapis.com/go
@@ -1238,13 +1238,13 @@ AECT pipeline v10 — 2026-12-31 · 119th Congress · 2026 cycle
     HTTP 404 https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?k :: {   "error": {     "code": 404,     "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).",     "status": "NOT_FOUND"   } } 
   ⚡ ai_gemini: circuit opened (every available model is over quota or retired) — skipping its remaining calls
     HTTP 403 https://www.rajaforil.com/ :: <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA
+  [ai_groq] models available: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.bobchew2026.com/
     URLError: <urlopen error timed out> :: https://www.paulwassgren.com/
     URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)> :: https://www.danforusa.com/
     RemoteDisconnected: Remote end closed connection without response :: https://amyroma.com/
     URLError: <urlopen error [Errno -3] Temporary failure in name resolution> :: https://www.alanpardee.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.gillfornj.com/
-  [ai_groq] models available: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.mandelforcongress.us/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.erbeckforohio.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.raymondesmithjr.com/
@@ -1252,25 +1252,78 @@ AECT pipeline v10 — 2026-12-31 · 119th Congress · 2026 cycle
     URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'meganorourkeforcongress.com'. (_ssl.c:1018)> :: https://meganorourkeforcongress.com/
     URLError: <urlopen error [Errno -3] Temporary failure in name resolution> :: https://leejohnsonforsc.com/
     URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.danformaine.com/
-    URLError: <urlopen error [Errno -2] Name or service not known> :: https://susanstoreyrubioforcongress.com/
-    ! groq/allam-2-7b: answer was not usable JSON (finish length, tokens 2477): '{"anti_interventionist": false, "focus": false, "strength": "none", "support_war_efforts": true, "su'
-    HTTP 401 https://taradurant.com/ :: <!doctype html> <html lang="en-US"> <head> 	<meta charset="UTF-8" /> 	<meta name="viewport" content="width=device-width, initial-scale=1" /> 	<meta name="robots
     URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)> :: https://www.alexhawkinsforcongress.com/
-    URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)> :: https://votelindstrom.com/
-    URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)> :: https://deannagordon.com/
-    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199664, Requested 536. Please try again in 1m26.4s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
-    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199074, Requested 1298. Please try again in 2m40.704s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
     URLError: <urlopen error [Errno -5] No address associated with hostname> :: https://rickjakious.com/
-    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198901, Requested 1702. Please try again in 4m20.495999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
     HTTP 520 https://rondakennedy.com/ :: error code: 520 
-    URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.jessicaswartz.vote'. (_ssl.c:1018)> :: https://www.jessicaswartz.vote/
     RemoteDisconnected: Remote end closed connection without response :: https://vincentmatriscianoforcongress.com/
     URLError: <urlopen error [Errno -5] No address associated with hostname> :: https://voteanna4congress.com/
-    URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)> :: https://joshcowenmi.com/
+    URLError: <urlopen error [Errno 104] Connection reset by peer> :: https://joshcowenmi.com/
     URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)> :: https://www.katherinealeman.com/
-    HTTP 503 https://www.chrisbrandlin.com/ :: The deployment is currently unavailable  DEPLOYMENT_PAUSED  cle1::xk82t-1798734617265-1caa48e0c0b8 
+    HTTP 503 https://www.chrisbrandlin.com/ :: The deployment is currently unavailable  DEPLOYMENT_PAUSED  iad1::nvq7v-1798896207781-61677d445ec0 
     URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)> :: https://timmyersforcongress.com/
-    ! groq/allam-2-7b: answer was not usable JSON (finish length, tokens 2504): '{"anti_interventionist": false, "focus": false, "strength": "none", "focus_on_vulnerable_groups": tr'
+    URLError: <urlopen error [Errno -5] No address associated with hostname> :: https://dalourny.nyc/
+    URLError: <urlopen error [Errno -2] Name or service not known> :: https://kevinforiowa.com/
+    URLError: <urlopen error [Errno 104] Connection reset by peer> :: https://www.hannforsenate.com/
+    URLError: <urlopen error [Errno -2] Name or service not known> :: https://roperforcongress.com/
+    URLError: <urlopen error timed out> :: https://carl4congress.com/
+    URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)> :: https://tampadan.com/
+    URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.carlosmooref4ga.com/
+    URLError: <urlopen error [Errno -2] Name or service not known> :: https://moedavis.com/
+    URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)> :: https://ahlmanfornebraska.com/
+    HTTP 403 https://adeleforcongress.com/ :: <!DOCTYPE html> <html>     <iframe src="https://cloudways-static-content.s3.us-east-1.amazonaws.com/error_page/maintenance-domain-mapping.html" frameborder="0" 
+    URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.massierepublican.com/
+    URLError: <urlopen error [Errno 104] Connection reset by peer> :: https://www.dafisforcongress.com/
+    URLError: <urlopen error [Errno 104] Connection reset by peer> :: https://colecarter2026.com/
+    URLError: <urlopen error [Errno -2] Name or service not known> :: https://jeblittleforsenate.com/
+    URLError: <urlopen error timed out> :: https://scottforussenate.com/
+    HTTP 403 https://www.troymcghie.com/ :: <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN"> <html><head> <title>403 Forbidden</title> </head><body> <h1>Forbidden</h1> <p>You don't have permission to ac
+    URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.tayhlorcoleman.com'. (_ssl.c:1018)> :: https://www.colemanforcongress.com/
+    URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.yorkformn.com/
+    ! groq/allam-2-7b: answer was not usable JSON (finish stop, tokens 1555): '{"anti_interventionist": false, "focus": false, "strength": "none", "rejects_aipac_money": false, "q'
+    URLError: <urlopen error [Errno -5] No address associated with hostname> :: https://isabelleharman.com/
+    URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.believeinsteve.org/
+    URLError: <urlopen error timed out> :: https://seanforva.com/
+    URLError: <urlopen error [Errno -2] Name or service not known> :: https://charay@charayforcongress.com/
+    URLError: <urlopen error [Errno -2] Name or service not known> :: https://jerliiaryans.com/
+    URLError: <urlopen error [Errno -2] Name or service not known> :: https://aguilar4uscongress.com/
+    URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.loritadaniels.com/
+    URLError: <urlopen error [Errno -2] Name or service not known> :: https://michelleforconnecticut.com/
+    URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.phillipformaine.com/
+    HTTP 403 https://billflemingforcongress.com/ :: <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA
+    URLError: <urlopen error [Errno -2] Name or service not known> :: https://wendyforvirginia.com/
+    URLError: <urlopen error [Errno -2] Name or service not known> :: https://amandapohlforcongress.com/
+    HTTP 403 https://billbledsoeforcongress.com/ :: 403 Forbidden
+    URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.sandygajapathyforcongress.com/
+    URLError: <urlopen error timed out> :: https://www.aliciaforcongress.com/
+    URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)> :: https://www.votedaninnis.com/
+    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199651, Requested 438. Please try again in 38.448s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
+    HTTP 403 https://jasonknight.org/ :: <!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA
+    URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)> :: https://www.votechucksmith.com/
+    URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.marciannarino.com/
+    RemoteDisconnected: Remote end closed connection without response :: https://bobgoodforcongress.com/
+    URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'eddiespeirforcongress.com'. (_ssl.c:1018)> :: https://eddiespeirforcongress.com/
+    RemoteDisconnected: Remote end closed connection without response :: https://deliasmithforcongress.com/
+    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198804, Requested 2039. Please try again in 6m4.176s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
+    HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01jtj192kkfvcrcazmbz44zdxm` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198407, Requested 2001. Please try again in 2m56.256s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}} 
+    URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1018)> :: https://willfurryforcongress.com/
+    URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.hunt4congress.com/
+    URLError: <urlopen error [Errno 104] Connection reset by peer> :: https://stevelondonforcongress.com/
+    URLError: <urlopen error timed out> :: https://melforcolorado.com/
+    URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)> :: https://www.westbyforcongress.com/
+    RemoteDisconnected: Remote end closed connection without response :: https://gandyfornm.com/
+    HTTP 522 https://www.candiceforva.com/ :: error code: 522 
+    URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'castroforgeorgia.com'. (_ssl.c:1018)> :: https://castroforgeorgia.com/
+    URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.fredhinojosaforcongress.com/
+    URLError: <urlopen error [Errno -3] Temporary failure in name resolution> :: https://esparzaforcongress.com/
+    RemoteDisconnected: Remote end closed connection without response :: https://seanpond.com/
+    URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)> :: https://www.billyforsd.com/
+    HTTP 503 https://www.levforcongress.org/ :: The deployment is currently unavailable  DEPLOYMENT_PAUSED  iad1::c4rsb-1798896788115-689ddb1dc1e9 
+    HTTP 401 https://miracleforthefuture.com/ ::   <!doctype html> <html xmlns:og="http://opengraphprotocol.org/schema/" xmlns:fb="http://www.facebook.com/2008/fbml" itemscope itemtype="http://schema.org/Thing
+    URLError: <urlopen error timed out> :: https://www.sabatiniforcongress.com/
+    URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.goodmanforillinois.com'. (_ssl.c:1018)> :: https://www.goodmanforillinois.com/
+    URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.piniforcongress.com'. (_ssl.c:1018)> :: https://www.piniforcongress.com/
+    HTTP 401 https://www.jadesimmonsforsenate.com/ :: <!DOCTYPE HTML> <html> <head>    <title>Private Site</title>    <meta charset="UTF-8">   <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    ! groq/allam-2-7b: answer was not usable JSON (finish stop, tokens 1380): '{"anti_interventionist": false, "focus": false, "strength": "none", "quote": "", "summary": "Jorge M'
   [ai_mistral] models available: mistral-medium-latest, mistral-medium, mistral-medium-3-5, mistral-medium-3.5
     HTTP 429 https://api.mistral.ai/v1/chat/completions :: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","raw_status_code":429}
     HTTP 429 https://api.mistral.ai/v1/chat/completions :: {"object":"error","message":"Rate limit exceeded","type":"rate_limited","param":null,"code":"1300","raw_status_code":429}
@@ -1285,15 +1338,16 @@ AECT pipeline v10 — 2026-12-31 · 119th Congress · 2026 cycle
     HTTP 404 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"0 endpoints out of 1 requested are available matching your guardrail restrictions and data policy. We removed them for the following reasons (an endpoint may have matched multiple reasons):\nFree model training violation (account settings): 1 endpoint excluded; configurable at https://openrouter.ai/settings/privacy\nZDR violation (account settings): 1 endpoint excluded; config
     HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy_hin
     HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy_hin
-    URLError: <urlopen error [Errno -5] No address associated with hostname> :: https://dalourny.nyc/
-    URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.jiminhofe.com'. (_ssl.c:1018)> :: https://www.jiminhofe.com/
-  [ai_positions] researched 60 this run (no_source: 69, campaign_site_text: 43, wikipedia_text: 17) · 2691 total · 22 with cited anti-interventionist positions
+    URLError: <urlopen error [Errno -2] Name or service not known> :: https://blackwolfforsenate.com/
+    URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)> :: https://lanaleguia.com/
+    URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.province4congress.com/
+  [ai_positions] researched 60 this run (no_source: 183, campaign_site_text: 33, wikipedia_text: 27) · 2693 total · 22 with cited anti-interventionist positions
 
 [4d] Outside spending
   [fec_outside_spending] refreshed 139, 459 candidates with outside-spending records
 
 [4e'] House discharge petitions (signers, from the Clerk)
-  [discharge_petitions] cached
+  [discharge_petitions] 60 petitions · 8892 signatures
 
 [4e] Reliable vs soft anti-establishment (AI over scraped dossiers)
     HTTP 400 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}} 
@@ -1301,30 +1355,28 @@ AECT pipeline v10 — 2026-12-31 · 119th Congress · 2026 cycle
     HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy
     HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy
     HTTP 404 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"0 endpoints out of 1 requested are available matching your guardrail restrictions and data policy. We removed them for the following reasons (an endpoint may have matched multiple reasons):\nFree model training violation (account settings): 1 endpoint excluded; configurable at https://openrouter.ai/settings/privacy\nZDR violation (account settings): 1 endpoint excluded; config
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7581): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7684): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 8080): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7523): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7079): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 8868): ''
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 8118): ''
+    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7780): ''
+    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7566): ''
+    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7697): ''
     HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Decart","is_byok":false,"provider_error_code":"overloaded","limit_source":"upstream_provider_shared_pool","remedy_hint":"Retry sh
-    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7853): ''
-    HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy
-    HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy
+    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7533): ''
+    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 7705): ''
+    ! openrouter/openrouter/free: answer was not usable JSON (finish length, tokens 8051): ''
+    HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Google AI Studio","is_byok":false,"provider_error_code":"429","limit_source":"upstream_provider_shared_pool","remedy_hin
+    HTTP 429 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","provider_name":"Decart","is_byok":false,"provider_error_code":"overloaded","limit_source":"upstream_provider_shared_pool","remedy_hint":"Retry sh
   ⚡ ai_openrouter: circuit opened (every available model failed or is over quota) — skipping its remaining calls
   [establishment_tiers] 26 hard · 153 soft · judged 40 with AI this run · verdicts from AI 179, rule 0 · AI has reviewed (current standard) 662 of 662 members and running candidates (544 with signals)
 
 [5] Prediction markets
-  [market_polymarket] 800 catalog pages scanned · 39 open congressional markets
+  [market_polymarket] 800 catalog pages scanned · 36 open congressional markets
   [market_kalshi_races] 468 House/Senate race events
-  [market_kalshi] 40 pages · 20428 political markets
-  [market_predictit] 556 live contracts
-  [markets] 21344 market outcomes loaded · 18 tracked people matched
-  [market_kalshi_settled] 16 settled race outcomes
-  [market_settlements] 818 candidates called by settled markets, 48 with markets disagreeing
+  [market_kalshi] 40 pages · 20401 political markets
+  [market_predictit] 490 live contracts
+  [markets] 21252 market outcomes loaded · 17 tracked people matched
+  [market_kalshi_settled] 14 settled race outcomes
+  [market_settlements] 815 candidates called by settled markets, 48 with markets disagreeing
   [poll_closes] cached
-  [results_cross_check] called by both 743 · Wikipedia only 342 · markets only 16 · conflicting 18
+  [results_cross_check] called by both 740 · Wikipedia only 346 · markets only 16 · conflicting 18
   [poll_closes] cached
   [election_night] 113 races frozen at poll close · 119 called
 
@@ -1341,42 +1393,42 @@ ai_gemini                    —              0  HTTP 429 https://generativelang
 ai_groq                      —              0  HTTP 429 https://api.groq.com/openai/v1/chat/completions :: {"error":{"message":"Rate limit reached for model 
 ai_mistral                   —              0  HTTP 429 https://api.mistral.ai/v1/chat/completions :: {"object":"error","message":"Rate limit exceeded","type
 ai_openrouter                —              0  HTTP 404 https://openrouter.ai/api/v1/chat/completions :: {"error":{"message":"0 endpoints out of 1 requested 
-ai_positions                 OK          2691  researched 60 this run (no_source: 69, campaign_site_text: 43, wikipedia_text: 17) · 2691 total · 22 with cite
+ai_positions                 OK          2693  researched 60 this run (no_source: 183, campaign_site_text: 33, wikipedia_text: 27) · 2693 total · 22 with cit
 ballotpedia                  FAIL           0  circuit opened: only empty responses (blocked for this host)
 campaign_sites               —              0  URLError: <urlopen error [Errno -2] Name or service not known> :: https://www.votejohnmills.org/
 committees                   OK            10  10 committees for planks power, anti_arms
 congress_gov                 OK           537  1 current members in Congress.gov not in roster files
-discharge_petitions          OK            60  cached
+discharge_petitions          OK            60  60 petitions · 8892 signatures
 dossier_grokipedia           —              0  
 dossier_news_google          —              0  
 dossier_wikipedia            —              0  
 election_night               OK           141  113 races frozen at poll close · 119 called
-enrichment                   OK          1558  refreshed 250/250 this run · 1558/4467 people have a bio
+enrichment                   OK          1558  refreshed 250/250 this run · 1558/4468 people have a bio
 establishment_tiers          OK            26  26 hard · 153 soft · judged 40 with AI this run · verdicts from AI 179, rule 0 · AI has reviewed (current stan
 fec_candidates               OK          4356  4356 active 2026 House+Senate filers
 fec_employers                —              0  
-fec_finance                  OK          3948  totals for 3948 filers
+fec_finance                  OK          3933  totals for 3933 filers
 fec_outside_spending         OK           459  refreshed 139, 459 candidates with outside-spending records
-fec_websites                 OK           929  looked up 1 committees · 929 campaign websites known
+fec_websites                 OK           930  looked up 3 committees · 930 campaign websites known
 grokipedia                   —              0  
-market_kalshi                OK         20428  40 pages · 20428 political markets
-market_kalshi_races          OK           321  468 House/Senate race events
+market_kalshi                OK         20401  40 pages · 20401 political markets
+market_kalshi_races          OK           325  468 House/Senate race events
 market_kalshi_senate         —              0  
-market_kalshi_settled        OK            16  16 settled race outcomes
-market_polymarket            OK            39  800 catalog pages scanned · 39 open congressional markets
-market_predictit             OK           556  556 live contracts
-market_settlements           OK           866  818 candidates called by settled markets, 48 with markets disagreeing
-markets                      OK            18  21344 market outcomes loaded · 18 tracked people matched
+market_kalshi_settled        OK            14  14 settled race outcomes
+market_polymarket            OK            36  800 catalog pages scanned · 36 open congressional markets
+market_predictit             OK           490  490 live contracts
+market_settlements           OK           863  815 candidates called by settled markets, 48 with markets disagreeing
+markets                      OK            17  21252 market outcomes loaded · 17 tracked people matched
 poll_closes                  OK            51  cached
 primary_calendar             OK            50  cache fresh
 reform                       OK            80  cached
-results_cross_check          OK          1119  called by both 743 · Wikipedia only 342 · markets only 16 · conflicting 18
+results_cross_check          OK          1120  called by both 740 · Wikipedia only 346 · markets only 16 · conflicting 18
 rlc                          OK           283  endorsements: 9 candidates
 roster_house                 OK           431  431 Representatives + 6 delegates, 4 vacancies (published December 22, 2026)
 roster_senate                OK           100  no longer voting (roster file stale): Ben Luján
 trackaipac                   OK             1  /endorsements: 0 endorsed candidates
 votes_ai_relevance           OK           153  1050 topical roll calls · 153 judged relevant · 0 awaiting AI judgment
-votes_house_xml              OK          2984  HTTP 500 https://clerk.house.gov/evs/2026/roll512.xml :: The vote file could not be read. Please try again lat
+votes_house_xml              OK          2984  HTTP 500 https://clerk.house.gov/evs/2027/roll001.xml :: The vote file could not be read. Please try again lat
 votes_senate_voteview        OK          2639  2639 Senate roll calls indexed from Voteview (+0 topical this run)
 votes_senate_xml             —              0  
 wikipedia                    —              0  
@@ -1392,6 +1444,6 @@ wikipedia_results            OK            85  85 state election pages (87 refre
  },
  "anti_candidates": 7,
  "relevant_votes": 153,
- "odds": 18,
+ "odds": 17,
  "history_events_added": 0
 }
